@@ -34,7 +34,7 @@ export default function Footer({ dict, locale }: { dict: FooterDict; locale: Loc
           <p className="font-body text-[11px] sm:text-xs text-white/20">{dict.copy}</p>
           <p className="mt-2 font-body text-[11px] sm:text-xs text-white/25">
             {locale === "en" ? "Web design" : locale === "ca" ? "Disseny web" : "Diseño web"}:{" "}
-            <a href="https://www.undalab.es" target="_blank" rel="noopener" className="text-white/45 no-underline hover:text-turq transition-colors duration-300">Unda Lab</a>
+            <a href="https://www.undalab.es" target="_blank" rel="noopener" className="text-white/45 no-underline hover:text-turq transition-colors duration-300">undalab</a>
           </p>
         </div>
       </div>
