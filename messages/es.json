@@ -17,9 +17,18 @@
     "close": "Cerrar",
     "language": "Idioma",
     "others": "También puedes hacer",
-    "newTab": "se abre en otra pestaña"
+    "newTab": "se abre en otra pestaña",
+    "view": "Ver",
+    "motionOn": "Activar animaciones",
+    "motionOff": "Reducir animaciones"
   },
-  "nav": { "escuela": "Escuela", "actividades": "Actividades", "grupos": "Grupos", "viento": "Viento", "contacto": "Contacto" },
+  "nav": {
+    "escuela": "Escuela",
+    "actividades": "Actividades",
+    "grupos": "Grupos",
+    "viento": "Viento",
+    "contacto": "Contacto"
+  },
   "units": {
     "h": "1 hora",
     "half": "medio día",
@@ -30,7 +39,15 @@
     "pull12": "estirada de 12 min",
     "micro": "microcurso de salida del agua"
   },
-  "facts": { "price": "Precio", "where": "Dónde", "capacity": "Plazas", "level": "Nivel", "levelAll": "Desde cero", "levelKnow": "Con experiencia previa", "schedule": "Horario" },
+  "facts": {
+    "price": "Precio",
+    "where": "Dónde",
+    "capacity": "Plazas",
+    "level": "Nivel",
+    "levelAll": "Desde cero",
+    "levelKnow": "Con experiencia previa",
+    "schedule": "Horario"
+  },
   "schedule": {
     "title": "Horario de verano",
     "week": "De lunes a viernes, de 10 a 14 h",
@@ -38,9 +55,19 @@
     "winter": "El resto del año, cursos con cita previa."
   },
   "places": {
-    "playa": { "name": "Playa Larga", "address": "Ctra. N-340, km 1168, junto al Camping Las Palmeras, Tarragona", "text": "La base de la escuela. Aquí se dan los cursos de windsurf y wing foil y se alquilan kayaks, tablas de paddle surf y material de windsurf." },
-    "puerto": { "name": "Puerto Deportivo de Tarragona", "address": "Moll de Costa, amarre 3, Tarragona", "text": "De aquí salen la lancha y todo lo que va detrás de ella: banana, esquí náutico, wakeboard, training foil y paseos en barco." },
-    "ambas": { "name": "Playa Larga y Puerto Deportivo" }
+    "playa": {
+      "name": "Playa Larga",
+      "address": "Ctra. N-340, km 1168, junto al Camping Las Palmeras, Tarragona",
+      "text": "La base de la escuela. Aquí se dan los cursos de windsurf y wing foil y se alquilan kayaks, tablas de paddle surf y material de windsurf."
+    },
+    "puerto": {
+      "name": "Puerto Deportivo de Tarragona",
+      "address": "Moll de Costa, amarre 3, Tarragona",
+      "text": "De aquí salen la lancha y todo lo que va detrás de ella: banana, esquí náutico, wakeboard, training foil y paseos en barco."
+    },
+    "ambas": {
+      "name": "Playa Larga y Puerto Deportivo"
+    }
   },
   "home": {
     "seoTitle": "Windsurf Tarragona: escuela náutica y actividades en Playa Larga",
@@ -49,7 +76,6 @@
     "lead": "Cursos, alquiler y salidas en grupo en Playa Larga y el Puerto Deportivo. Llevamos en el agua desde 2004.",
     "ctaPlan": "Organiza tu día",
     "ctaActivities": "Ver actividades",
-    "sceneAlt": "Escena en 3D de una persona haciendo windsurf con vela amarilla frente a la costa de Tarragona",
     "schoolTitle": "Aprende con monitor en Playa Larga",
     "schoolText": "Tres disciplinas, desde la primera clase. Empiezas en la arena, practicas los gestos en seco y entras al agua cuando ya sabes qué hacer con las manos.",
     "activitiesTitle": "Un rato en el agua, sin curso previo",
@@ -61,7 +87,11 @@
     "reviewsLink": "Leer las reseñas en Google",
     "placesTitle": "Dos puntos de salida en Tarragona",
     "faqTitle": "Antes de venir",
-    "planTitle": "Organiza tu día en el agua"
+    "planTitle": "Organiza tu día en el agua",
+    "slogan": "Agárrate al viento",
+    "filmAlt": "Vídeo de deportes acuáticos: surf, windsurf, wakeboard, lancha y paddle surf",
+    "windTitle": "Así sopla ahora en Playa Larga",
+    "windLink": "Previsión por horas"
   },
   "wind": {
     "label": "Prueba a cambiar el viento",
@@ -70,9 +100,18 @@
     "knots": "nudos",
     "from": "de",
     "reset": "Volver al viento real",
-    "pause": "Pausar la animación",
-    "play": "Reanudar la animación",
-    "dirs": { "N": "Tramontana", "NE": "Gregal", "E": "Levante", "SE": "Siroco", "S": "Mediodía", "SW": "Garbí", "W": "Poniente", "NW": "Mistral" },
+    "pause": "Pausar el vídeo",
+    "play": "Reanudar el vídeo",
+    "dirs": {
+      "N": "Tramontana",
+      "NE": "Gregal",
+      "E": "Levante",
+      "SE": "Siroco",
+      "S": "Mediodía",
+      "SW": "Garbí",
+      "W": "Poniente",
+      "NW": "Mistral"
+    },
     "b0": "Mar en calma: kayak, paddle surf y banana.",
     "offshore": "El viento sopla de tierra y aleja de la orilla: pregúntanos antes de salir.",
     "b1": "Brisa suave: buen día para tu primera clase de windsurf.",
@@ -94,9 +133,21 @@
     "unavailable": "Ahora mismo no podemos leer la previsión. Escríbenos por WhatsApp y te decimos cómo está el mar.",
     "guideTitle": "Los vientos de esta costa",
     "guide": [
-      { "name": "Garbí", "dir": "Suroeste", "text": "La brisa de las tardes de verano. Entra desde el mar, sube a mediodía y suele aflojar al atardecer." },
-      { "name": "Mistral", "dir": "Noroeste", "text": "Seco y racheado. Sopla de tierra hacia el mar, así que aleja de la orilla: no es viento para principiantes." },
-      { "name": "Levante", "dir": "Este", "text": "Llega con ola. Cuando dura varios días deja el mar revuelto aunque el viento ya haya bajado." }
+      {
+        "name": "Garbí",
+        "dir": "Suroeste",
+        "text": "La brisa de las tardes de verano. Entra desde el mar, sube a mediodía y suele aflojar al atardecer."
+      },
+      {
+        "name": "Mistral",
+        "dir": "Noroeste",
+        "text": "Seco y racheado. Sopla de tierra hacia el mar, así que aleja de la orilla: no es viento para principiantes."
+      },
+      {
+        "name": "Levante",
+        "dir": "Este",
+        "text": "Llega con ola. Cuando dura varios días deja el mar revuelto aunque el viento ya haya bajado."
+      }
     ]
   },
   "school": {
@@ -120,8 +171,15 @@
       "seoDesc": "Clases de windsurf en Playa Larga, Tarragona: 90 € la hora individual o 50 € por persona en grupo de 3. Para empezar de cero o mejorar.",
       "h1": "Curso de windsurf en Playa Larga",
       "short": "Una tabla, una vela y el viento. Empiezas de pie en la arena y acabas la clase navegando.",
-      "body": ["La primera parte es en tierra: cómo se levanta la vela, dónde van los pies y qué hacer cuando el viento aprieta. Después entras al agua con una tabla ancha y estable y una vela pequeña.", "Puedes venir solo o montar un grupo de tres y repartir el coste. Si ya navegas, la clase se centra en lo que quieras trabajar: virada, trasluchada o los primeros planeos."],
-      "tips": ["Trae bañador, toalla y crema solar.", "Reserva con antelación: el día se ajusta al viento.", "Fuera del verano damos clases con cita previa."],
+      "body": [
+        "La primera parte es en tierra: cómo se levanta la vela, dónde van los pies y qué hacer cuando el viento aprieta. Después entras al agua con una tabla ancha y estable y una vela pequeña.",
+        "Puedes venir solo o montar un grupo de tres y repartir el coste. Si ya navegas, la clase se centra en lo que quieras trabajar: virada, trasluchada o los primeros planeos."
+      ],
+      "tips": [
+        "Trae bañador, toalla y crema solar.",
+        "Reserva con antelación: el día se ajusta al viento.",
+        "Fuera del verano damos clases con cita previa."
+      ],
       "alt": "Dos windsurfistas planeando entre olas con la vela inclinada"
     },
     "wing-foil": {
@@ -130,8 +188,15 @@
       "seoDesc": "Aprende wing foil en Tarragona en tres fases: ala y tabla grande en Playa Larga, foil con lancha en el puerto y, al final, todo junto sobre el agua.",
       "h1": "Curso de wing foil en tres fases",
       "short": "Un ala en las manos y un foil bajo la tabla. Cuando coge velocidad, la tabla se levanta y deja de tocar el agua.",
-      "body": ["Separamos el aprendizaje en tres fases para que no tengas que aprenderlo todo el mismo día. Primero dominas el ala, luego el vuelo y al final los juntas.", "La fase del foil se hace remolcado por la lancha desde el Puerto Deportivo: sin ala en las manos, solo te ocupas del equilibrio."],
-      "tips": ["Haber hecho windsurf o paddle surf ayuda, pero no es obligatorio.", "El precio depende de la fase: pregúntanos.", "Dinos tu nivel por WhatsApp y te decimos por qué fase empezar."],
+      "body": [
+        "Separamos el aprendizaje en tres fases para que no tengas que aprenderlo todo el mismo día. Primero dominas el ala, luego el vuelo y al final los juntas.",
+        "La fase del foil se hace remolcado por la lancha desde el Puerto Deportivo: sin ala en las manos, solo te ocupas del equilibrio."
+      ],
+      "tips": [
+        "Haber hecho windsurf o paddle surf ayuda, pero no es obligatorio.",
+        "El precio depende de la fase: pregúntanos.",
+        "Dinos tu nivel por WhatsApp y te decimos por qué fase empezar."
+      ],
       "alt": "Persona volando sobre el agua con una tabla de foil y un ala roja y blanca"
     },
     "esqui-wake": {
@@ -140,8 +205,15 @@
       "seoDesc": "Esquí náutico y wakeboard en el Puerto Deportivo de Tarragona. Estiradas de 12 minutos por 75 € y microcurso de salida del agua por 150 €.",
       "h1": "Esquí náutico y wakeboard en el puerto de Tarragona",
       "short": "La lancha tira y tú te levantas. Con esquís o con tabla, en estiradas de 12 minutos.",
-      "body": ["Lo difícil es salir del agua. Si es tu primera vez, el microcurso se dedica solo a eso: posición, brazos estirados y dejar que la lancha haga el trabajo.", "Si ya sabes, reserva estiradas de 12 minutos y elige esquí o wakeboard."],
-      "tips": ["Doce minutos seguidos cansan más de lo que parece.", "Salimos del Moll de Costa, amarre 3.", "El precio es por estirada, no por persona a bordo."],
+      "body": [
+        "Lo difícil es salir del agua. Si es tu primera vez, el microcurso se dedica solo a eso: posición, brazos estirados y dejar que la lancha haga el trabajo.",
+        "Si ya sabes, reserva estiradas de 12 minutos y elige esquí o wakeboard."
+      ],
+      "tips": [
+        "Doce minutos seguidos cansan más de lo que parece.",
+        "Salimos del Moll de Costa, amarre 3.",
+        "El precio es por estirada, no por persona a bordo."
+      ],
       "alt": "Lancha roja y blanca de la escuela con su patrón a bordo"
     },
     "banana-boat": {
@@ -150,8 +222,15 @@
       "seoDesc": "Banana boat desde el Puerto Deportivo de Tarragona. 12 minutos por 20 € por persona, hasta 10 personas en cada salida. Reserva por WhatsApp.",
       "h1": "Banana boat en Tarragona",
       "short": "Diez plazas, una lancha y doce minutos agarrados al asa. En alguna curva, más de uno acaba en el agua.",
-      "body": ["Os sentáis en fila, la lancha acelera y el resto depende de las curvas. Lleváis chaleco y casco durante toda la salida.", "Es la salida más pedida por grupos de amigos y despedidas. Si sois más de diez, se encadenan varias."],
-      "tips": ["Deja el móvil y las gafas en tierra.", "Si vienes con niños, pregúntanos antes la edad mínima.", "En julio y agosto, reserva con unos días de margen."],
+      "body": [
+        "Os sentáis en fila, la lancha acelera y el resto depende de las curvas. Lleváis chaleco y casco durante toda la salida.",
+        "Es la salida más pedida por grupos de amigos y despedidas. Si sois más de diez, se encadenan varias."
+      ],
+      "tips": [
+        "Deja el móvil y las gafas en tierra.",
+        "Si vienes con niños, pregúntanos antes la edad mínima.",
+        "En julio y agosto, reserva con unos días de margen."
+      ],
       "alt": "Grupo con casco y chaleco sobre una banana amarilla remolcada por la lancha"
     },
     "kayak": {
@@ -160,8 +239,15 @@
       "seoDesc": "Alquiler de kayak en Playa Larga, Tarragona: 25 € la hora, 70 € medio día y 100 € el día entero. Kayaks de hasta 4 plazas.",
       "h1": "Alquiler de kayak en Playa Larga",
       "short": "Sales desde la arena y remas a tu ritmo, con la playa y los pinos a un lado.",
-      "body": ["El kayak es la forma más tranquila de ver esta costa desde el agua. Hay modelos de hasta cuatro plazas, así que cabe una familia.", "Antes de salir te explicamos cómo remar, hasta dónde ir y qué mirar en el viento para que la vuelta no cueste."],
-      "tips": ["Por la mañana el mar suele estar más plano.", "Lleva agua, gorra y crema solar.", "Para una excursión larga compensa el medio día."],
+      "body": [
+        "El kayak es la forma más tranquila de ver esta costa desde el agua. Hay modelos de hasta cuatro plazas, así que cabe una familia.",
+        "Antes de salir te explicamos cómo remar, hasta dónde ir y qué mirar en el viento para que la vuelta no cueste."
+      ],
+      "tips": [
+        "Por la mañana el mar suele estar más plano.",
+        "Lleva agua, gorra y crema solar.",
+        "Para una excursión larga compensa el medio día."
+      ],
       "alt": "Dos personas remando en un kayak amarillo cerca de la costa"
     },
     "alquiler-windsurf": {
@@ -170,8 +256,15 @@
       "seoDesc": "Alquiler de tabla y vela de windsurf en Playa Larga, Tarragona, por 25 € la hora. Material según tu nivel y el viento del día.",
       "h1": "Alquiler de material de windsurf",
       "short": "Tabla y vela según tu peso, tu nivel y el viento que haga ese día.",
-      "body": ["Dinos cuánto pesas y qué has navegado, y te montamos el equipo que toca para el viento de ese día.", "Si todavía no sabes navegar, empieza por una clase: aprenderás antes y con menos remojones."],
-      "tips": ["Pensado para quien ya sabe virar y volver a la playa.", "Mira la previsión en la página de viento.", "Avisa por WhatsApp para tener el equipo listo."],
+      "body": [
+        "Dinos cuánto pesas y qué has navegado, y te montamos el equipo que toca para el viento de ese día.",
+        "Si todavía no sabes navegar, empieza por una clase: aprenderás antes y con menos remojones."
+      ],
+      "tips": [
+        "Pensado para quien ya sabe virar y volver a la playa.",
+        "Mira la previsión en la página de viento.",
+        "Avisa por WhatsApp para tener el equipo listo."
+      ],
       "alt": "Windsurfista con vela verde y amarilla planeando junto a una boya"
     },
     "alquiler-surf": {
@@ -180,8 +273,15 @@
       "seoDesc": "Alquiler de tablas de paddle surf y surf en Playa Larga, Tarragona: 25 € la hora, 70 € medio día y 100 € el día entero.",
       "h1": "Alquiler de paddle surf y tablas de surf",
       "short": "Con el mar plano, paddle surf. Cuando entra ola, la tabla de surf.",
-      "body": ["El paddle surf se aprende en diez minutos: empiezas de rodillas, encuentras el equilibrio y te pones de pie.", "Los días de ola también tenemos tablas de surf y de bodysurf. Te decimos cuál encaja con el mar que haya."],
-      "tips": ["A primera hora hay menos viento y menos gente.", "Usa siempre la correa que une la tabla a tu tobillo.", "Si nunca lo has probado, te enseñamos lo básico en la orilla."],
+      "body": [
+        "El paddle surf se aprende en diez minutos: empiezas de rodillas, encuentras el equilibrio y te pones de pie.",
+        "Los días de ola también tenemos tablas de surf y de bodysurf. Te decimos cuál encaja con el mar que haya."
+      ],
+      "tips": [
+        "A primera hora hay menos viento y menos gente.",
+        "Usa siempre la correa que une la tabla a tu tobillo.",
+        "Si nunca lo has probado, te enseñamos lo básico en la orilla."
+      ],
       "alt": "Hombre remando de pie sobre una tabla de paddle surf frente a Playa Larga"
     },
     "paseos-barco": {
@@ -190,8 +290,15 @@
       "seoDesc": "Paseo en lancha con patrón desde el Puerto Deportivo de Tarragona: 200 € la hora para hasta 6 personas. Sin necesidad de titulación.",
       "h1": "Paseos en barco con patrón",
       "short": "Una lancha con patrón para vosotros solos, hasta seis personas.",
-      "body": ["Salís del Moll de Costa y recorréis la costa de Tarragona. El patrón conduce; no necesitáis titulación.", "El precio es por la lancha, no por persona, así que entre seis sale a poco más de 33 € por cabeza la hora."],
-      "tips": ["La ruta se decide ese mismo día según el viento.", "Trae toalla y una sudadera: en marcha refresca.", "Se puede combinar con esquí náutico o wakeboard."],
+      "body": [
+        "Salís del Moll de Costa y recorréis la costa de Tarragona. El patrón conduce; no necesitáis titulación.",
+        "El precio es por la lancha, no por persona, así que entre seis sale a poco más de 33 € por cabeza la hora."
+      ],
+      "tips": [
+        "La ruta se decide ese mismo día según el viento.",
+        "Trae toalla y una sudadera: en marcha refresca.",
+        "Se puede combinar con esquí náutico o wakeboard."
+      ],
       "alt": "Lancha roja y blanca fondeada con el patrón de pie"
     },
     "big-paddle-surf": {
@@ -200,17 +307,36 @@
       "seoDesc": "Tabla gigante de paddle surf para hasta 12 personas en Playa Larga, Tarragona. 100 € la hora por tabla, también en formato de hasta 5 personas.",
       "h1": "Big paddle surf para grupos",
       "short": "Una tabla gigante para doce. O remáis a la vez o no se mueve.",
-      "body": ["Subís todos, repartimos los remos y lo primero es ponerse de acuerdo. Luego llegan las carreras y los empujones.", "Hay una tabla para hasta doce personas y otra más pequeña para hasta cinco. El precio es por tabla."],
-      "tips": ["Entre doce sale a menos de 9 € por persona.", "Buena opción para despedidas y equipos de empresa.", "Se hace con el mar en calma."],
+      "body": [
+        "Subís todos, repartimos los remos y lo primero es ponerse de acuerdo. Luego llegan las carreras y los empujones.",
+        "Hay una tabla para hasta doce personas y otra más pequeña para hasta cinco. El precio es por tabla."
+      ],
+      "tips": [
+        "Entre doce sale a menos de 9 € por persona.",
+        "Buena opción para despedidas y equipos de empresa.",
+        "Se hace con el mar en calma."
+      ],
       "alt": "Grupo remando de rodillas sobre una tabla gigante de paddle surf"
     }
   },
   "phases": {
     "title": "Las tres fases",
     "items": [
-      { "title": "Ala y tabla grande", "text": "Aprendes a manejar el ala sobre una tabla ancha, sin foil.", "place": "Playa Larga" },
-      { "title": "Foil con lancha", "text": "La lancha te remolca y practicas el vuelo sin ala.", "place": "Puerto Deportivo" },
-      { "title": "Ala y foil", "text": "Juntas las dos cosas y vuelas con el viento.", "place": "Playa Larga" }
+      {
+        "title": "Ala y tabla grande",
+        "text": "Aprendes a manejar el ala sobre una tabla ancha, sin foil.",
+        "place": "Playa Larga"
+      },
+      {
+        "title": "Foil con lancha",
+        "text": "La lancha te remolca y practicas el vuelo sin ala.",
+        "place": "Puerto Deportivo"
+      },
+      {
+        "title": "Ala y foil",
+        "text": "Juntas las dos cosas y vuelas con el viento.",
+        "place": "Playa Larga"
+      }
     ]
   },
   "gear": {
@@ -218,11 +344,26 @@
     "text": "Gira el equipo y toca cada parte. Son las palabras que oirás en la primera clase.",
     "hint": "Arrastra para girar",
     "parts": {
-      "sail": { "name": "Vela", "text": "Recoge el viento. Para aprender se usan tamaños pequeños, que pesan poco." },
-      "mast": { "name": "Mástil", "text": "Sostiene la vela y gira en todas direcciones sobre su base. Inclinarlo es lo que cambia el rumbo." },
-      "boom": { "name": "Botavara", "text": "El arco donde pones las manos. Acercarla o soltarla da o quita potencia." },
-      "board": { "name": "Tabla", "text": "Cuanto más ancha, más estable. La tuya del primer día será de las grandes." },
-      "fin": { "name": "Aleta", "text": "Va debajo, atrás. Evita que la tabla se vaya de lado." }
+      "sail": {
+        "name": "Vela",
+        "text": "Recoge el viento. Para aprender se usan tamaños pequeños, que pesan poco."
+      },
+      "mast": {
+        "name": "Mástil",
+        "text": "Sostiene la vela y gira en todas direcciones sobre su base. Inclinarlo es lo que cambia el rumbo."
+      },
+      "boom": {
+        "name": "Botavara",
+        "text": "El arco donde pones las manos. Acercarla o soltarla da o quita potencia."
+      },
+      "board": {
+        "name": "Tabla",
+        "text": "Cuanto más ancha, más estable. La tuya del primer día será de las grandes."
+      },
+      "fin": {
+        "name": "Aleta",
+        "text": "Va debajo, atrás. Evita que la tabla se vaya de lado."
+      }
     }
   },
   "groups": {
@@ -233,10 +374,26 @@
     "cta": "Pedir presupuesto",
     "photoAlt": "Grupo escolar con camisetas azules saludando en la arena de Playa Larga",
     "items": {
-      "colegios": { "title": "Colegios", "text": "Varias estaciones náuticas funcionan a la vez y cada grupo va cambiando, para que nadie se quede esperando. Es el formato de las salidas de fin de curso.", "fact": "Hasta 50 alumnos en el agua a la vez y más de 100 rotando entre agua y tierra." },
-      "team-building": { "title": "Empresas", "text": "Actividades por equipos en el mar, como big paddle surf, kayak o banana. El programa se monta según el tiempo que tengáis.", "fact": "Para empresas de cualquier tamaño y para todos los niveles." },
-      "amigos": { "title": "Amigos", "text": "Elegís dos o tres actividades y las encadenamos para que paséis la mañana o la tarde en el agua.", "fact": "Si combináis playa y puerto, contad con el desplazamiento entre los dos puntos." },
-      "despedidas": { "title": "Despedidas", "text": "Banana, big paddle surf o una lancha para vosotros solos. Lo que lleve después la noche ya es cosa vuestra.", "fact": "La lancha admite hasta 6 personas; la banana, 10; el big paddle, 12." }
+      "colegios": {
+        "title": "Colegios",
+        "text": "Varias estaciones náuticas funcionan a la vez y cada grupo va cambiando, para que nadie se quede esperando. Es el formato de las salidas de fin de curso.",
+        "fact": "Hasta 50 alumnos en el agua a la vez y más de 100 rotando entre agua y tierra."
+      },
+      "team-building": {
+        "title": "Empresas",
+        "text": "Actividades por equipos en el mar, como big paddle surf, kayak o banana. El programa se monta según el tiempo que tengáis.",
+        "fact": "Para empresas de cualquier tamaño y para todos los niveles."
+      },
+      "amigos": {
+        "title": "Amigos",
+        "text": "Elegís dos o tres actividades y las encadenamos para que paséis la mañana o la tarde en el agua.",
+        "fact": "Si combináis playa y puerto, contad con el desplazamiento entre los dos puntos."
+      },
+      "despedidas": {
+        "title": "Despedidas",
+        "text": "Banana, big paddle surf o una lancha para vosotros solos. Lo que lleve después la noche ya es cosa vuestra.",
+        "fact": "La lancha admite hasta 6 personas; la banana, 10; el big paddle, 12."
+      }
     }
   },
   "reviews": {
@@ -244,19 +401,49 @@
     "more": "Leer entera",
     "less": "Mostrar menos",
     "items": [
-      { "name": "Anna López", "text": "Hemos sido un grupo escolar de 40 personas. 16 de los cuales son franceses. El trato de gestión anterior a la actividad estupendo, confianza al 100%. La actividad espectacular, muy buen trato, muy buenos profesionales y la actividad muy divertida! La recomiendo al 100%" },
-      { "name": "Olivia Pereda", "text": "Hicimos con ellos varias actividades en familia con los niños: Banana Boat y pádel surf y genial! Muy bien organizado, las explicaciones, todo! Los chicos majísimos!!! Jose es una pasada!! Enhorabuena por vuestro equipo!! Repetiremos!!!!" },
-      { "name": "artoleta", "text": "Pasamos una mañana fantástica practicando foil con la lancha, los monitores muy profesionales y siempre muy atentos a que todos aprendieramos al máximo, muy recomendable!" },
-      { "name": "Gloria González", "text": "Excelente equipo, contacté con ellos buscando en Google, envié un mensaje y me contestó Eneko, muy amable, me lo explicó todo genial y nos recomendó dónde aparcar y un trato excelente. Al llegar nos encontramos con un equipo estupendo el cual nos trató súper bien. Pasamos un rato súper divertido, recomiendo muchísimo el Big Paddle, tal como me recomendó Eneko, fue genial. Tuvimos suerte de encontrar en el mar a Eneko el cual nos grabó un súper vídeo que llevaremos en el recuerdo. Una despedida de soltera por todo lo alto gracias a ellos. Gracias chicos, con ganas de repetir." }
+      {
+        "name": "Anna López",
+        "text": "Hemos sido un grupo escolar de 40 personas. 16 de los cuales son franceses. El trato de gestión anterior a la actividad estupendo, confianza al 100%. La actividad espectacular, muy buen trato, muy buenos profesionales y la actividad muy divertida! La recomiendo al 100%"
+      },
+      {
+        "name": "Olivia Pereda",
+        "text": "Hicimos con ellos varias actividades en familia con los niños: Banana Boat y pádel surf y genial! Muy bien organizado, las explicaciones, todo! Los chicos majísimos!!! Jose es una pasada!! Enhorabuena por vuestro equipo!! Repetiremos!!!!"
+      },
+      {
+        "name": "artoleta",
+        "text": "Pasamos una mañana fantástica practicando foil con la lancha, los monitores muy profesionales y siempre muy atentos a que todos aprendieramos al máximo, muy recomendable!"
+      },
+      {
+        "name": "Gloria González",
+        "text": "Excelente equipo, contacté con ellos buscando en Google, envié un mensaje y me contestó Eneko, muy amable, me lo explicó todo genial y nos recomendó dónde aparcar y un trato excelente. Al llegar nos encontramos con un equipo estupendo el cual nos trató súper bien. Pasamos un rato súper divertido, recomiendo muchísimo el Big Paddle, tal como me recomendó Eneko, fue genial. Tuvimos suerte de encontrar en el mar a Eneko el cual nos grabó un súper vídeo que llevaremos en el recuerdo. Una despedida de soltera por todo lo alto gracias a ellos. Gracias chicos, con ganas de repetir."
+      }
     ]
   },
   "faq": [
-    { "q": "¿Necesito experiencia previa?", "a": "No para la banana, el kayak, el paddle surf ni la primera clase de windsurf. Para alquilar material de windsurf por tu cuenta sí conviene que ya sepas navegar y volver a la playa." },
-    { "q": "¿Desde dónde sale cada actividad?", "a": "Windsurf, kayak, paddle surf y big paddle surf, desde Playa Larga, junto al Camping Las Palmeras. Banana boat, esquí náutico, wakeboard y paseos en barco, desde el Moll de Costa, en el puerto de Tarragona. El wing foil usa los dos puntos." },
-    { "q": "¿Cuánto cuesta una clase de windsurf?", "a": "La clase individual cuesta 90 € la hora. En grupo de tres son 50 € por persona y hora." },
-    { "q": "¿Qué pasa si no hay viento?", "a": "Escríbenos el día antes y miramos la previsión contigo. Con el mar en calma se puede hacer kayak, paddle surf, banana o big paddle surf." },
-    { "q": "¿Abrís en invierno?", "a": "El horario fijo es el de verano. El resto del año damos cursos con cita previa por WhatsApp o por teléfono." },
-    { "q": "¿Cómo se reserva?", "a": "Por WhatsApp o por teléfono, en el 609 874 869. En la web preparas el mensaje con la actividad, el día y las personas; no se paga nada online." }
+    {
+      "q": "¿Necesito experiencia previa?",
+      "a": "No para la banana, el kayak, el paddle surf ni la primera clase de windsurf. Para alquilar material de windsurf por tu cuenta sí conviene que ya sepas navegar y volver a la playa."
+    },
+    {
+      "q": "¿Desde dónde sale cada actividad?",
+      "a": "Windsurf, kayak, paddle surf y big paddle surf, desde Playa Larga, junto al Camping Las Palmeras. Banana boat, esquí náutico, wakeboard y paseos en barco, desde el Moll de Costa, en el puerto de Tarragona. El wing foil usa los dos puntos."
+    },
+    {
+      "q": "¿Cuánto cuesta una clase de windsurf?",
+      "a": "La clase individual cuesta 90 € la hora. En grupo de tres son 50 € por persona y hora."
+    },
+    {
+      "q": "¿Qué pasa si no hay viento?",
+      "a": "Escríbenos el día antes y miramos la previsión contigo. Con el mar en calma se puede hacer kayak, paddle surf, banana o big paddle surf."
+    },
+    {
+      "q": "¿Abrís en invierno?",
+      "a": "El horario fijo es el de verano. El resto del año damos cursos con cita previa por WhatsApp o por teléfono."
+    },
+    {
+      "q": "¿Cómo se reserva?",
+      "a": "Por WhatsApp o por teléfono, en el 609 874 869. En la web preparas el mensaje con la actividad, el día y las personas; no se paga nada online."
+    }
   ],
   "planner": {
     "what": "Actividad",
@@ -295,5 +482,8 @@
     "cookies": "Cookies",
     "design": "Diseño web"
   },
-  "notFound": { "title": "Esta página se la ha llevado el viento", "text": "La dirección no existe o ha cambiado. Desde aquí puedes seguir:" }
+  "notFound": {
+    "title": "Esta página se la ha llevado el viento",
+    "text": "La dirección no existe o ha cambiado. Desde aquí puedes seguir:"
+  }
 }

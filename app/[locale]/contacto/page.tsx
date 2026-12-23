@@ -21,7 +21,7 @@ export default async function Contact({ params }: Props) {
   const c = dict.contact;
   return (
     <>
-      <PageHead title={c.h1} lead={c.lead}>
+      <PageHead title={c.h1} lead={c.lead} photo={{ src: "/images/base-playa-larga.jpg", w: 1400, h: 933, focus: "50% 60%" }}>
         <div className="mt-8 grid gap-10 lg:grid-cols-[1.4fr_1fr] lg:items-end">
           <div className="flex flex-wrap gap-3">
             <a href={SITE.whatsapp} target="_blank" rel="noreferrer" className="boton boton-carpa"><WhatsAppIcon />WhatsApp</a>
@@ -30,13 +30,13 @@ export default async function Contact({ params }: Props) {
           </div>
           <div>
             <h2 className="text-lg font-bold">{dict.schedule.title}</h2>
-            <p className="mt-1 text-tinta-2">{dict.schedule.week}<br />{dict.schedule.weekend}<br />{dict.schedule.winter}</p>
+            <p className="mt-1 text-white/90">{dict.schedule.week}<br />{dict.schedule.weekend}<br />{dict.schedule.winter}</p>
           </div>
         </div>
       </PageHead>
       <PlannerSection locale={locale} dict={dict} />
-      <section className="marco py-20 lg:py-28">
-        <h2 className="t-2 titular mb-10 lg:mb-14">{c.arriveTitle}</h2>
+      <section className="marco py-24 lg:py-40">
+        <h2 data-m="titulo" className="t-1 mb-12 lg:mb-20">{c.arriveTitle}</h2>
         <Places dict={dict} />
         <p className="mt-12 max-w-[60ch]">
           {c.parking}{" "}

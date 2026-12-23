@@ -9,9 +9,9 @@ export const slugNames = (dict: Dictionary) => Object.fromEntries(ALL_SLUGS.map(
 export async function PlannerSection({ locale, dict, initial }: { locale: Locale; dict: Dictionary; initial?: Slug | "grupo" }) {
   const es = await getDictionary("es");
   return (
-    <section id="reserva" aria-labelledby="reserva-titulo" className="bg-escuma py-20 lg:py-28">
+    <section id="reserva" aria-labelledby="reserva-titulo" className="bg-arena py-24 lg:py-40">
       <div className="marco">
-        <h2 id="reserva-titulo" className="t-2 titular mb-10 lg:mb-14">{dict.home.planTitle}</h2>
+        <h2 id="reserva-titulo" data-m="titulo" className="t-1 mb-12 max-w-[12ch] lg:mb-20">{dict.home.planTitle}</h2>
         <Planner locale={locale} t={dict.planner} units={dict.units} nav={dict.nav} onRequest={dict.common.onRequest} names={slugNames(dict)} es={{ t: es.planner, names: slugNames(es) }} initial={initial} />
       </div>
     </section>

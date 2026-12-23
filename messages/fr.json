@@ -17,9 +17,18 @@
     "close": "Fermer",
     "language": "Langue",
     "others": "Tu peux aussi faire",
-    "newTab": "s'ouvre dans un nouvel onglet"
+    "newTab": "s'ouvre dans un nouvel onglet",
+    "view": "Voir",
+    "motionOn": "Activer les animations",
+    "motionOff": "Réduire les animations"
   },
-  "nav": { "escuela": "École", "actividades": "Activités", "grupos": "Groupes", "viento": "Vent", "contacto": "Contact" },
+  "nav": {
+    "escuela": "École",
+    "actividades": "Activités",
+    "grupos": "Groupes",
+    "viento": "Vent",
+    "contacto": "Contact"
+  },
   "units": {
     "h": "1 heure",
     "half": "demi-journée",
@@ -30,7 +39,15 @@
     "pull12": "tour de 12 min",
     "micro": "mini-cours de sortie de l'eau"
   },
-  "facts": { "price": "Prix", "where": "Lieu", "capacity": "Places", "level": "Niveau", "levelAll": "Débutant accepté", "levelKnow": "Expérience nécessaire", "schedule": "Horaires" },
+  "facts": {
+    "price": "Prix",
+    "where": "Lieu",
+    "capacity": "Places",
+    "level": "Niveau",
+    "levelAll": "Débutant accepté",
+    "levelKnow": "Expérience nécessaire",
+    "schedule": "Horaires"
+  },
   "schedule": {
     "title": "Horaires d'été",
     "week": "Du lundi au vendredi, de 10 h à 14 h",
@@ -38,9 +55,19 @@
     "winter": "Le reste de l'année, cours sur rendez-vous."
   },
   "places": {
-    "playa": { "name": "Playa Larga", "address": "Ctra. N-340, km 1168, à côté du Camping Las Palmeras, Tarragone", "text": "La base de l'école. C'est ici qu'ont lieu les cours de windsurf et de wing foil, et la location de kayaks, de paddles et de matériel de windsurf." },
-    "puerto": { "name": "Port de plaisance de Tarragone", "address": "Moll de Costa, poste 3, Tarragone", "text": "C'est d'ici que partent le bateau et tout ce qu'il tracte : bouée banane, ski nautique, wakeboard, initiation au foil et balades en mer." },
-    "ambas": { "name": "Playa Larga et port de plaisance" }
+    "playa": {
+      "name": "Playa Larga",
+      "address": "Ctra. N-340, km 1168, à côté du Camping Las Palmeras, Tarragone",
+      "text": "La base de l'école. C'est ici qu'ont lieu les cours de windsurf et de wing foil, et la location de kayaks, de paddles et de matériel de windsurf."
+    },
+    "puerto": {
+      "name": "Port de plaisance de Tarragone",
+      "address": "Moll de Costa, poste 3, Tarragone",
+      "text": "C'est d'ici que partent le bateau et tout ce qu'il tracte : bouée banane, ski nautique, wakeboard, initiation au foil et balades en mer."
+    },
+    "ambas": {
+      "name": "Playa Larga et port de plaisance"
+    }
   },
   "home": {
     "seoTitle": "Windsurf Tarragona : école nautique sur la plage de Playa Larga",
@@ -49,7 +76,6 @@
     "lead": "Cours, location et sorties en groupe à Playa Larga et au port de plaisance. Sur l'eau depuis 2004.",
     "ctaPlan": "Prépare ta journée",
     "ctaActivities": "Voir les activités",
-    "sceneAlt": "Scène en 3D d'une personne en windsurf avec une voile jaune devant la côte de Tarragone",
     "schoolTitle": "Apprends avec un moniteur à Playa Larga",
     "schoolText": "Trois disciplines, dès le premier cours. Tu commences sur le sable, tu répètes les gestes au sec et tu entres dans l'eau quand tes mains savent quoi faire.",
     "activitiesTitle": "Un moment sur l'eau, sans cours préalable",
@@ -61,7 +87,11 @@
     "reviewsLink": "Lire les avis sur Google",
     "placesTitle": "Deux points de départ à Tarragone",
     "faqTitle": "Avant de venir",
-    "planTitle": "Prépare ta journée sur l'eau"
+    "planTitle": "Prépare ta journée sur l'eau",
+    "slogan": "Accroche-toi au vent",
+    "filmAlt": "Vidéo de sports nautiques : surf, windsurf, wakeboard, bateau et paddle",
+    "windTitle": "Le vent en ce moment à Playa Larga",
+    "windLink": "Prévisions heure par heure"
   },
   "wind": {
     "label": "Essaie de changer le vent",
@@ -70,9 +100,18 @@
     "knots": "nœuds",
     "from": "secteur",
     "reset": "Revenir au vent réel",
-    "pause": "Mettre l'animation en pause",
-    "play": "Reprendre l'animation",
-    "dirs": { "N": "nord", "NE": "nord-est", "E": "est", "SE": "sud-est", "S": "sud", "SW": "sud-ouest", "W": "ouest", "NW": "nord-ouest" },
+    "pause": "Mettre la vidéo en pause",
+    "play": "Reprendre la vidéo",
+    "dirs": {
+      "N": "nord",
+      "NE": "nord-est",
+      "E": "est",
+      "SE": "sud-est",
+      "S": "sud",
+      "SW": "sud-ouest",
+      "W": "ouest",
+      "NW": "nord-ouest"
+    },
     "b0": "Mer calme : kayak, paddle et banane.",
     "offshore": "Le vent souffle de terre et éloigne du bord : demande-nous avant de sortir.",
     "b1": "Brise légère : bonne journée pour ton premier cours de windsurf.",
@@ -94,9 +133,21 @@
     "unavailable": "Impossible de lire la prévision pour le moment. Écris-nous sur WhatsApp et nous te dirons comment est la mer.",
     "guideTitle": "Les vents de cette côte",
     "guide": [
-      { "name": "Garbí", "dir": "Sud-ouest", "text": "La brise des après-midi d'été. Elle vient de la mer, monte vers midi et tombe en général au coucher du soleil." },
-      { "name": "Mestral", "dir": "Nord-ouest", "text": "Sec et irrégulier. Il souffle de la terre vers le large et t'éloigne du bord : ce n'est pas un vent pour débuter." },
-      { "name": "Llevant", "dir": "Est", "text": "Il amène des vagues. Après quelques jours, la mer reste agitée même quand le vent est retombé." }
+      {
+        "name": "Garbí",
+        "dir": "Sud-ouest",
+        "text": "La brise des après-midi d'été. Elle vient de la mer, monte vers midi et tombe en général au coucher du soleil."
+      },
+      {
+        "name": "Mestral",
+        "dir": "Nord-ouest",
+        "text": "Sec et irrégulier. Il souffle de la terre vers le large et t'éloigne du bord : ce n'est pas un vent pour débuter."
+      },
+      {
+        "name": "Llevant",
+        "dir": "Est",
+        "text": "Il amène des vagues. Après quelques jours, la mer reste agitée même quand le vent est retombé."
+      }
     ]
   },
   "school": {
@@ -120,8 +171,15 @@
       "seoDesc": "Cours de windsurf à Playa Larga, Tarragone : 90 € l'heure en particulier ou 50 € par personne en groupe de 3. Pour débuter ou progresser.",
       "h1": "Cours de windsurf à Playa Larga",
       "short": "Une planche, une voile et le vent. Tu commences debout sur le sable et tu finis le cours en naviguant.",
-      "body": ["La première partie se passe à terre : comment relever la voile, où placer les pieds et que faire quand le vent forcit. Ensuite, tu entres dans l'eau avec une planche large et stable et une petite voile.", "Tu peux venir seul ou former un groupe de trois pour partager le prix. Si tu navigues déjà, le cours porte sur ce que tu veux travailler : virement, empannage ou premiers plannings."],
-      "tips": ["Apporte maillot, serviette et crème solaire.", "Réserve à l'avance : le jour se choisit selon le vent.", "Hors été, nous donnons cours sur rendez-vous."],
+      "body": [
+        "La première partie se passe à terre : comment relever la voile, où placer les pieds et que faire quand le vent forcit. Ensuite, tu entres dans l'eau avec une planche large et stable et une petite voile.",
+        "Tu peux venir seul ou former un groupe de trois pour partager le prix. Si tu navigues déjà, le cours porte sur ce que tu veux travailler : virement, empannage ou premiers plannings."
+      ],
+      "tips": [
+        "Apporte maillot, serviette et crème solaire.",
+        "Réserve à l'avance : le jour se choisit selon le vent.",
+        "Hors été, nous donnons cours sur rendez-vous."
+      ],
       "alt": "Deux windsurfeurs au planning entre les vagues, voile inclinée"
     },
     "wing-foil": {
@@ -130,8 +188,15 @@
       "seoDesc": "Apprends le wing foil à Tarragone en trois étapes : aile et grande planche à Playa Larga, foil derrière le bateau au port, puis les deux ensemble.",
       "h1": "Cours de wing foil en trois étapes",
       "short": "Une aile dans les mains et un foil sous la planche. Avec de la vitesse, la planche se lève et ne touche plus l'eau.",
-      "body": ["Nous séparons l'apprentissage en trois étapes pour que tu n'aies pas tout à apprendre le même jour. D'abord l'aile, puis le vol, et enfin les deux ensemble.", "L'étape du foil se fait derrière le bateau, au départ du port de plaisance. Sans aile dans les mains, tu ne t'occupes que de l'équilibre."],
-      "tips": ["Avoir fait du windsurf ou du paddle aide, mais ce n'est pas obligatoire.", "Le prix dépend de l'étape : demande-nous.", "Donne-nous ton niveau sur WhatsApp et nous te dirons par quelle étape commencer."],
+      "body": [
+        "Nous séparons l'apprentissage en trois étapes pour que tu n'aies pas tout à apprendre le même jour. D'abord l'aile, puis le vol, et enfin les deux ensemble.",
+        "L'étape du foil se fait derrière le bateau, au départ du port de plaisance. Sans aile dans les mains, tu ne t'occupes que de l'équilibre."
+      ],
+      "tips": [
+        "Avoir fait du windsurf ou du paddle aide, mais ce n'est pas obligatoire.",
+        "Le prix dépend de l'étape : demande-nous.",
+        "Donne-nous ton niveau sur WhatsApp et nous te dirons par quelle étape commencer."
+      ],
       "alt": "Personne volant au-dessus de l'eau sur une planche à foil avec une aile rouge et blanche"
     },
     "esqui-wake": {
@@ -140,8 +205,15 @@
       "seoDesc": "Ski nautique et wakeboard au port de plaisance de Tarragone. Tours de 12 minutes à 75 € et mini-cours de sortie de l'eau à 150 €.",
       "h1": "Ski nautique et wakeboard au port de Tarragone",
       "short": "Le bateau tire et tu te lèves. À skis ou sur une planche, par tours de 12 minutes.",
-      "body": ["Le plus dur, c'est de sortir de l'eau. Pour une première fois, le mini-cours ne travaille que cela : la position, les bras tendus et laisser le bateau faire l'effort.", "Si tu sais déjà le faire, réserve des tours de 12 minutes et choisis le ski ou le wakeboard."],
-      "tips": ["Douze minutes d'affilée fatiguent plus qu'on ne croit.", "Départ du Moll de Costa, poste 3.", "Le prix est par tour, pas par personne à bord."],
+      "body": [
+        "Le plus dur, c'est de sortir de l'eau. Pour une première fois, le mini-cours ne travaille que cela : la position, les bras tendus et laisser le bateau faire l'effort.",
+        "Si tu sais déjà le faire, réserve des tours de 12 minutes et choisis le ski ou le wakeboard."
+      ],
+      "tips": [
+        "Douze minutes d'affilée fatiguent plus qu'on ne croit.",
+        "Départ du Moll de Costa, poste 3.",
+        "Le prix est par tour, pas par personne à bord."
+      ],
       "alt": "Bateau rouge et blanc de l'école avec son skipper à bord"
     },
     "banana-boat": {
@@ -150,8 +222,15 @@
       "seoDesc": "Bouée banane au départ du port de plaisance de Tarragone. 12 minutes à 20 € par personne, jusqu'à 10 personnes par sortie. Réserve sur WhatsApp.",
       "h1": "Bouée banane à Tarragone",
       "short": "Dix places, un bateau et douze minutes accrochés à la poignée. Dans un virage ou l'autre, quelqu'un finit à l'eau.",
-      "body": ["Vous vous asseyez en file, le bateau accélère et les virages font le reste. Vous portez gilet et casque pendant toute la sortie.", "C'est la sortie la plus demandée par les groupes d'amis et les enterrements de vie de célibataire. Si vous êtes plus de dix, nous en enchaînons plusieurs."],
-      "tips": ["Laisse ton téléphone et tes lunettes à terre.", "Tu viens avec des enfants ? Demande-nous d'abord l'âge minimum.", "En juillet et en août, réserve quelques jours à l'avance."],
+      "body": [
+        "Vous vous asseyez en file, le bateau accélère et les virages font le reste. Vous portez gilet et casque pendant toute la sortie.",
+        "C'est la sortie la plus demandée par les groupes d'amis et les enterrements de vie de célibataire. Si vous êtes plus de dix, nous en enchaînons plusieurs."
+      ],
+      "tips": [
+        "Laisse ton téléphone et tes lunettes à terre.",
+        "Tu viens avec des enfants ? Demande-nous d'abord l'âge minimum.",
+        "En juillet et en août, réserve quelques jours à l'avance."
+      ],
       "alt": "Groupe avec casques et gilets sur une bouée banane jaune tirée par le bateau"
     },
     "kayak": {
@@ -160,8 +239,15 @@
       "seoDesc": "Location de kayak à Playa Larga, Tarragone : 25 € l'heure, 70 € la demi-journée et 100 € la journée. Kayaks jusqu'à 4 places.",
       "h1": "Location de kayak à Playa Larga",
       "short": "Tu pars du sable et tu pagaies à ton rythme, avec la plage et les pins à côté de toi.",
-      "body": ["Le kayak est la façon la plus tranquille de voir cette côte depuis l'eau. Certains modèles ont jusqu'à quatre places : une famille y tient.", "Avant le départ, nous t'expliquons comment pagayer, jusqu'où aller et ce qu'il faut surveiller dans le vent pour que le retour reste facile."],
-      "tips": ["Le matin, la mer est en général plus plate.", "Emporte de l'eau, une casquette et de la crème solaire.", "Pour une longue sortie, la demi-journée revient moins cher."],
+      "body": [
+        "Le kayak est la façon la plus tranquille de voir cette côte depuis l'eau. Certains modèles ont jusqu'à quatre places : une famille y tient.",
+        "Avant le départ, nous t'expliquons comment pagayer, jusqu'où aller et ce qu'il faut surveiller dans le vent pour que le retour reste facile."
+      ],
+      "tips": [
+        "Le matin, la mer est en général plus plate.",
+        "Emporte de l'eau, une casquette et de la crème solaire.",
+        "Pour une longue sortie, la demi-journée revient moins cher."
+      ],
       "alt": "Deux personnes pagayant dans un kayak jaune près de la côte"
     },
     "alquiler-windsurf": {
@@ -170,8 +256,15 @@
       "seoDesc": "Location de planche et de voile de windsurf à Playa Larga, Tarragone, à 25 € l'heure. Matériel selon ton niveau et le vent du jour.",
       "h1": "Location de matériel de windsurf",
       "short": "Planche et voile selon ton poids, ton niveau et le vent du jour.",
-      "body": ["Dis-nous combien tu pèses et ce que tu as déjà navigué, et nous te préparons le matériel adapté au vent du jour.", "Si tu ne sais pas encore naviguer, commence par un cours : tu apprendras plus vite et tu tomberas moins."],
-      "tips": ["Pour ceux qui savent déjà virer et revenir à la plage.", "Regarde la prévision sur la page du vent.", "Préviens-nous sur WhatsApp pour que le matériel soit prêt."],
+      "body": [
+        "Dis-nous combien tu pèses et ce que tu as déjà navigué, et nous te préparons le matériel adapté au vent du jour.",
+        "Si tu ne sais pas encore naviguer, commence par un cours : tu apprendras plus vite et tu tomberas moins."
+      ],
+      "tips": [
+        "Pour ceux qui savent déjà virer et revenir à la plage.",
+        "Regarde la prévision sur la page du vent.",
+        "Préviens-nous sur WhatsApp pour que le matériel soit prêt."
+      ],
       "alt": "Windsurfeur avec une voile verte et jaune au planning près d'une bouée"
     },
     "alquiler-surf": {
@@ -180,8 +273,15 @@
       "seoDesc": "Location de planches de paddle et de surf à Playa Larga, Tarragone : 25 € l'heure, 70 € la demi-journée et 100 € la journée.",
       "h1": "Location de paddle et de planches de surf",
       "short": "Quand la mer est plate, le paddle. Quand les vagues arrivent, la planche de surf.",
-      "body": ["Le paddle s'apprend en dix minutes : tu commences à genoux, tu trouves l'équilibre et tu te mets debout.", "Les jours de vagues, nous avons aussi des planches de surf et de bodysurf. Nous te disons laquelle convient à la mer du jour."],
-      "tips": ["Tôt le matin, il y a moins de vent et moins de monde.", "Garde toujours le leash qui relie la planche à ta cheville.", "Jamais essayé ? Nous te montrons les bases au bord de l'eau."],
+      "body": [
+        "Le paddle s'apprend en dix minutes : tu commences à genoux, tu trouves l'équilibre et tu te mets debout.",
+        "Les jours de vagues, nous avons aussi des planches de surf et de bodysurf. Nous te disons laquelle convient à la mer du jour."
+      ],
+      "tips": [
+        "Tôt le matin, il y a moins de vent et moins de monde.",
+        "Garde toujours le leash qui relie la planche à ta cheville.",
+        "Jamais essayé ? Nous te montrons les bases au bord de l'eau."
+      ],
       "alt": "Homme pagayant debout sur un paddle devant Playa Larga"
     },
     "paseos-barco": {
@@ -190,8 +290,15 @@
       "seoDesc": "Balade en bateau avec skipper au départ du port de Tarragone : 200 € l'heure jusqu'à 6 personnes. Sans permis bateau.",
       "h1": "Balades en bateau avec skipper",
       "short": "Un bateau avec skipper rien que pour vous, jusqu'à six personnes.",
-      "body": ["Vous partez du Moll de Costa et vous longez la côte de Tarragone. Le skipper conduit : pas besoin de permis.", "Le prix est celui du bateau, pas par personne. À six, cela fait un peu plus de 33 € chacun par heure."],
-      "tips": ["Le trajet se décide le jour même selon le vent.", "Prends une serviette et un pull : il fait frais en route.", "Se combine avec le ski nautique ou le wakeboard."],
+      "body": [
+        "Vous partez du Moll de Costa et vous longez la côte de Tarragone. Le skipper conduit : pas besoin de permis.",
+        "Le prix est celui du bateau, pas par personne. À six, cela fait un peu plus de 33 € chacun par heure."
+      ],
+      "tips": [
+        "Le trajet se décide le jour même selon le vent.",
+        "Prends une serviette et un pull : il fait frais en route.",
+        "Se combine avec le ski nautique ou le wakeboard."
+      ],
       "alt": "Bateau rouge et blanc à l'ancre avec le skipper debout"
     },
     "big-paddle-surf": {
@@ -200,17 +307,36 @@
       "seoDesc": "Paddle géant jusqu'à 12 personnes à Playa Larga, Tarragone. 100 € l'heure par planche, avec un format plus petit jusqu'à 5 personnes.",
       "h1": "Paddle géant pour les groupes",
       "short": "Une planche géante pour douze. Soit vous pagayez ensemble, soit elle ne bouge pas.",
-      "body": ["Tout le monde monte, nous distribuons les pagaies et il faut d'abord se mettre d'accord. Les courses et les bousculades viennent ensuite.", "Il y a une planche jusqu'à douze personnes et une plus petite jusqu'à cinq. Le prix est par planche."],
-      "tips": ["À douze, cela revient à moins de 9 € par personne.", "Bonne option pour les enterrements de vie de célibataire et les équipes d'entreprise.", "Se pratique par mer calme."],
+      "body": [
+        "Tout le monde monte, nous distribuons les pagaies et il faut d'abord se mettre d'accord. Les courses et les bousculades viennent ensuite.",
+        "Il y a une planche jusqu'à douze personnes et une plus petite jusqu'à cinq. Le prix est par planche."
+      ],
+      "tips": [
+        "À douze, cela revient à moins de 9 € par personne.",
+        "Bonne option pour les enterrements de vie de célibataire et les équipes d'entreprise.",
+        "Se pratique par mer calme."
+      ],
       "alt": "Groupe pagayant à genoux sur un paddle géant"
     }
   },
   "phases": {
     "title": "Les trois étapes",
     "items": [
-      { "title": "Aile et grande planche", "text": "Tu apprends à manier l'aile sur une planche large, sans foil.", "place": "Playa Larga" },
-      { "title": "Foil derrière le bateau", "text": "Le bateau te tracte et tu t'entraînes à voler sans aile.", "place": "Port de plaisance" },
-      { "title": "Aile et foil", "text": "Tu réunis les deux et tu voles avec le vent.", "place": "Playa Larga" }
+      {
+        "title": "Aile et grande planche",
+        "text": "Tu apprends à manier l'aile sur une planche large, sans foil.",
+        "place": "Playa Larga"
+      },
+      {
+        "title": "Foil derrière le bateau",
+        "text": "Le bateau te tracte et tu t'entraînes à voler sans aile.",
+        "place": "Port de plaisance"
+      },
+      {
+        "title": "Aile et foil",
+        "text": "Tu réunis les deux et tu voles avec le vent.",
+        "place": "Playa Larga"
+      }
     ]
   },
   "gear": {
@@ -218,11 +344,26 @@
     "text": "Fais tourner le gréement et touche chaque partie. Ce sont les mots que tu entendras au premier cours.",
     "hint": "Glisse pour faire tourner",
     "parts": {
-      "sail": { "name": "Voile", "text": "Elle capte le vent. Pour apprendre, on prend de petites tailles, qui pèsent peu." },
-      "mast": { "name": "Mât", "text": "Il porte la voile et s'incline dans tous les sens depuis sa base. C'est en l'inclinant que tu changes de cap." },
-      "boom": { "name": "Wishbone", "text": "L'arceau que tu tiens. Le ramener vers toi donne de la puissance, l'ouvrir en enlève." },
-      "board": { "name": "Planche", "text": "Plus elle est large, plus elle est stable. Le premier jour, tu auras une des grandes." },
-      "fin": { "name": "Aileron", "text": "Il se trouve dessous, à l'arrière. Il empêche la planche de glisser de côté." }
+      "sail": {
+        "name": "Voile",
+        "text": "Elle capte le vent. Pour apprendre, on prend de petites tailles, qui pèsent peu."
+      },
+      "mast": {
+        "name": "Mât",
+        "text": "Il porte la voile et s'incline dans tous les sens depuis sa base. C'est en l'inclinant que tu changes de cap."
+      },
+      "boom": {
+        "name": "Wishbone",
+        "text": "L'arceau que tu tiens. Le ramener vers toi donne de la puissance, l'ouvrir en enlève."
+      },
+      "board": {
+        "name": "Planche",
+        "text": "Plus elle est large, plus elle est stable. Le premier jour, tu auras une des grandes."
+      },
+      "fin": {
+        "name": "Aileron",
+        "text": "Il se trouve dessous, à l'arrière. Il empêche la planche de glisser de côté."
+      }
     }
   },
   "groups": {
@@ -233,10 +374,26 @@
     "cta": "Demander un devis",
     "photoAlt": "Groupe scolaire en tee-shirts bleus saluant sur le sable de Playa Larga",
     "items": {
-      "colegios": { "title": "Écoles", "text": "Plusieurs ateliers nautiques fonctionnent en même temps et chaque groupe passe de l'un à l'autre, pour que personne n'attende. C'est le format des sorties de fin d'année.", "fact": "Jusqu'à 50 élèves sur l'eau en même temps et plus de 100 en rotation entre l'eau et la plage." },
-      "team-building": { "title": "Entreprises", "text": "Activités en équipe sur la mer : paddle géant, kayak ou bouée banane. Le programme se construit selon le temps dont vous disposez.", "fact": "Pour des entreprises de toute taille et pour tous les niveaux." },
-      "amigos": { "title": "Amis", "text": "Vous choisissez deux ou trois activités et nous les enchaînons pour que vous passiez la matinée ou l'après-midi sur l'eau.", "fact": "Si vous combinez plage et port, prévoyez le trajet entre les deux." },
-      "despedidas": { "title": "Enterrements de vie de célibataire", "text": "Bouée banane, paddle géant ou un bateau rien que pour vous. Ce que la nuit apporte ensuite ne regarde que vous.", "fact": "Le bateau accueille jusqu'à 6 personnes, la banane 10 et le paddle géant 12." }
+      "colegios": {
+        "title": "Écoles",
+        "text": "Plusieurs ateliers nautiques fonctionnent en même temps et chaque groupe passe de l'un à l'autre, pour que personne n'attende. C'est le format des sorties de fin d'année.",
+        "fact": "Jusqu'à 50 élèves sur l'eau en même temps et plus de 100 en rotation entre l'eau et la plage."
+      },
+      "team-building": {
+        "title": "Entreprises",
+        "text": "Activités en équipe sur la mer : paddle géant, kayak ou bouée banane. Le programme se construit selon le temps dont vous disposez.",
+        "fact": "Pour des entreprises de toute taille et pour tous les niveaux."
+      },
+      "amigos": {
+        "title": "Amis",
+        "text": "Vous choisissez deux ou trois activités et nous les enchaînons pour que vous passiez la matinée ou l'après-midi sur l'eau.",
+        "fact": "Si vous combinez plage et port, prévoyez le trajet entre les deux."
+      },
+      "despedidas": {
+        "title": "Enterrements de vie de célibataire",
+        "text": "Bouée banane, paddle géant ou un bateau rien que pour vous. Ce que la nuit apporte ensuite ne regarde que vous.",
+        "fact": "Le bateau accueille jusqu'à 6 personnes, la banane 10 et le paddle géant 12."
+      }
     }
   },
   "reviews": {
@@ -244,19 +401,49 @@
     "more": "Lire en entier",
     "less": "Afficher moins",
     "items": [
-      { "name": "Anna López", "text": "Nous étions un groupe scolaire de 40 personnes, dont 16 Français. L'organisation avant l'activité a été formidable, confiance à 100 %. L'activité spectaculaire, très bon accueil, de très bons professionnels et une activité très amusante ! Je la recommande à 100 %" },
-      { "name": "Olivia Pereda", "text": "Nous avons fait avec eux plusieurs activités en famille avec les enfants : bouée banane et paddle, et c'était génial ! Très bien organisé, les explications, tout ! Les gars sont adorables !!! Jose est génial !! Bravo pour votre équipe !! On reviendra !!!!" },
-      { "name": "artoleta", "text": "Nous avons passé une matinée fantastique à pratiquer le foil avec le bateau, des moniteurs très professionnels et toujours très attentifs à ce que nous apprenions tous au maximum, très recommandable !" },
-      { "name": "Gloria González", "text": "Excellente équipe. Je les ai contactés en cherchant sur Google, j'ai envoyé un message et Eneko m'a répondu, très aimable, il m'a tout très bien expliqué et nous a conseillé où nous garer. En arrivant, nous avons trouvé une équipe formidable qui nous a super bien traités. Nous avons passé un moment très amusant, je recommande vivement le Big Paddle, comme Eneko me l'avait conseillé, c'était génial. Nous avons eu la chance de croiser Eneko en mer et il nous a filmé une super vidéo que nous garderons en souvenir. Un enterrement de vie de jeune fille en grand grâce à eux. Merci les gars, on a envie de revenir." }
+      {
+        "name": "Anna López",
+        "text": "Nous étions un groupe scolaire de 40 personnes, dont 16 Français. L'organisation avant l'activité a été formidable, confiance à 100 %. L'activité spectaculaire, très bon accueil, de très bons professionnels et une activité très amusante ! Je la recommande à 100 %"
+      },
+      {
+        "name": "Olivia Pereda",
+        "text": "Nous avons fait avec eux plusieurs activités en famille avec les enfants : bouée banane et paddle, et c'était génial ! Très bien organisé, les explications, tout ! Les gars sont adorables !!! Jose est génial !! Bravo pour votre équipe !! On reviendra !!!!"
+      },
+      {
+        "name": "artoleta",
+        "text": "Nous avons passé une matinée fantastique à pratiquer le foil avec le bateau, des moniteurs très professionnels et toujours très attentifs à ce que nous apprenions tous au maximum, très recommandable !"
+      },
+      {
+        "name": "Gloria González",
+        "text": "Excellente équipe. Je les ai contactés en cherchant sur Google, j'ai envoyé un message et Eneko m'a répondu, très aimable, il m'a tout très bien expliqué et nous a conseillé où nous garer. En arrivant, nous avons trouvé une équipe formidable qui nous a super bien traités. Nous avons passé un moment très amusant, je recommande vivement le Big Paddle, comme Eneko me l'avait conseillé, c'était génial. Nous avons eu la chance de croiser Eneko en mer et il nous a filmé une super vidéo que nous garderons en souvenir. Un enterrement de vie de jeune fille en grand grâce à eux. Merci les gars, on a envie de revenir."
+      }
     ]
   },
   "faq": [
-    { "q": "Faut-il avoir de l'expérience ?", "a": "Pas pour la bouée banane, le kayak, le paddle ni le premier cours de windsurf. Pour louer du matériel de windsurf en autonomie, il vaut mieux savoir déjà naviguer et revenir à la plage." },
-    { "q": "D'où part chaque activité ?", "a": "Windsurf, kayak, paddle et paddle géant partent de Playa Larga, à côté du Camping Las Palmeras. Bouée banane, ski nautique, wakeboard et balades en bateau partent du Moll de Costa, au port de Tarragone. Le wing foil utilise les deux." },
-    { "q": "Combien coûte un cours de windsurf ?", "a": "Le cours particulier coûte 90 € l'heure. En groupe de trois, c'est 50 € par personne et par heure." },
-    { "q": "Et s'il n'y a pas de vent ?", "a": "Écris-nous la veille et nous regarderons la prévision avec toi. Par mer calme, tu peux faire du kayak, du paddle, de la bouée banane ou du paddle géant." },
-    { "q": "Êtes-vous ouverts en hiver ?", "a": "Les horaires fixes sont ceux de l'été. Le reste de l'année, nous donnons des cours sur rendez-vous, par WhatsApp ou par téléphone." },
-    { "q": "Comment réserver ?", "a": "Par WhatsApp ou par téléphone, au +34 609 874 869. Sur ce site, tu prépares le message avec l'activité, le jour et le nombre de personnes. Rien ne se paie en ligne." }
+    {
+      "q": "Faut-il avoir de l'expérience ?",
+      "a": "Pas pour la bouée banane, le kayak, le paddle ni le premier cours de windsurf. Pour louer du matériel de windsurf en autonomie, il vaut mieux savoir déjà naviguer et revenir à la plage."
+    },
+    {
+      "q": "D'où part chaque activité ?",
+      "a": "Windsurf, kayak, paddle et paddle géant partent de Playa Larga, à côté du Camping Las Palmeras. Bouée banane, ski nautique, wakeboard et balades en bateau partent du Moll de Costa, au port de Tarragone. Le wing foil utilise les deux."
+    },
+    {
+      "q": "Combien coûte un cours de windsurf ?",
+      "a": "Le cours particulier coûte 90 € l'heure. En groupe de trois, c'est 50 € par personne et par heure."
+    },
+    {
+      "q": "Et s'il n'y a pas de vent ?",
+      "a": "Écris-nous la veille et nous regarderons la prévision avec toi. Par mer calme, tu peux faire du kayak, du paddle, de la bouée banane ou du paddle géant."
+    },
+    {
+      "q": "Êtes-vous ouverts en hiver ?",
+      "a": "Les horaires fixes sont ceux de l'été. Le reste de l'année, nous donnons des cours sur rendez-vous, par WhatsApp ou par téléphone."
+    },
+    {
+      "q": "Comment réserver ?",
+      "a": "Par WhatsApp ou par téléphone, au +34 609 874 869. Sur ce site, tu prépares le message avec l'activité, le jour et le nombre de personnes. Rien ne se paie en ligne."
+    }
   ],
   "planner": {
     "what": "Activité",
@@ -295,5 +482,8 @@
     "cookies": "Cookies",
     "design": "Conception web"
   },
-  "notFound": { "title": "Le vent a emporté cette page", "text": "L'adresse n'existe pas ou a changé. Tu peux continuer d'ici :" }
+  "notFound": {
+    "title": "Le vent a emporté cette page",
+    "text": "L'adresse n'existe pas ou a changé. Tu peux continuer d'ici :"
+  }
 }

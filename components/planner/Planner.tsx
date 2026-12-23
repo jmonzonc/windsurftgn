@@ -51,7 +51,7 @@ export function Planner({ locale, t, units, nav, onRequest, names, es, initial =
   const total = what === "grupo" ? null : estimate(what, people);
   const rates = what === "grupo" ? [] : CATALOG[what].rates;
   const step = (n: number) => setPeople((p) => Math.max(1, Math.min(MAX_PEOPLE, p + n)));
-  const round = "flex h-[52px] w-[52px] shrink-0 items-center justify-center rounded-full border-[1.5px] border-linia transition-colors hover:border-petroli hover:bg-petroli hover:text-white disabled:opacity-40 disabled:hover:bg-transparent disabled:hover:text-current";
+  const round = "flex h-[56px] w-[56px] shrink-0 items-center justify-center rounded-full border-[1.5px] border-linia transition-colors hover:border-negre hover:bg-negre hover:text-white disabled:opacity-40 disabled:hover:bg-transparent disabled:hover:text-current";
 
   return (
     <form className="grid gap-8 lg:grid-cols-[1.15fr_1fr] lg:gap-14" onSubmit={(e) => { e.preventDefault(); window.open(`${SITE.whatsapp}?text=${encodeURIComponent(text)}`, "_blank", "noopener"); }}>
@@ -85,11 +85,11 @@ export function Planner({ locale, t, units, nav, onRequest, names, es, initial =
         </div>
       </div>
 
-      <div className="sobre-oscuro flex flex-col rounded-3xl bg-petroli p-6 text-white sm:p-8">
+      <div className="sobre-oscuro flex flex-col rounded-[32px] bg-negre p-6 text-white sm:p-10">
         <div className="min-h-[92px]" aria-live="polite">
           <p className="text-white/80">{total != null ? t.estimate : t.rates}</p>
           {total != null ? (
-            <p className="mt-1 text-[2.75rem] font-extrabold leading-none tabular-nums tracking-tight text-carpa">{formatPrice(total, locale)}</p>
+            <p className="mt-1 text-[clamp(3rem,6vw,5rem)] font-black leading-none tabular-nums tracking-tight text-carpa">{formatPrice(total, locale)}</p>
           ) : rates.length ? (
             <ul className="mt-1 leading-snug">
               {rates.map((r) => <li key={r.unit}><strong className="tabular-nums text-carpa">{formatPrice(r.amount, locale)}</strong> {units[r.unit]}</li>)}
@@ -99,7 +99,7 @@ export function Planner({ locale, t, units, nav, onRequest, names, es, initial =
           )}
         </div>
         <p className="mb-2 mt-6 text-white/80">{t.message}</p>
-        <p className="flex-1 whitespace-pre-line rounded-2xl rounded-tl-none bg-white p-4 leading-snug text-petroli [overflow-wrap:anywhere]">{text}</p>
+        <p className="flex-1 whitespace-pre-line rounded-2xl rounded-tl-none bg-white p-4 leading-snug text-negre [overflow-wrap:anywhere]">{text}</p>
         <button type="submit" className="boton boton-carpa mt-6 w-full">
           <WhatsAppIcon />
           {t.send}

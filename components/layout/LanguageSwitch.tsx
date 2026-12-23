@@ -34,14 +34,14 @@ export function LanguageSwitch({ locale, label }: { locale: Locale; label: strin
 
   return (
     <div ref={ref} className="relative">
-      <button type="button" aria-expanded={open} aria-label={`${label}: ${localeNames[locale]}`} onClick={() => setOpen(!open)} className="flex min-h-[44px] items-center gap-1 rounded-full px-3 font-semibold uppercase transition-colors hover:bg-petroli/10">
+      <button type="button" aria-expanded={open} aria-label={`${label}: ${localeNames[locale]}`} onClick={() => setOpen(!open)} className="flex min-h-[44px] items-center gap-1 rounded-full px-3 font-semibold uppercase transition-colors hover:bg-white/15">
         {locale}
         <Icon name="chevron" className={`h-4 w-4 transition-transform duration-300 ease-racha ${open ? "rotate-180" : ""}`} />
       </button>
-      <ul className={`absolute right-0 top-full mt-2 min-w-[180px] origin-top-right rounded-2xl bg-white p-2 shadow-[0_18px_50px_-12px_rgb(6_47_69/.35)] transition duration-300 ease-racha ${open ? "visible scale-100 opacity-100" : "invisible scale-95 opacity-0"}`}>
+      <ul className={`absolute right-0 top-full mt-2 min-w-[180px] origin-top-right rounded-3xl bg-carpa p-2 text-negre sobre-claro shadow-[0_18px_50px_-12px_rgb(0_0_0/.35)] transition duration-300 ease-racha ${open ? "visible scale-100 opacity-100" : "invisible scale-95 opacity-0"}`}>
         {locales.map((l) => (
           <li key={l}>
-            <Link href={to(l)} hrefLang={l} lang={l} prefetch={false} onClick={() => setOpen(false)} aria-current={l === locale ? "true" : undefined} className={`flex min-h-[44px] items-center rounded-xl px-4 no-underline transition-colors ${l === locale ? "bg-petroli text-white" : "hover:bg-escuma"}`}>
+            <Link href={to(l)} hrefLang={l} lang={l} prefetch={false} onClick={() => setOpen(false)} aria-current={l === locale ? "true" : undefined} className={`flex min-h-[44px] items-center rounded-xl px-4 no-underline transition-colors ${l === locale ? "bg-negre text-white" : "hover:bg-negre/10"}`}>
               {localeNames[l]}
             </Link>
           </li>

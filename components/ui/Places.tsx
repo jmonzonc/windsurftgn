@@ -14,17 +14,17 @@ const PHOTOS: Record<PlaceKey, PhotoType> = {
 export function Places({ dict, keys = ["playa", "puerto"] }: Props) {
   const one = keys.length === 1;
   return (
-    <div className={`grid gap-x-10 gap-y-14 ${one ? "" : "md:grid-cols-2"}`}>
+    <div className={`grid gap-x-10 gap-y-14 ${one ? "" : "md:grid-cols-2 md:[&>*:nth-child(2)]:mt-24"}`}>
       {keys.map((k) => (
-        <article key={k} className={one ? "grid gap-6 md:grid-cols-[1.4fr_1fr] md:items-center md:gap-14" : ""}>
+        <article key={k} data-m="sube" className={one ? "grid gap-6 md:grid-cols-[1.4fr_1fr] md:items-center md:gap-14" : ""}>
           <div>
             <MapEmbed embed={PLACES[k].embed} title={dict.places[k].name} load={dict.common.loadMap} note={dict.common.mapNote}>
               <Photo photo={PHOTOS[k]} alt="" sizes={one ? "(min-width: 768px) 58vw, 100vw" : "(min-width: 768px) 46vw, 100vw"} />
             </MapEmbed>
           </div>
           <div className={one ? "" : "mt-5"}>
-            <h3 className="t-3">{dict.places[k].name}</h3>
-            <address className="mt-2 not-italic text-tinta-2">{dict.places[k].address}</address>
+            <h3 className="t-2">{dict.places[k].name}</h3>
+            <address className="mt-2 not-italic text-grafit">{dict.places[k].address}</address>
             <p className="mt-3 max-w-[56ch]">{dict.places[k].text}</p>
             <a href={PLACES[k].maps} target="_blank" rel="noreferrer" className="enlace mt-4 inline-block">{dict.common.openMaps}</a>
           </div>

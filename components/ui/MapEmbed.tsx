@@ -10,7 +10,7 @@ export function MapEmbed({ embed, title, load, note, children }: Props) {
   const [on, setOn] = useState(false);
   return (
     <>
-      <div className="relative aspect-[4/3] overflow-hidden rounded-2xl bg-celeste-clar">
+      <div className="grupo-foto group relative aspect-[4/3] overflow-hidden rounded-[32px] bg-arena [&:hover_img]:scale-107">
         {on ? <iframe src={embed} title={title} className="absolute inset-0 h-full w-full border-0" referrerPolicy="no-referrer-when-downgrade" allowFullScreen /> : children}
         {!on && (
           <button type="button" onClick={() => setOn(true)} className="boton boton-carpa absolute bottom-4 left-4">
@@ -19,7 +19,7 @@ export function MapEmbed({ embed, title, load, note, children }: Props) {
           </button>
         )}
       </div>
-      <p className="mt-2 text-sm text-tinta-2">{note}</p>
+      <p className="mt-2 text-sm text-grafit">{note}</p>
     </>
   );
 }

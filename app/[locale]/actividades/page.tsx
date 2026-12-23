@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 import { ACTIVITIES, CATALOG } from "@/lib/catalog";
+import { CLIPS } from "@/lib/media";
 import { pageMetadata } from "@/lib/metadata";
 import { loadPage } from "@/lib/params";
 import { breadcrumbSchema } from "@/lib/schema";
+import { Ribbon } from "@/components/motion/Ribbon";
 import { PlannerSection } from "@/components/planner/PlannerSection";
 import { ActivityFilter } from "@/components/ui/ActivityFilter";
 import { ItemCard } from "@/components/ui/ItemCard";
@@ -21,8 +23,9 @@ export default async function Activities({ params }: Props) {
   const t = dict.activitiesPage;
   return (
     <>
-      <PageHead title={t.h1} lead={t.lead} />
-      <section className="marco pb-20 lg:pb-28">
+      <PageHead title={t.h1} lead={t.lead} clip={CLIPS.surf} />
+      <Ribbon items={ACTIVITIES.map((s) => dict.items[s].name)} className="bg-carpa py-4 lg:py-7" />
+      <section className="marco py-16 lg:py-28">
         <ActivityFilter
           label={t.filterLabel}
           options={[

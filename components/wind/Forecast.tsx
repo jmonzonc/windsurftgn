@@ -3,11 +3,11 @@ import type { WindPoint } from "@/lib/wind-band";
 import { intlLocale, type Locale } from "@/lib/i18n";
 import { windAdvice, windBand } from "@/lib/wind-band";
 
-const FILL = { b0: "bg-[#C5E8F8]", b1: "bg-celeste", b2: "bg-carpa", b3: "bg-llarga", b4: "bg-petroli" } as const;
+const FILL = { b0: "bg-arena", b1: "bg-[#FFEB8F]", b2: "bg-carpa", b3: "bg-[#B08F00]", b4: "bg-negre" } as const;
 
 export function Forecast({ points, locale, dict, title }: { points: WindPoint[]; locale: Locale; dict: Dictionary; title: string }) {
   const { wind: w, windPage: t } = dict;
-  if (!points.length) return <div><h2 className="t-3">{title}</h2><p className="mt-4 max-w-[46ch] text-tinta-2">{t.unavailable}</p></div>;
+  if (!points.length) return <div><h2 className="t-3">{title}</h2><p className="mt-4 max-w-[46ch] text-grafit">{t.unavailable}</p></div>;
   const hour = new Intl.DateTimeFormat(intlLocale[locale], { hour: "2-digit", minute: "2-digit", timeZone: "Europe/Madrid" });
   const top = Math.max(24, ...points.map((p) => p.gust ?? p.knots));
   const now = points[0];
@@ -15,13 +15,13 @@ export function Forecast({ points, locale, dict, title }: { points: WindPoint[];
     <div>
       <h2 className="t-3">{title}</h2>
       <p className="mt-3 flex items-baseline gap-2">
-        <span className="text-5xl font-extrabold tabular-nums tracking-tight">{now.knots}</span> {w.knots} {w.from} {w.dirs[now.dir]}
+        <span className="text-7xl font-extrabold tabular-nums tracking-tight">{now.knots}</span> {w.knots} {w.from} {w.dirs[now.dir]}
       </p>
-      <p className="mt-1 text-tinta-2">{w[windAdvice(now.knots, now.dir)]}</p>
+      <p className="mt-1 text-grafit">{w[windAdvice(now.knots, now.dir)]}</p>
       <table className="mt-6 w-full border-collapse tabular-nums">
         <caption className="sr-only">{title}</caption>
         <thead>
-          <tr className="border-b border-petroli/20 text-left text-[0.95rem] text-tinta-2">
+          <tr className="border-b border-negre/20 text-left text-[0.95rem] text-grafit">
             <th scope="col" className="py-2 pr-3 font-medium">{t.hour}</th>
             <th scope="col" className="w-full py-2 pr-3 font-medium">{t.speed} ({w.knots})</th>
             <th scope="col" className="py-2 pr-3 font-medium">{t.direction}</th>
@@ -30,13 +30,13 @@ export function Forecast({ points, locale, dict, title }: { points: WindPoint[];
         </thead>
         <tbody>
           {points.filter((_, i) => i % 2 === 0).map((p) => (
-            <tr key={p.time} className="border-b border-petroli/10">
+            <tr key={p.time} className="border-b border-negre/10">
               <th scope="row" className="py-2.5 pr-3 font-medium">{hour.format(new Date(p.time))}</th>
               <td className="py-2.5 pr-3">
                 <span className="relative flex h-7 items-center">
-                  {p.gust != null && <span className="absolute inset-y-0 left-0 rounded-r-md bg-petroli/10" style={{ width: `${(p.gust / top) * 100}%` }} />}
+                  {p.gust != null && <span className="absolute inset-y-0 left-0 rounded-r-md bg-negre/10" style={{ width: `${(p.gust / top) * 100}%` }} />}
                   <span className={`absolute inset-y-0 left-0 rounded-r-md ${FILL[windBand(p.knots)]}`} style={{ width: `${(p.knots / top) * 100}%` }} />
-                  <span className="relative ml-1.5 rounded bg-white px-1.5 text-[0.95rem] font-bold">{p.knots}{p.gust != null && <span className="font-normal text-tinta-2"> / {p.gust}</span>}</span>
+                  <span className="relative ml-1.5 rounded bg-white px-1.5 text-[0.95rem] font-bold">{p.knots}{p.gust != null && <span className="font-normal text-grafit"> / {p.gust}</span>}</span>
                 </span>
               </td>
               <td className="whitespace-nowrap py-2.5 pr-3">
@@ -48,7 +48,7 @@ export function Forecast({ points, locale, dict, title }: { points: WindPoint[];
           ))}
         </tbody>
       </table>
-      {now.gust != null && <p className="mt-2 text-sm text-tinta-2">{w.knots} / {t.gusts}</p>}
+      {now.gust != null && <p className="mt-2 text-sm text-grafit">{w.knots} / {t.gusts}</p>}
     </div>
   );
 }

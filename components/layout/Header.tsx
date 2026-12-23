@@ -24,8 +24,8 @@ type PanelKey = keyof typeof PANELS;
 
 export function Header({ locale, nav, common, names }: Props) {
   const pathname = usePathname() ?? "";
-  const home = pathname === `/${locale}`;
   const [solid, setSolid] = useState(false);
+  const [away, setAway] = useState(false);
   const [panel, setPanel] = useState<PanelKey | null>(null);
   const [preview, setPreview] = useState<Slug>("windsurf");
   const [menu, setMenu] = useState(false);
@@ -35,7 +35,14 @@ export function Header({ locale, nav, common, names }: Props) {
   const to = useLocalePath(locale);
 
   useEffect(() => {
-    const onScroll = () => setSolid(window.scrollY > 24);
+    let last = window.scrollY;
+    const onScroll = () => {
+      const y = window.scrollY;
+      setSolid(y > 24);
+      if (Math.abs(y - last) < 6) return;
+      setAway(y > last && y > 320);
+      last = y;
+    };
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
@@ -84,32 +91,33 @@ export function Header({ locale, nav, common, names }: Props) {
     timer.current = window.setTimeout(() => setPanel(null), 160);
   };
   const active = (key: string) => pathname.startsWith(`/${locale}/${key}`);
-  const filled = solid || panel || !home;
+  const filled = solid || panel;
+  const roll = (text: string) => <span className="rueda"><span>{text}</span><span aria-hidden="true">{text}</span></span>;
 
   const links = ["escuela", "actividades", "grupos", "viento", "contacto"] as const;
 
   return (
-    <header className="fixed inset-x-0 top-0 z-50" onMouseLeave={hide}>
-      <div className={`transition-[background-color,box-shadow] duration-500 ease-racha ${menu ? "bg-petroli" : filled ? "bg-white shadow-[0_1px_0_rgb(6_47_69/.1)]" : "bg-transparent"}`}>
-        <div className="marco flex h-[72px] items-center justify-between gap-6">
+    <header className={`sobre-oscuro fixed inset-x-0 top-0 z-50 text-white transition-transform duration-700 ease-racha focus-within:translate-y-0 ${away && !panel && !menu ? "-translate-y-full" : ""}`} onMouseLeave={hide}>
+      <div className={`barra transition-[background-color,box-shadow] duration-500 ease-racha ${menu || filled ? "bg-negre" : "bg-linear-to-b from-negre/60 to-transparent"}`}>
+        <div className="marco flex h-[76px] items-center justify-between gap-6">
           <Link href={`/${locale}`} className="relative block shrink-0" aria-label={`${SITE.name}, ${common.home}`}>
-            <Image src={`/marca/logo-horizontal-${menu ? "negativo" : "color"}.svg`} alt="" width={234} height={31} priority unoptimized className="h-[27px] w-auto sm:h-[31px]" />
+            <Image src="/marca/logo-horizontal-amarillo.svg" alt="" width={234} height={31} priority unoptimized className="h-[27px] w-auto sm:h-[31px]" />
           </Link>
 
           <nav aria-label={common.menu} className="hidden items-center gap-1 xl:flex">
             {links.map((key) =>
               key in PANELS ? (
                 <div key={key} className="flex items-center" onMouseEnter={() => show(key as PanelKey)}>
-                  <Link href={`/${locale}/${key}`} aria-current={active(key) ? "page" : undefined} className="nav-item flex min-h-[44px] items-center pl-4 font-medium no-underline">
-                    <span className={`escora ${panel === key || active(key) ? "escora-activa" : ""}`}>{nav[key]}</span>
+                  <Link href={`/${locale}/${key}`} aria-current={active(key) ? "page" : undefined} className="nav-item flex min-h-[44px] items-center pl-4 text-[1.05rem] font-semibold no-underline">
+                    <span className={active(key) ? "escora-activa text-carpa" : ""}>{roll(nav[key])}</span>
                   </Link>
                   <button type="button" aria-expanded={panel === key} aria-controls="panel-nav" aria-label={`${nav[key]}: ${common.menu}`} onClick={() => (panel === key ? setPanel(null) : show(key as PanelKey))} className="flex h-11 w-8 items-center justify-center">
                     <Icon name="chevron" className={`h-4 w-4 transition-transform duration-300 ease-racha ${panel === key ? "rotate-180" : ""}`} />
                   </button>
                 </div>
               ) : (
-                <Link key={key} href={`/${locale}/${key}`} onMouseEnter={hide} aria-current={active(key) ? "page" : undefined} className="flex min-h-[44px] items-center px-4 font-medium no-underline">
-                  <span className={`escora ${active(key) ? "escora-activa" : ""}`}>{nav[key]}</span>
+                <Link key={key} href={`/${locale}/${key}`} onMouseEnter={hide} aria-current={active(key) ? "page" : undefined} className="flex min-h-[44px] items-center px-4 text-[1.05rem] font-semibold no-underline">
+                  <span className={active(key) ? "escora-activa text-carpa" : ""}>{roll(nav[key])}</span>
                 </Link>
               )
             )}
@@ -129,38 +137,38 @@ export function Header({ locale, nav, common, names }: Props) {
         </div>
       </div>
 
-      <div id="panel-nav" onMouseEnter={() => window.clearTimeout(timer.current)} className={`absolute inset-x-0 top-full hidden bg-white shadow-[0_30px_60px_-30px_rgb(6_47_69/.4)] transition-[clip-path,visibility] duration-500 ease-racha xl:block ${panel ? "visible [clip-path:inset(0_0_-80px_0)]" : "invisible [clip-path:inset(0_0_100%_0)]"}`}>
+      <div id="panel-nav" onMouseEnter={() => window.clearTimeout(timer.current)} className={`absolute inset-x-0 top-full hidden bg-negre transition-[clip-path,visibility] duration-500 ease-racha xl:block ${panel ? "visible [clip-path:inset(0_0_-80px_0)]" : "invisible [clip-path:inset(0_0_100%_0)]"}`}>
         {panel && (
           <div className="marco grid grid-cols-[1fr_minmax(0,420px)] gap-12 pb-10 pt-6">
             <ul className={`grid content-start gap-x-10 ${panel === "actividades" ? "grid-cols-2" : ""}`}>
               {PANELS[panel].map((slug) => (
                 <li key={slug}>
-                  <Link href={`/${locale}${itemPath(slug)}`} onMouseEnter={() => setPreview(slug)} onFocus={() => setPreview(slug)} className="flex items-baseline justify-between gap-4 border-b border-petroli/15 py-4 no-underline">
-                    <span className="escora text-xl font-bold tracking-tight">{names[slug]}</span>
-                    <span className="whitespace-nowrap tabular-nums text-tinta-2">
+                  <Link href={`/${locale}${itemPath(slug)}`} onMouseEnter={() => setPreview(slug)} onFocus={() => setPreview(slug)} className="flex items-baseline justify-between gap-4 border-b border-carbo-linia py-3 no-underline">
+                    <span className="escora text-[clamp(1.6rem,2.3vw,2.5rem)] font-extrabold leading-tight tracking-tight transition-colors duration-300 hover:text-carpa">{names[slug]}</span>
+                    <span className="whitespace-nowrap tabular-nums text-grafit-clar">
                       <PriceTag slug={slug} dict={{ common }} locale={locale} />
                     </span>
                   </Link>
                 </li>
               ))}
             </ul>
-            <div className="relative aspect-[16/10] overflow-hidden rounded-2xl bg-escuma">
+            <div className="relative aspect-[16/10] overflow-hidden rounded-3xl bg-carbo">
               {PANELS[panel].map((slug) => (
-                <Image key={slug} src={CATALOG[slug].photo.src} alt="" fill sizes="420px" className={`object-cover transition-[opacity,scale] duration-500 ease-racha ${slug === preview ? "scale-100 opacity-100" : "scale-105 opacity-0"}`} style={{ objectPosition: CATALOG[slug].photo.focus }} />
+                <Image key={slug} src={CATALOG[slug].photo.src} alt="" fill sizes="420px" className={`object-cover transition-[opacity,scale] duration-700 ease-racha ${slug === preview ? "scale-100 opacity-100" : "scale-125 opacity-0"}`} style={{ objectPosition: CATALOG[slug].photo.focus }} />
               ))}
             </div>
           </div>
         )}
       </div>
 
-      <div id="menu-movil" ref={sheet} data-lenis-prevent className={`sobre-oscuro fixed inset-0 top-[72px] overflow-y-auto overscroll-contain bg-petroli text-white transition-[clip-path,visibility] duration-500 ease-racha xl:hidden ${menu ? "visible [clip-path:inset(0)]" : "invisible [clip-path:inset(0_0_100%_0)]"}`}>
+      <div id="menu-movil" ref={sheet} data-lenis-prevent className={`sobre-claro absolute inset-x-0 top-[76px] h-[calc(100dvh-76px)] overflow-y-auto overscroll-contain bg-carpa text-negre transition-[clip-path,visibility] duration-500 ease-racha xl:hidden ${menu ? "visible [clip-path:inset(0)]" : "invisible [clip-path:inset(0_0_100%_0)]"}`}>
         <div className="marco flex min-h-full flex-col pb-8 pt-4">
           <ul>
             {links.map((key, i) => (
-              <li key={key} className="border-b border-white/15">
-                <Link href={`/${locale}/${key}`} onClick={() => setMenu(false)} className="flex items-center justify-between py-4 text-[2rem] font-extrabold tracking-tight no-underline transition-transform duration-700 ease-racha" style={{ transform: menu ? "none" : "translateX(-24px)", transitionDelay: menu ? `${i * 40}ms` : "0ms" }}>
+              <li key={key} className="border-b-2 border-negre">
+                <Link href={`/${locale}/${key}`} onClick={() => setMenu(false)} className="flex items-center justify-between py-3 text-[clamp(2.4rem,11vw,4rem)] font-black leading-none tracking-tight no-underline transition-transform duration-700 ease-racha" style={{ transform: menu ? "none" : "translateX(-60px) skewX(12deg)", transitionDelay: menu ? `${120 + i * 60}ms` : "0ms" }}>
                   {nav[key]}
-                  <Icon name="arrow" className="h-6 w-6 text-celeste" />
+                  <Icon name="arrow" className="h-6 w-6 " />
                 </Link>
               </li>
             ))}
@@ -168,14 +176,14 @@ export function Header({ locale, nav, common, names }: Props) {
           <ul className="mt-6 grid grid-cols-3 gap-2" aria-label={common.language}>
             {locales.map((l) => (
               <li key={l}>
-                <Link href={to(l)} hrefLang={l} lang={l} prefetch={false} onClick={() => setMenu(false)} aria-current={l === locale ? "true" : undefined} className={`flex min-h-[44px] items-center justify-center rounded-full border text-[0.95rem] no-underline ${l === locale ? "border-carpa bg-carpa font-semibold text-petroli" : "border-white/35"}`}>
+                <Link href={to(l)} hrefLang={l} lang={l} prefetch={false} onClick={() => setMenu(false)} aria-current={l === locale ? "true" : undefined} className={`flex min-h-[44px] items-center justify-center rounded-full border-2 text-[0.95rem] no-underline ${l === locale ? "border-negre bg-negre font-semibold text-white" : "border-negre"}`}>
                   {localeNames[l]}
                 </Link>
               </li>
             ))}
           </ul>
           <div className="mt-auto grid gap-3 pt-8">
-            <a href={SITE.whatsapp} target="_blank" rel="noreferrer" className="boton boton-carpa">
+            <a href={SITE.whatsapp} target="_blank" rel="noreferrer" className="boton boton-negre">
               <WhatsAppIcon />
               {common.bookWhatsapp}
             </a>

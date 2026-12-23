@@ -3,14 +3,14 @@ import { Icon } from "./Icon";
 
 export function Faq({ items }: { items: Dictionary["faq"] }) {
   return (
-    <div className="border-t border-petroli/20">
+    <div data-m="sube" className="border-t-2 border-negre">
       {items.map((f) => (
-        <details key={f.q} name="faq" className="group border-b border-petroli/20">
-          <summary className="flex min-h-[64px] list-none items-center justify-between gap-6 py-5 text-lg font-semibold leading-snug transition-colors hover:text-llarga">
-            {f.q}
-            <Icon name="plus" className="h-6 w-6 text-llarga transition-transform duration-500 ease-racha group-open:rotate-[135deg]" />
+        <details key={f.q} name="faq" className="group border-b-2 border-negre">
+          <summary className="flex min-h-[76px] list-none items-center justify-between gap-6 py-6 text-[clamp(1.25rem,1.1rem+0.7vw,1.8rem)] font-bold leading-tight tracking-tight">
+            <span className="transition-[font-variation-settings,translate] duration-500 ease-racha group-hover:translate-x-3 group-hover:inclina">{f.q}</span>
+            <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-carpa transition-transform duration-700 ease-racha group-open:rotate-[135deg]"><Icon name="plus" className="h-6 w-6" /></span>
           </summary>
-          <p className="max-w-[65ch] pb-6 text-tinta-2">{f.a}</p>
+          <p className="max-w-[65ch] pb-8 text-lg text-grafit">{f.a}</p>
         </details>
       ))}
     </div>

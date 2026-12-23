@@ -1,14 +1,14 @@
 import * as THREE from "three";
 
 export const PALETTE = {
-  petroli: "#062F45",
-  carpa: "#FFDD00",
-  llarga: "#00709E",
-  celeste: "#5CC8F7",
-  escuma: "#F2F9FD",
+  negre: "#000000",
+  carpa: "#FFD400",
+  llarga: "#171614",
+  celeste: "#FFFFFF",
+  arena: "#F4EEE0",
 } as const;
 
-// Símbolo simple de la marca (marca/logo/simbolo-simple-petroli.svg)
+// Símbolo simple de la marca (marca/logo/simbolo-simple-negre.svg)
 const MARK =
   "M487.5 257.6Q441.2 259.4 396.3 266.5Q362.3 271.8 324.5 281Q302.2 286.4 261.3 297.7Q238 304.1 219.7 308.8C246.2 183.1 319.9 71.4 445.1 10.2C477.4 88.5 492.5 172 487.5 257.6ZM133.1 226.9Q147.1 240.6 159 256.2C167 266.7 174.2 277.8 180.8 289.5C187.2 301.2 193.1 313.7 198.1 326.6C203.3 339.5 207.6 353.1 211.3 367.2C214.9 381.3 218.9 395.7 222.8 410.8C224.6 417.5 226.3 424.3 228 431.2C241.7 424 255.1 415.3 268.3 405.1C338.2 349.6 410.2 324.9 486.3 329C482.2 368.1 469.8 396.9 449.3 425.7C395.7 423.6 355.1 442.7 313.4 462.2C271.8 481.8 229.1 501.8 171.6 501.8C107.9 501.8 56.4 477.1 23.5 425.7C75.5 454.1 126.7 461.7 175.4 450.8C175.6 440.2 175.1 429.9 174 420C172.4 406.2 169.7 393.3 165.3 381.3C160.9 369.4 156.1 358.2 150.7 347.8C145.4 337.5 139.5 328 133.3 319.1C127 310.3 120.3 302.2 113.2 294.9C106.2 287.5 98.7 280.8 90.9 274.8C77.7 263.2 76.4 243 88 229.8C99.7 216.5 119.8 215.3 133.1 226.9ZM75 115.1C103.4 115.1 126.4 138.1 126.4 166.5C126.4 194.9 103.4 218 75 218C46.6 218 23.5 194.9 23.5 166.5C23.5 138.1 46.6 115.1 75 115.1Z";
 
@@ -73,7 +73,7 @@ function sailTexture() {
   g.closePath();
   g.fill();
 
-  // Franja baja en celeste, como en el símbolo
+  // Franja baja en blanco
   g.fillStyle = PALETTE.celeste;
   g.beginPath();
   g.moveTo(0, y(0.355));
@@ -83,7 +83,7 @@ function sailTexture() {
   g.closePath();
   g.fill();
 
-  g.fillStyle = PALETTE.petroli;
+  g.fillStyle = PALETTE.negre;
   g.fillRect(0, 0, W * 0.09, H);
   g.beginPath();
   g.moveTo(0, y(0.135));
@@ -96,22 +96,22 @@ function sailTexture() {
   g.save();
   g.translate(W * 0.31, y(0.75));
   g.scale(0.9, 0.62);
-  g.fillStyle = PALETTE.petroli;
+  g.fillStyle = PALETTE.negre;
   g.fill(new Path2D(MARK));
   g.restore();
 
   g.lineCap = "round";
   for (const h of [0.2, 0.35, 0.5, 0.635, 0.77, 0.89]) {
-    g.strokeStyle = "rgba(6,47,69,.85)";
+    g.strokeStyle = "rgba(0,0,0,.85)";
     g.lineWidth = 13;
     g.beginPath();
     g.moveTo(0, y(h));
     g.lineTo(W, y(h + 0.03));
     g.stroke();
-    g.fillStyle = PALETTE.petroli;
+    g.fillStyle = PALETTE.negre;
     g.fillRect(W * 0.95, y(h + 0.03) - 16, W * 0.05, 32);
   }
-  g.strokeStyle = "rgba(6,47,69,.28)";
+  g.strokeStyle = "rgba(0,0,0,.28)";
   g.lineWidth = 4;
   g.beginPath();
   g.moveTo(W * 0.58, y(0.2));
@@ -199,7 +199,7 @@ function boardTexture() {
   cv.width = 1024;
   cv.height = 512;
   const g = cv.getContext("2d")!;
-  g.fillStyle = PALETTE.escuma;
+  g.fillStyle = PALETTE.arena;
   g.fillRect(0, 0, 1024, 512);
   g.fillStyle = "#20444b";
   g.beginPath();

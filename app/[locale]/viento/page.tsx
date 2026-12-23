@@ -7,6 +7,7 @@ import { getForecast } from "@/lib/wind";
 import { WhatsAppIcon } from "@/components/ui/Icon";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { PageHead } from "@/components/ui/PageHead";
+import { WindField } from "@/components/wind/WindField";
 import { Forecast } from "@/components/wind/Forecast";
 
 export const revalidate = 1800;
@@ -26,38 +27,38 @@ export default async function Wind({ params }: Props) {
   const [playa, puerto] = await Promise.all([getForecast("playa"), getForecast("puerto")]);
   return (
     <>
-      <PageHead title={t.h1} lead={t.lead} />
-      <div className="marco grid gap-14 pb-16 lg:grid-cols-2 lg:gap-16">
+      <PageHead title={t.h1} lead={t.lead} backdrop={<WindField knots={playa[0]?.knots ?? 14} deg={playa[0]?.deg ?? 220} />} />
+      <div className="marco grid gap-14 py-16 lg:grid-cols-2 lg:gap-16 lg:py-28">
         {playa.length || puerto.length ? (
           <>
             <Forecast points={playa} locale={locale} dict={dict} title={dict.places.playa.name} />
             <Forecast points={puerto} locale={locale} dict={dict} title={dict.places.puerto.name} />
-            <p className="text-[0.95rem] text-tinta-2 lg:col-span-2">
-              <a href="https://api.met.no/" target="_blank" rel="noreferrer" className="hover:text-petroli">{t.source}</a>
+            <p className="text-[0.95rem] text-grafit lg:col-span-2">
+              <a href="https://api.met.no/" target="_blank" rel="noreferrer" className="hover:text-negre">{t.source}</a>
             </p>
           </>
         ) : (
-          <div className="rounded-3xl bg-escuma p-7 sm:p-10 lg:col-span-2">
+          <div className="rounded-3xl bg-arena p-7 sm:p-10 lg:col-span-2">
             <p className="max-w-[52ch] text-xl font-semibold leading-snug">{t.unavailable}</p>
             <a href={SITE.whatsapp} target="_blank" rel="noreferrer" className="boton boton-carpa mt-6"><WhatsAppIcon />WhatsApp</a>
           </div>
         )}
       </div>
-      <section className="sobre-oscuro bg-petroli py-20 text-white lg:py-28">
+      <section className="sobre-claro bg-carpa py-24 lg:py-40">
         <div className="marco">
-          <h2 className="t-2 titular mb-12 lg:mb-16">{t.guideTitle}</h2>
-          <div className="grid gap-12 md:grid-cols-3 md:gap-10">
+          <h2 data-m="titulo" className="t-1 mb-14 max-w-[12ch] lg:mb-24">{t.guideTitle}</h2>
+          <div data-m="sube" className="grid gap-14 md:grid-cols-3 md:gap-10">
             {t.guide.map((g, i) => (
               <article key={g.name}>
-                <svg viewBox="0 0 120 120" className="h-28 w-28" aria-hidden="true">
-                  <circle cx="60" cy="60" r="56" fill="none" stroke="#6A8CA0" strokeWidth="2" />
+                <svg viewBox="0 0 120 120" className="h-40 w-40" aria-hidden="true">
+                  <circle cx="60" cy="60" r="56" fill="none" stroke="#000" strokeWidth="2" />
                   <g style={{ transform: `rotate(${FROM[i]}deg)`, transformOrigin: "60px 60px" }}>
-                    <path d="M60 104 38 20q22 14 44 0Z" fill="#FFDD00" />
+                    <path d="M60 104 38 20q22 14 44 0Z" fill="#000" />
                   </g>
                 </svg>
                 <h3 className="t-3 mt-6">{g.name}</h3>
-                <p className="mt-1 text-celeste">{g.dir}</p>
-                <p className="mt-3 max-w-[40ch] text-white/85">{g.text}</p>
+                <p className="mt-1 font-semibold">{g.dir}</p>
+                <p className="mt-3 max-w-[40ch] ">{g.text}</p>
               </article>
             ))}
           </div>

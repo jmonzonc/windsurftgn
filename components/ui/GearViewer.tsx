@@ -19,7 +19,7 @@ export function GearViewer({ t }: { t: Dictionary["gear"] }) {
     if (!el) return;
     let alive = true;
     let booting = false;
-    const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const still = document.documentElement.dataset.mov === "menos";
     const io = new IntersectionObserver(
       async ([e]) => {
         if (e.isIntersecting && !booting) {
@@ -70,21 +70,21 @@ export function GearViewer({ t }: { t: Dictionary["gear"] }) {
         <canvas ref={canvas} aria-hidden="true" className="h-full w-full cursor-grab touch-pan-y active:cursor-grabbing" />
         {PARTS.map((p) => (
           <button key={p} ref={(el) => { spots.current[p] = el; }} type="button" tabIndex={-1} aria-hidden="true" onClick={() => pick(p)} className={`absolute flex h-11 w-11 -translate-x-1/2 -translate-y-1/2 items-center justify-center ${ready ? "" : "invisible"}`}>
-            <span className={`rounded-full border-[3px] border-white transition-all duration-300 ease-racha ${part === p ? "h-7 w-7 bg-carpa shadow-[0_0_0_3px_#062F45]" : "h-5 w-5 bg-petroli hover:scale-125"}`} />
+            <span className={`rounded-full border-[3px] border-white transition-all duration-300 ease-racha ${part === p ? "h-7 w-7 bg-carpa shadow-[0_0_0_3px_#000000]" : "h-5 w-5 bg-negre hover:scale-125"}`} />
           </button>
         ))}
-        <p className="pointer-events-none absolute inset-x-0 bottom-0 text-center text-[0.95rem] text-tinta-2">{t.hint}</p>
+        <p className="pointer-events-none absolute inset-x-0 bottom-0 text-center text-[0.95rem] text-grafit">{t.hint}</p>
       </div>
-      <div className="border-t border-petroli/20">
+      <div className="border-t border-negre/20">
         {PARTS.map((p) => (
-          <div key={p} className="border-b border-petroli/20">
+          <div key={p} className="border-b border-negre/20">
             <h3>
               <button type="button" aria-expanded={part === p} onClick={() => pick(p)} className="flex min-h-[60px] w-full items-center text-left text-2xl font-extrabold tracking-tight">
-                <span className={`escora ${part === p ? "escora-activa text-llarga" : ""}`}>{t.parts[p].name}</span>
+                <span className={`escora ${part === p ? "escora-activa rounded bg-carpa px-2" : ""}`}>{t.parts[p].name}</span>
               </button>
             </h3>
             <div className={`grid transition-[grid-template-rows] duration-500 ease-racha ${part === p ? "grid-rows-[1fr]" : "grid-rows-[0fr]"}`}>
-              <p className={`max-w-[48ch] overflow-hidden text-tinta-2 ${part === p ? "" : "invisible"}`}><span className="block pb-5">{t.parts[p].text}</span></p>
+              <p className={`max-w-[48ch] overflow-hidden text-grafit ${part === p ? "" : "invisible"}`}><span className="block pb-5">{t.parts[p].text}</span></p>
             </div>
           </div>
         ))}

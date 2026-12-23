@@ -9,7 +9,8 @@ import { SITE } from "@/lib/site";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
 import { MobileBar } from "@/components/layout/MobileBar";
-import { SmoothScroll } from "@/components/layout/SmoothScroll";
+import { BOOT } from "@/components/motion/boot";
+import { Motion } from "@/components/motion/Motion";
 import { slugNames } from "@/components/planner/PlannerSection";
 import { JsonLd } from "@/components/ui/JsonLd";
 import "../globals.css";
@@ -21,7 +22,7 @@ export const metadata: Metadata = {
   applicationName: SITE.name,
   formatDetection: { telephone: false },
 };
-export const viewport: Viewport = { themeColor: "#062F45", width: "device-width", initialScale: 1, viewportFit: "cover" };
+export const viewport: Viewport = { themeColor: "#000000", width: "device-width", initialScale: 1, viewportFit: "cover" };
 
 export const generateStaticParams = () => locales.map((locale) => ({ locale }));
 
@@ -30,10 +31,11 @@ export default async function LocaleLayout({ children, params }: { children: Rea
   if (!isLocale(locale)) notFound();
   const dict = await getDictionary(locale);
   return (
-    <html lang={locale} className={geologica.variable} data-scroll-behavior="smooth">
+    <html lang={locale} className={geologica.variable} data-scroll-behavior="smooth" data-mov="todo" suppressHydrationWarning>
+      <head><script dangerouslySetInnerHTML={{ __html: BOOT }} /></head>
       <body>
-        <SmoothScroll />
-        <a href="#contenido" className="boton boton-carpa fixed left-4 top-3 z-[60] -translate-y-24 focus:translate-y-0">{dict.common.skip}</a>
+        <Motion />
+        <a href="#contenido" className="boton boton-carpa fixed left-4 top-3 -translate-y-24 focus:translate-y-0 z-[95]">{dict.common.skip}</a>
         <Header locale={locale} nav={dict.nav} common={dict.common} names={slugNames(dict)} />
         <main id="contenido" tabIndex={-1} className="outline-hidden">{children}</main>
         <Footer locale={locale} dict={dict} />
