@@ -20,7 +20,8 @@
     "newTab": "se abre en otra pestaña",
     "view": "Ver",
     "motionOn": "Activar animaciones",
-    "motionOff": "Reducir animaciones"
+    "motionOff": "Reducir animaciones",
+    "seeCourse": "Ver el curso"
   },
   "nav": {
     "escuela": "Escuela",
@@ -364,7 +365,8 @@
         "name": "Aleta",
         "text": "Va debajo, atrás. Evita que la tabla se vaya de lado."
       }
-    }
+    },
+    "turn": "Girar"
   },
   "groups": {
     "seoTitle": "Actividades náuticas para grupos, colegios y empresas en Tarragona",
@@ -463,7 +465,9 @@
     "dayPending": "día por decidir",
     "one": "1 persona",
     "many": "{n} personas",
-    "group": "Actividad para un grupo"
+    "group": "Actividad para un grupo",
+    "otherDay": "Otro día",
+    "ticket": "Tu reserva"
   },
   "contact": {
     "seoTitle": "Contacto y cómo llegar: Windsurf Tarragona",

@@ -66,7 +66,7 @@ export function GearViewer({ t }: { t: Dictionary["gear"] }) {
 
   return (
     <div className="grid items-center gap-8 lg:grid-cols-[1.25fr_1fr] lg:gap-16">
-      <div ref={box} className="relative aspect-[4/5] sm:aspect-square">
+      <div ref={box} data-cursor={t.turn} data-icono="girar" className="relative aspect-[4/5] sm:aspect-square lg:aspect-auto lg:h-[min(80svh,720px)]">
         <canvas ref={canvas} aria-hidden="true" className="h-full w-full cursor-grab touch-pan-y active:cursor-grabbing" />
         {PARTS.map((p) => (
           <button key={p} ref={(el) => { spots.current[p] = el; }} type="button" tabIndex={-1} aria-hidden="true" onClick={() => pick(p)} className={`absolute flex h-11 w-11 -translate-x-1/2 -translate-y-1/2 items-center justify-center ${ready ? "" : "invisible"}`}>

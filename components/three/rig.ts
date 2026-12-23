@@ -1,11 +1,12 @@
 import * as THREE from "three";
+import { BRAND } from "@/lib/brand";
 
 export const PALETTE = {
-  negre: "#000000",
-  carpa: "#FFD400",
+  negre: BRAND.negre,
+  carpa: BRAND.carpa,
   llarga: "#171614",
   celeste: "#FFFFFF",
-  arena: "#F4EEE0",
+  arena: BRAND.arena,
 } as const;
 
 // Símbolo simple de la marca (marca/logo/simbolo-simple-negre.svg)

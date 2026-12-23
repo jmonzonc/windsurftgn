@@ -14,7 +14,7 @@ export function Ribbon({ items, dir = 1, className = "", textClass = "t-2" }: Pr
   );
   return (
     <div className={`overflow-clip ${className}`} aria-hidden="true">
-      <div className="cinta" data-cinta={dir}>{[0, 1, 2, 3].map(row)}</div>
+      <div className="cinta" data-cinta={dir}>{Array.from({ length: items.length > 2 ? 4 : 16 }, (_, k) => row(k))}</div>
     </div>
   );
 }

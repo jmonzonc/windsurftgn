@@ -21,12 +21,12 @@ export function WindLab({ t, title, more, href, live }: Props) {
     <section id="viento" aria-labelledby="t-viento" className="sobre-oscuro relative isolate overflow-hidden bg-negre text-white">
       <WindField knots={knots} deg={live?.deg ?? 220} className="-z-10" />
       <div className="absolute inset-0 -z-10 bg-linear-to-r from-negre/85 via-negre/35 to-transparent" />
-      <div className="marco flex min-h-svh flex-col justify-between gap-14 py-24 lg:py-32">
+      <div className="marco flex min-h-svh flex-col justify-between gap-10 pb-[calc(var(--aire)*.7)] pt-[calc(var(--cabecera)+40px)]">
         <h2 id="t-viento" data-m="titulo" className="t-2 max-w-[13ch]">{live ? title : t.label}</h2>
         <div className="grid gap-10 lg:grid-cols-[auto_1fr] lg:items-end lg:gap-20">
           <p className="flex items-end gap-4">
-            <output htmlFor="nudos" className="inclina min-w-[1.15em] text-[clamp(8rem,25vw,24rem)] font-black leading-[0.72] tracking-[-0.07em] tabular-nums text-carpa">{knots}</output>
-            <span className="pb-1 text-xl font-semibold leading-tight lg:text-3xl">
+            <output htmlFor="nudos" className="inclina min-w-[1.15em] text-[clamp(8rem,25vw,14rem)] lg:text-[calc(var(--u)*23)] font-black leading-[0.72] tracking-[-0.07em] tabular-nums text-carpa">{knots}</output>
+            <span className="pb-1 text-xl font-semibold leading-tight lg:text-[calc(var(--u)*1.9)]">
               {t.knots}
               {real && <span className="block text-celeste">{t.from} {t.dirs[live.dir]}</span>}
             </span>

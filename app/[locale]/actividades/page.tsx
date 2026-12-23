@@ -25,7 +25,7 @@ export default async function Activities({ params }: Props) {
     <>
       <PageHead title={t.h1} lead={t.lead} clip={CLIPS.surf} />
       <Ribbon items={ACTIVITIES.map((s) => dict.items[s].name)} className="bg-carpa py-4 lg:py-7" />
-      <section className="marco py-16 lg:py-28">
+      <section className="marco aire">
         <ActivityFilter
           label={t.filterLabel}
           options={[
@@ -36,7 +36,7 @@ export default async function Activities({ params }: Props) {
           cards={ACTIVITIES.map((slug) => ({
             key: slug,
             place: CATALOG[slug].place,
-            node: <ItemCard slug={slug} locale={locale} dict={dict} heading="h2" className="aspect-[4/5]" sizes="(min-width: 1024px) 32vw, (min-width: 640px) 50vw, 100vw" />,
+            node: <ItemCard slug={slug} locale={locale} dict={dict} heading="h2" className="aspect-[4/5] lg:aspect-auto lg:h-[min(68svh,640px)]" sizes="(min-width: 1024px) max(48vw, 104vh), 150vw" />,
           }))}
         />
       </section>

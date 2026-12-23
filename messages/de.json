@@ -20,7 +20,8 @@
     "newTab": "öffnet in neuem Tab",
     "view": "Ansehen",
     "motionOn": "Animationen einschalten",
-    "motionOff": "Animationen reduzieren"
+    "motionOff": "Animationen reduzieren",
+    "seeCourse": "Kurs ansehen"
   },
   "nav": {
     "escuela": "Schule",
@@ -364,7 +365,8 @@
         "name": "Finne",
         "text": "Sitzt hinten an der Unterseite. Sie verhindert, dass das Board seitlich wegrutscht."
       }
-    }
+    },
+    "turn": "Drehen"
   },
   "groups": {
     "seoTitle": "Wassersport für Gruppen, Schulen und Firmen in Tarragona",
@@ -463,7 +465,9 @@
     "dayPending": "Tag noch offen",
     "one": "1 Person",
     "many": "{n} Personen",
-    "group": "Gruppenaktivität"
+    "group": "Gruppenaktivität",
+    "otherDay": "Anderer Tag",
+    "ticket": "Deine Buchung"
   },
   "contact": {
     "seoTitle": "Kontakt und Anfahrt: Windsurf Tarragona",

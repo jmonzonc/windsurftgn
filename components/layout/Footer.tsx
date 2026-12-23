@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { Dictionary } from "@/lib/dictionary";
+import { BRAND } from "@/lib/brand";
 import { ACTIVITIES, COURSES, itemPath } from "@/lib/catalog";
 import { localeNames, locales, type Locale } from "@/lib/i18n";
 import { CLIPS } from "@/lib/media";
@@ -13,13 +14,13 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   const link = "inline-block py-1.5 text-white/85 no-underline transition-colors hover:text-carpa";
   return (
     <footer className="sobre-oscuro bg-negre text-white">
-      <div data-m="abre" className="relative isolate overflow-hidden">
+      <div data-m="abre" data-agua className="relative isolate overflow-hidden">
         <div data-fondo className="absolute inset-0 -z-10">
-          <Clip {...CLIPS.espuma} />
-          <div className="absolute inset-0 bg-negre/45" />
+          <Clip {...CLIPS.ola} />
+          <div className="absolute inset-0 bg-linear-to-r from-negre/75 via-negre/25 to-transparent" />
         </div>
-        <div className="marco flex min-h-[86svh] flex-col items-start justify-end gap-8 py-20 lg:py-24">
-          <p data-m="titulo" className="t-0 inclina max-w-[9ch] text-carpa">{dict.home.slogan}</p>
+        <div className="marco flex min-h-[80svh] flex-col items-start justify-end gap-8 py-16">
+          <p data-m="titulo" className="t-0 inclina text-balance text-carpa lg:max-w-[13ch]">{dict.home.slogan}</p>
           <div className="flex flex-wrap gap-3">
             <a href={SITE.whatsapp} target="_blank" rel="noreferrer" className="boton boton-carpa"><WhatsAppIcon />{dict.common.bookWhatsapp}</a>
             <a href={SITE.phoneHref} className="boton boton-linea tabular-nums"><Icon name="phone" />{SITE.phone}</a>
@@ -27,7 +28,7 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
         </div>
       </div>
 
-      <div className="pb-28 pt-16 sm:pb-10 lg:pt-24">
+      <div className="pb-28 pt-16 sm:pb-10 lg:pt-16">
         <div data-m="sube" className="marco grid gap-x-10 gap-y-12 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1.5fr]">
           <div>
             <p className="t-3 max-w-[12ch] font-extrabold leading-none">{dict.footer.since}</p>
@@ -67,9 +68,9 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
             </div>
           </div>
         </div>
-        <div data-m="sube" className="marco mt-16 overflow-hidden lg:mt-24">
+        <div data-m="sube" className="marco mt-14 overflow-hidden">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/marca/logo-horizontal-amarillo.svg" alt={SITE.name} width={906} height={120} loading="lazy" className="h-auto w-full" />
+          <img src={BRAND.logo} alt={SITE.name} width={906} height={120} loading="lazy" className="h-auto w-full" />
         </div>
         <div className="marco mt-10">
           <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-[0.95rem]">

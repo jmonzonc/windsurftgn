@@ -3,23 +3,23 @@
 import { useState, type ReactNode } from "react";
 import { Icon } from "./Icon";
 
-type Props = { embed: string; title: string; load: string; note: string; children: ReactNode };
+type Props = { embed: string; title: string; load: string; note: string; className: string; children: ReactNode };
 
 /** Foto del sitio con un botón que la cambia por el mapa. Google no recibe nada hasta entonces. */
-export function MapEmbed({ embed, title, load, note, children }: Props) {
+export function MapEmbed({ embed, title, load, note, className, children }: Props) {
   const [on, setOn] = useState(false);
   return (
-    <>
-      <div className="grupo-foto group relative aspect-[4/3] overflow-hidden rounded-[32px] bg-arena [&:hover_img]:scale-107">
-        {on ? <iframe src={embed} title={title} className="absolute inset-0 h-full w-full border-0" referrerPolicy="no-referrer-when-downgrade" allowFullScreen /> : children}
-        {!on && (
-          <button type="button" onClick={() => setOn(true)} className="boton boton-carpa absolute bottom-4 left-4">
+    <div data-agua={on ? undefined : ""} className={`sobre-oscuro group relative overflow-hidden bg-carbo ${className}`}>
+      {on ? <iframe src={embed} title={title} className="absolute inset-0 h-full w-full border-0" referrerPolicy="no-referrer-when-downgrade" allowFullScreen /> : children}
+      {!on && (
+        <div className="absolute inset-x-0 bottom-0 flex flex-wrap items-center gap-x-4 gap-y-2 bg-linear-to-t from-negre/85 to-transparent p-4 pt-16 lg:p-5 lg:pt-20">
+          <button type="button" onClick={() => setOn(true)} className="boton boton-carpa min-h-12! px-5!">
             <Icon name="pin" />
             {load}
           </button>
-        )}
-      </div>
-      <p className="mt-2 text-sm text-grafit">{note}</p>
-    </>
+          <p className="min-w-0 flex-1 basis-40 text-[0.85rem] leading-snug text-white">{note}</p>
+        </div>
+      )}
+    </div>
   );
 }

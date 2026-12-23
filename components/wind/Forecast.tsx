@@ -3,7 +3,7 @@ import type { WindPoint } from "@/lib/wind-band";
 import { intlLocale, type Locale } from "@/lib/i18n";
 import { windAdvice, windBand } from "@/lib/wind-band";
 
-const FILL = { b0: "bg-arena", b1: "bg-[#FFEB8F]", b2: "bg-carpa", b3: "bg-[#B08F00]", b4: "bg-negre" } as const;
+const FILL = { b0: "bg-arena", b1: "bg-[color-mix(in_oklab,var(--color-carpa)_45%,white)]", b2: "bg-carpa", b3: "bg-[color-mix(in_oklab,var(--color-carpa)_66%,black)]", b4: "bg-negre" } as const;
 
 export function Forecast({ points, locale, dict, title }: { points: WindPoint[]; locale: Locale; dict: Dictionary; title: string }) {
   const { wind: w, windPage: t } = dict;

@@ -20,7 +20,8 @@
     "newTab": "opens in a new tab",
     "view": "View",
     "motionOn": "Turn on animations",
-    "motionOff": "Reduce animations"
+    "motionOff": "Reduce animations",
+    "seeCourse": "See the course"
   },
   "nav": {
     "escuela": "School",
@@ -364,7 +365,8 @@
         "name": "Fin",
         "text": "Sits underneath at the back. It stops the board sliding sideways."
       }
-    }
+    },
+    "turn": "Rotate"
   },
   "groups": {
     "seoTitle": "Group water activities in Tarragona: schools, companies, stag and hen",
@@ -463,7 +465,9 @@
     "dayPending": "day to be decided",
     "one": "1 person",
     "many": "{n} people",
-    "group": "Group activity"
+    "group": "Group activity",
+    "otherDay": "Another day",
+    "ticket": "Your booking"
   },
   "contact": {
     "seoTitle": "Contact and directions: Windsurf Tarragona",

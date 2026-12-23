@@ -35,8 +35,8 @@ export default async function Contact({ params }: Props) {
         </div>
       </PageHead>
       <PlannerSection locale={locale} dict={dict} />
-      <section className="marco py-24 lg:py-40">
-        <h2 data-m="titulo" className="t-1 mb-12 lg:mb-20">{c.arriveTitle}</h2>
+      <section className="marco aire">
+        <h2 data-m="titulo" className="t-1 mb-8 lg:mb-[calc(var(--u)*4)]">{c.arriveTitle}</h2>
         <Places dict={dict} />
         <p className="mt-12 max-w-[60ch]">
           {c.parking}{" "}

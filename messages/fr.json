@@ -20,7 +20,8 @@
     "newTab": "s'ouvre dans un nouvel onglet",
     "view": "Voir",
     "motionOn": "Activer les animations",
-    "motionOff": "Réduire les animations"
+    "motionOff": "Réduire les animations",
+    "seeCourse": "Voir le cours"
   },
   "nav": {
     "escuela": "École",
@@ -364,7 +365,8 @@
         "name": "Aileron",
         "text": "Il se trouve dessous, à l'arrière. Il empêche la planche de glisser de côté."
       }
-    }
+    },
+    "turn": "Tourner"
   },
   "groups": {
     "seoTitle": "Activités nautiques pour groupes, écoles et entreprises à Tarragone",
@@ -463,7 +465,9 @@
     "dayPending": "jour à définir",
     "one": "1 personne",
     "many": "{n} personnes",
-    "group": "Activité pour un groupe"
+    "group": "Activité pour un groupe",
+    "otherDay": "Autre jour",
+    "ticket": "Ta réservation"
   },
   "contact": {
     "seoTitle": "Contact et accès : Windsurf Tarragona",

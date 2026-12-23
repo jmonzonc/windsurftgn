@@ -16,16 +16,16 @@ type Props = {
 /** Cabecera de página a sangre, con foto, vídeo o un fondo propio. */
 export function PageHead({ title, lead, photo, clip, backdrop, children }: Props) {
   return (
-    <header className="sobre-oscuro relative isolate flex min-h-[88svh] flex-col justify-end overflow-hidden bg-negre text-white">
+    <header data-agua className="sobre-oscuro relative isolate flex min-h-[74svh] flex-col lg:min-h-[86svh] justify-end overflow-hidden bg-negre text-white">
       <div className="absolute inset-0 -z-10 overflow-hidden">
         {backdrop}
-        {clip && <Clip {...clip} className="respira" />}
-        {photo && <Photo photo={photo} alt="" priority className="respira" sizes="100vw" />}
-        <div className="absolute inset-0 bg-linear-to-t from-negre/90 via-negre/35 via-55% to-negre/40" />
+        {clip && <Clip {...clip} />}
+        {photo && <Photo photo={photo} alt="" priority sizes="100vw" />}
+        <div className="absolute inset-0 bg-linear-to-t from-negre/90 via-negre/30 via-55% to-negre/35" />
       </div>
-      <div className="marco pb-12 pt-32 lg:pb-16">
+      <div className="marco pb-10 pt-[calc(var(--cabecera)+32px)] lg:pb-[calc(var(--u)*4)]">
         <h1 className="t-1 max-w-[15ch] text-carpa"><Rise text={title} /></h1>
-        <p className="entrada luego mt-6 max-w-[52ch]">{lead}</p>
+        <p className="entrada luego mt-4 max-w-[52ch]">{lead}</p>
         {children && <div className="luego" style={{ "--d": "640ms" } as CSSProperties}>{children}</div>}
       </div>
     </header>

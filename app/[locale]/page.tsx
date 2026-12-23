@@ -67,12 +67,12 @@ export default async function Home({ params }: Props) {
       <WindLab t={dict.wind} title={h.windTitle} more={h.windLink} href={`/${locale}/viento`} live={now ? { knots: now.knots, dir: now.dir, deg: now.deg } : null} />
 
       <section aria-labelledby="t-grupos" className="bg-negre">
-        <div data-m="abre" className="sobre-oscuro relative isolate flex min-h-[78svh] flex-col justify-end overflow-hidden bg-negre lg:min-h-svh text-white">
+        <div data-m="abre" data-agua className="sobre-oscuro relative isolate flex min-h-[78svh] flex-col justify-end overflow-hidden bg-negre lg:min-h-svh text-white">
           <div data-fondo className="absolute inset-0 -z-10">
-            <Photo photo={{ src: "/images/grupo-playa.jpg", w: 1400, h: 1050, focus: "50% 70%" }} alt={dict.groups.photoAlt} sizes="100vw" />
+            <Photo photo={{ src: "/images/grupo-playa.jpg", w: 1400, h: 1050, focus: "50% 76%" }} alt={dict.groups.photoAlt} sizes="100vw" />
             <div className="absolute inset-0 bg-linear-to-t from-negre/90 via-negre/30 via-60% to-negre/20" />
           </div>
-          <div className="marco grid gap-8 py-16 lg:grid-cols-[1.4fr_1fr] lg:items-end lg:gap-20 lg:py-24">
+          <div className="marco grid gap-8 py-16 lg:grid-cols-[1.4fr_1fr] lg:items-end lg:gap-20 lg:py-16">
             <h2 id="t-grupos" data-m="titulo" className="t-1 max-w-[11ch] text-carpa">{h.groupsTitle}</h2>
             <div>
               <p className="entrada max-w-[42ch]">{h.groupsText}</p>
@@ -82,14 +82,14 @@ export default async function Home({ params }: Props) {
         </div>
       </section>
 
-      <section aria-labelledby="t-opiniones" className="sobre-claro bg-carpa py-24 lg:py-40">
+      <section aria-labelledby="t-opiniones" className="tela sobre-claro relative bg-carpa aire">
         <div className="marco">
           <h2 id="t-opiniones" data-m="titulo" className="t-3 font-extrabold">{h.reviewsTitle}</h2>
           <figure className="mt-10 lg:mt-14">
             <blockquote data-m="palabras" className="t-2 font-extrabold leading-[1.04]! tracking-[-0.04em]">{quote.text}</blockquote>
             <figcaption className="mt-8 text-xl font-bold">{quote.name}</figcaption>
           </figure>
-          <div data-m="sube" className="mt-20 grid gap-10 border-t-2 border-negre pt-10 md:grid-cols-3 lg:mt-28 lg:gap-14">
+          <div data-m="sube" className="mt-14 grid gap-10 border-t-2 border-negre pt-10 md:grid-cols-3 lg:mt-[calc(var(--u)*6)] lg:gap-14">
             {others.map((r) => (
               <figure key={r.name}>
                 <blockquote className="text-lg leading-relaxed"><Clamp text={r.text} more={dict.reviews.more} less={dict.reviews.less} /></blockquote>
@@ -104,8 +104,8 @@ export default async function Home({ params }: Props) {
         </div>
       </section>
 
-      <section aria-labelledby="t-sitios" className="marco py-24 lg:py-40">
-        <h2 id="t-sitios" data-m="titulo" className="t-1 mb-12 max-w-[12ch] lg:mb-20">{h.placesTitle}</h2>
+      <section aria-labelledby="t-sitios" className="marco aire">
+        <h2 id="t-sitios" data-m="titulo" className="t-2 mb-8 lg:mb-[calc(var(--u)*3)]">{h.placesTitle}</h2>
         <Places dict={dict} />
       </section>
 

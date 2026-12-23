@@ -2,6 +2,8 @@ import Lenis from "lenis";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { SplitText } from "gsap/SplitText";
+import { createCursor } from "./cursor";
+import { createWater } from "./water";
 
 export type Engine = { lenis: Lenis; mount: () => () => void; destroy: () => void };
 
@@ -143,74 +145,47 @@ function ribbons(lenis: Lenis) {
   };
 }
 
-/** Cursor propio, botones con imán y tarjetas que se inclinan hacia el puntero. */
-function pointer() {
-  const root = document.querySelector<HTMLElement>("[data-cursor-raiz]");
-  if (!root || !window.matchMedia("(hover: hover) and (pointer: fine)").matches) return () => {};
-  const label = root.querySelector("b")!;
-  const x = gsap.quickTo(root, "x", { duration: 0.45, ease: "power3" });
-  const y = gsap.quickTo(root, "y", { duration: 0.45, ease: "power3" });
-  let magnet: HTMLElement | null = null;
-  let tilt: HTMLElement | null = null;
-  gsap.set(root, { autoAlpha: 0 });
-  let shown = false;
-  const release = () => {
-    if (magnet) gsap.to(magnet, { x: 0, y: 0, duration: 0.9, ease: "elastic.out(1,0.4)", overwrite: "auto" });
-    magnet = null;
+/** Olas entre secciones: una cuerda elástica que se levanta con la velocidad del scroll. */
+function waves(lenis: Lenis) {
+  const items = all<HTMLElement>("[data-ola]").map((el) => ({ el, paths: Array.from(el.querySelectorAll("path")), on: false }));
+  if (!items.length) return () => {};
+  const io = new IntersectionObserver((es) => es.forEach((e) => { const i = items.find((x) => x.el === e.target); if (i) i.on = e.isIntersecting; }));
+  items.forEach((i) => io.observe(i.el));
+  let force = 0;
+  let speed = 0;
+  const N = 9;
+  const shape = (t: number, k: number, amp: number) => {
+    const y = (i: number) => 62 + Math.sin(i * 0.95 + t * (0.9 + k * 0.5) + k * 2.1) * amp + Math.sin(i * 0.43 - t * 0.6) * amp * 0.55 - k * 16;
+    const w = 1440 / N;
+    let d = `M0 ${y(0).toFixed(1)}`;
+    for (let i = 0; i < N; i++) d += `C${(w * (i + 0.5)).toFixed(0)} ${y(i).toFixed(1)} ${(w * (i + 0.5)).toFixed(0)} ${y(i + 1).toFixed(1)} ${(w * (i + 1)).toFixed(0)} ${y(i + 1).toFixed(1)}`;
+    return `${d}V122H0Z`;
   };
-  const flat = () => {
-    if (tilt) gsap.to(tilt, { rotateX: 0, rotateY: 0, duration: 1, ease: "expo.out", overwrite: "auto" });
-    tilt = null;
+  const tick = (time: number) => {
+    speed += ((lenis.velocity || 0) - force) * 0.05;
+    speed *= 0.86;
+    force += speed;
+    const amp = 13 + Math.min(26, Math.abs(force) * 0.9);
+    for (const i of items) if (i.on) i.paths.forEach((p, n) => p.setAttribute("d", shape(time, i.paths.length - 1 - n, amp)));
   };
-  const move = (e: PointerEvent) => {
-    if (e.pointerType !== "mouse") return;
-    if (!shown) {
-      gsap.set(root, { x: e.clientX, y: e.clientY });
-      gsap.to(root, { autoAlpha: 1, duration: 0.3 });
-      shown = true;
-    }
-    x(e.clientX);
-    y(e.clientY);
-    const t = e.target as Element;
-    const text = t.closest<HTMLElement>("[data-cursor]");
-    if (text) label.textContent = text.dataset.cursor ?? "";
-    root.dataset.e = text ? "texto" : t.closest("a,button,summary,label,select,input") ? "enlace" : "";
-    const b = t.closest<HTMLElement>(".boton:not(.w-full)");
-    if (b !== magnet) release();
-    if (b) {
-      magnet = b;
-      const r = b.getBoundingClientRect();
-      gsap.to(b, { x: (e.clientX - r.left - r.width / 2) * 0.22, y: (e.clientY - r.top - r.height / 2) * 0.32, duration: 0.5, ease: "power3", overwrite: "auto" });
-    }
-    const c = t.closest<HTMLElement>("[data-tilt]");
-    if (c !== tilt) flat();
-    if (c) {
-      tilt = c;
-      const r = c.getBoundingClientRect();
-      gsap.to(c, { rotateY: ((e.clientX - r.left) / r.width - 0.5) * 9, rotateX: ((e.clientY - r.top) / r.height - 0.5) * -9, transformPerspective: 1100, duration: 0.6, ease: "power3", overwrite: "auto" });
-    }
-  };
-  const leave = () => { root.dataset.e = ""; release(); flat(); };
-  window.addEventListener("pointermove", move, { passive: true });
-  window.addEventListener("click", leave);
-  document.documentElement.addEventListener("pointerleave", leave);
+  gsap.ticker.add(tick);
   return () => {
-    window.removeEventListener("pointermove", move);
-    window.removeEventListener("click", leave);
-    document.documentElement.removeEventListener("pointerleave", leave);
+    gsap.ticker.remove(tick);
+    io.disconnect();
   };
 }
 
 export function createEngine(): Engine {
-  const lenis = new Lenis({ lerp: 0.11, wheelMultiplier: 1.05, anchors: { offset: -76 }, stopInertiaOnNavigate: true });
+  const lenis = new Lenis({ lerp: 0.11, wheelMultiplier: 1.05, anchors: { offset: -64 }, stopInertiaOnNavigate: true });
   lenis.on("scroll", ScrollTrigger.update);
   const raf = (t: number) => lenis.raf(t * 1000);
   gsap.ticker.add(raf);
   gsap.ticker.lagSmoothing(0);
-  const offPointer = pointer();
+  const offCursor = createCursor();
+  const offWater = createWater();
 
   const mount = () => {
-    const wide = window.matchMedia("(min-width: 1024px) and (min-height: 600px)").matches;
+    const wide = window.matchMedia("(min-width: 1024px) and (min-height: 520px)").matches;
     let clean: (() => void)[] = [];
     const ctx = gsap.context(() => {
       clean = tracks(wide);
@@ -222,7 +197,7 @@ export function createEngine(): Engine {
       stacks(wide);
       gsap.fromTo("[data-lectura]", { scaleX: 0 }, { scaleX: 1, ease: "none", scrollTrigger: { start: 0, end: "max", scrub: 0.3 } });
     });
-    clean.push(ribbons(lenis));
+    clean.push(ribbons(lenis), waves(lenis));
     // El contenido puede crecer (fotos, desplegables): se recalculan las posiciones
     let t = 0;
     let last = document.body.offsetHeight;
@@ -246,7 +221,8 @@ export function createEngine(): Engine {
     lenis,
     mount,
     destroy: () => {
-      offPointer();
+      offCursor();
+      offWater();
       gsap.ticker.remove(raf);
       lenis.destroy();
     },

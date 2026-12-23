@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
 import { Geologica } from "next/font/google";
 import { notFound } from "next/navigation";
+import { BRAND, brandVars } from "@/lib/brand";
 import { getDictionary } from "@/lib/dictionary";
 import { isLocale, locales } from "@/lib/i18n";
 import { businessGraph } from "@/lib/schema";
@@ -22,7 +23,7 @@ export const metadata: Metadata = {
   applicationName: SITE.name,
   formatDetection: { telephone: false },
 };
-export const viewport: Viewport = { themeColor: "#000000", width: "device-width", initialScale: 1, viewportFit: "cover" };
+export const viewport: Viewport = { themeColor: BRAND.negre, width: "device-width", initialScale: 1, viewportFit: "cover" };
 
 export const generateStaticParams = () => locales.map((locale) => ({ locale }));
 
@@ -31,7 +32,7 @@ export default async function LocaleLayout({ children, params }: { children: Rea
   if (!isLocale(locale)) notFound();
   const dict = await getDictionary(locale);
   return (
-    <html lang={locale} className={geologica.variable} data-scroll-behavior="smooth" data-mov="todo" suppressHydrationWarning>
+    <html lang={locale} className={geologica.variable} data-scroll-behavior="smooth" data-mov="todo" style={brandVars} suppressHydrationWarning>
       <head><script dangerouslySetInnerHTML={{ __html: BOOT }} /></head>
       <body>
         <Motion />

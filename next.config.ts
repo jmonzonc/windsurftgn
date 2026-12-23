@@ -45,7 +45,7 @@ const moved: [string, string][] = [
 
 const config: NextConfig = {
   poweredByHeader: false,
-  images: { formats: ["image/avif", "image/webp"], qualities: [60, 75], deviceSizes: [390, 640, 828, 1080, 1440, 1920], minimumCacheTTL: 2592000 },
+  images: { formats: ["image/avif", "image/webp"], qualities: [75, 82], deviceSizes: [390, 640, 828, 1080, 1440, 1920, 2400], minimumCacheTTL: 2592000 },
   async redirects() {
     return [...legacyPhp, ...moved].map(([source, destination]) => ({ source, destination, permanent: true }));
   },

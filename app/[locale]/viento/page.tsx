@@ -44,16 +44,16 @@ export default async function Wind({ params }: Props) {
           </div>
         )}
       </div>
-      <section className="sobre-claro bg-carpa py-24 lg:py-40">
+      <section className="tela sobre-claro bg-carpa aire">
         <div className="marco">
-          <h2 data-m="titulo" className="t-1 mb-14 max-w-[12ch] lg:mb-24">{t.guideTitle}</h2>
+          <h2 data-m="titulo" className="t-2 mb-8 lg:mb-[calc(var(--u)*3.5)]">{t.guideTitle}</h2>
           <div data-m="sube" className="grid gap-14 md:grid-cols-3 md:gap-10">
             {t.guide.map((g, i) => (
               <article key={g.name}>
-                <svg viewBox="0 0 120 120" className="h-40 w-40" aria-hidden="true">
-                  <circle cx="60" cy="60" r="56" fill="none" stroke="#000" strokeWidth="2" />
+                <svg viewBox="0 0 120 120" className="h-32 w-32" aria-hidden="true">
+                  <circle cx="60" cy="60" r="56" fill="none" stroke="currentColor" strokeWidth="2" />
                   <g style={{ transform: `rotate(${FROM[i]}deg)`, transformOrigin: "60px 60px" }}>
-                    <path d="M60 104 38 20q22 14 44 0Z" fill="#000" />
+                    <path d="M60 104 38 20q22 14 44 0Z" fill="currentColor" />
                   </g>
                 </svg>
                 <h3 className="t-3 mt-6">{g.name}</h3>

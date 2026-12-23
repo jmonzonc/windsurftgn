@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import { BRAND } from "@/lib/brand";
 
 type Props = { knots: number; deg: number; className?: string };
 
@@ -66,7 +67,7 @@ export function WindField({ knots, deg, className = "" }: Props) {
           const dx = p.x - mouse.x;
           const dy = p.y - mouse.y;
           const d = dx * dx + dy * dy;
-          if (d < 32000) a += (1 - d / 32000) * 1.5 * Math.sign(dx * Math.sin(base) - dy * Math.cos(base) || 1);
+          if (d < 32000) a += (1 - d / 32000) ** 1.5 * 1.25 * Math.sign(dy * Math.cos(base) - dx * Math.sin(base) || 1);
           p.x += Math.cos(a) * v * p.s;
           p.y += Math.sin(a) * v * p.s;
           p.life--;
@@ -77,7 +78,7 @@ export function WindField({ knots, deg, className = "" }: Props) {
           g.moveTo(p.px, p.py);
           g.lineTo(p.x, p.y);
         }
-        g.strokeStyle = k === 2 ? "rgba(255,255,255,.75)" : `rgba(255,212,0,${k ? 0.9 : 0.5})`;
+        g.strokeStyle = k === 2 ? "rgba(255,255,255,.75)" : `${BRAND.carpa}${k ? "e6" : "80"}`;
         g.lineWidth = 1 + k * 0.7;
         g.stroke();
       }
