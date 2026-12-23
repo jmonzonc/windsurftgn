@@ -38,6 +38,7 @@ export function createCursor() {
   let tilt: HTMLElement | null = null;
   let under: Element | null = null;
   let down = false;
+  let dragging: Element | null = null;
   const m = { x: -100, y: -100 };
   const last = { x: -100, y: -100 };
   const h = { x: 0, y: 0, w: 0, h: 0, r: 0 };
@@ -73,7 +74,11 @@ export function createCursor() {
     html.dataset.puntero = "";
     m.x = e.clientX;
     m.y = e.clientY;
+    // Al arrastrar un deslizador, lo que haya debajo del ratón no reacciona
+    if (dragging) return;
     const t = e.target as Element;
+    // Dentro del mapa manda el cursor del sistema
+    if (t.tagName === "IFRAME") return leave();
     read(t);
 
     const b = t.closest<HTMLElement>(".boton:not(.w-full)");
@@ -128,9 +133,10 @@ export function createCursor() {
   const press = (e: PointerEvent) => {
     if (e.pointerType !== "mouse") return;
     down = true;
+    dragging = (e.target as Element).closest("input[type=range], [data-arrastra]");
     gsap.fromTo(wave, { x: m.x, y: m.y, scale: 0.2, opacity: 0.9 }, { scale: 1, opacity: 0, duration: 0.75, ease: "expo.out", overwrite: true });
   };
-  const lift = () => { down = false; };
+  const lift = () => { down = false; dragging = null; };
   const leave = () => { delete html.dataset.puntero; mode = "fuera"; release(); flat(); };
   const click = () => { release(); if (mode === "disco") { mode = ""; root.dataset.e = ""; } };
   // Al hacer scroll el puntero no se mueve, pero lo que hay debajo sí
@@ -148,6 +154,7 @@ export function createCursor() {
   window.addEventListener("pointermove", move, { passive: true });
   window.addEventListener("pointerdown", press, { passive: true });
   window.addEventListener("pointerup", lift, { passive: true });
+  window.addEventListener("pointercancel", lift, { passive: true });
   window.addEventListener("click", click);
   window.addEventListener("scroll", scroll, { passive: true });
   html.addEventListener("pointerleave", leave);
@@ -158,6 +165,7 @@ export function createCursor() {
     window.removeEventListener("pointermove", move);
     window.removeEventListener("pointerdown", press);
     window.removeEventListener("pointerup", lift);
+    window.removeEventListener("pointercancel", lift);
     window.removeEventListener("click", click);
     window.removeEventListener("scroll", scroll);
     html.removeEventListener("pointerleave", leave);

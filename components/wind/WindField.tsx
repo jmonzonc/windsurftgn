@@ -50,7 +50,7 @@ export function WindField({ knots, deg, className = "" }: Props) {
     };
     const step = (t: number) => {
       force += (live.current.knots - force) * 0.04;
-      g.fillStyle = "rgba(0,0,0,.075)";
+      g.fillStyle = "rgba(0,0,0,.085)";
       g.fillRect(0, 0, w, h);
       // «Viene de»: el trazo va hacia el lado contrario
       const base = ((live.current.deg + 90) * Math.PI) / 180;
@@ -67,7 +67,7 @@ export function WindField({ knots, deg, className = "" }: Props) {
           const dx = p.x - mouse.x;
           const dy = p.y - mouse.y;
           const d = dx * dx + dy * dy;
-          if (d < 32000) a += (1 - d / 32000) ** 1.5 * 1.25 * Math.sign(dy * Math.cos(base) - dx * Math.sin(base) || 1);
+          if (d < 32000) a += (1 - d / 32000) ** 1.5 * 1.25 * Math.tanh((dy * Math.cos(base) - dx * Math.sin(base)) / 26);
           p.x += Math.cos(a) * v * p.s;
           p.y += Math.sin(a) * v * p.s;
           p.life--;

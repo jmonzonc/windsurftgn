@@ -6,6 +6,7 @@ import type Lenis from "lenis";
 import type { Engine } from "./engine";
 import { BRAND } from "@/lib/brand";
 
+const WIDE = "(min-width: 1024px) and (min-height: 520px)";
 const fullMotion = () => document.documentElement.dataset.mov === "todo";
 
 /** Arranca el motor, monta cada página y cubre los cambios de ruta con el telón. */
@@ -40,8 +41,13 @@ export function Motion() {
       setVersion((v) => v + 1);
     };
     window.addEventListener("mov", change);
+    // Al girar el móvil o cambiar el tamaño de la ventana, la página se monta de nuevo para ese formato
+    const wide = window.matchMedia(WIDE);
+    const onWide = () => setVersion((v) => v + 1);
+    wide.addEventListener("change", onWide);
     return () => {
       alive = false;
+      wide.removeEventListener("change", onWide);
       window.removeEventListener("mov", change);
       engine.current?.destroy();
       engine.current = null;

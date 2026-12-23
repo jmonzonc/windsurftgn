@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type PointerEvent } from "react";
 import type { Dictionary } from "@/lib/dictionary";
 import { BRAND } from "@/lib/brand";
 import { ACTIVITIES, CATALOG, COURSES, itemPath, type Slug } from "@/lib/catalog";
@@ -77,7 +77,11 @@ export function Header({ locale, nav, common, names }: Props) {
     };
     document.addEventListener("keydown", onKey);
     document.body.style.overflow = menu ? "hidden" : "";
+    const wide = window.matchMedia("(min-width: 76rem)");
+    const onWide = () => { if (wide.matches) setMenu(false); };
+    wide.addEventListener("change", onWide);
     return () => {
+      wide.removeEventListener("change", onWide);
       document.removeEventListener("keydown", onKey);
       document.body.style.overflow = "";
     };
@@ -91,6 +95,8 @@ export function Header({ locale, nav, common, names }: Props) {
   const hide = () => {
     timer.current = window.setTimeout(() => setPanel(null), 160);
   };
+  // Con el dedo el panel solo se abre con la flecha: si no, el mismo toque lo abre y lo cierra
+  const mouse = (fn: () => void) => (e: PointerEvent) => { if (e.pointerType === "mouse") fn(); };
   const active = (key: string) => pathname.startsWith(`/${locale}/${key}`);
   const filled = solid || panel;
   const roll = (text: string) => <span className="rueda"><span>{text}</span><span aria-hidden="true">{text}</span></span>;
@@ -98,7 +104,7 @@ export function Header({ locale, nav, common, names }: Props) {
   const links = ["escuela", "actividades", "grupos", "viento", "contacto"] as const;
 
   return (
-    <header className={`sobre-oscuro fixed inset-x-0 top-0 z-50 text-white transition-transform duration-700 ease-racha focus-within:translate-y-0 ${away && !panel && !menu ? "-translate-y-full" : ""}`} onMouseLeave={hide}>
+    <header className={`sobre-oscuro fixed inset-x-0 top-0 z-50 text-white transition-transform duration-700 ease-racha focus-within:translate-y-0 ${away && !panel && !menu ? "-translate-y-full" : ""}`} onPointerLeave={mouse(hide)}>
       <div className={`barra transition-[background-color,box-shadow] duration-500 ease-racha ${menu || filled ? "bg-negre" : "bg-linear-to-b from-negre/60 to-transparent"}`}>
         <div className="marco flex h-(--cabecera) items-center justify-between gap-6">
           <Link href={`/${locale}`} className="relative block shrink-0" aria-label={`${SITE.name}, ${common.home}`}>
@@ -108,8 +114,8 @@ export function Header({ locale, nav, common, names }: Props) {
           <nav aria-label={common.menu} className="hidden items-center gap-1 nav:flex">
             {links.map((key) =>
               key in PANELS ? (
-                <div key={key} className="flex items-center" onMouseEnter={() => show(key as PanelKey)}>
-                  <Link href={`/${locale}/${key}`} aria-current={active(key) ? "page" : undefined} className="nav-item flex min-h-[44px] items-center pl-4 text-[1.05rem] font-semibold no-underline">
+                <div key={key} className="flex items-center" onPointerEnter={mouse(() => show(key as PanelKey))}>
+                  <Link href={`/${locale}/${key}`} aria-current={active(key) ? "page" : undefined} className="nav-item flex min-h-[44px] items-center pl-3 text-[1.05rem] font-semibold no-underline">
                     <span className={active(key) ? "escora-activa text-carpa" : ""}>{roll(nav[key])}</span>
                   </Link>
                   <button type="button" aria-expanded={panel === key} aria-controls="panel-nav" aria-label={`${nav[key]}: ${common.menu}`} onClick={() => (panel === key ? setPanel(null) : show(key as PanelKey))} className="flex h-11 w-8 items-center justify-center">
@@ -117,7 +123,7 @@ export function Header({ locale, nav, common, names }: Props) {
                   </button>
                 </div>
               ) : (
-                <Link key={key} href={`/${locale}/${key}`} onMouseEnter={hide} aria-current={active(key) ? "page" : undefined} className="flex min-h-[44px] items-center px-4 text-[1.05rem] font-semibold no-underline">
+                <Link key={key} href={`/${locale}/${key}`} onPointerEnter={mouse(hide)} aria-current={active(key) ? "page" : undefined} className="flex min-h-[44px] items-center px-3 text-[1.05rem] xl:px-4 font-semibold no-underline">
                   <span className={active(key) ? "escora-activa text-carpa" : ""}>{roll(nav[key])}</span>
                 </Link>
               )
@@ -138,7 +144,7 @@ export function Header({ locale, nav, common, names }: Props) {
         </div>
       </div>
 
-      <div id="panel-nav" onMouseEnter={() => window.clearTimeout(timer.current)} className={`absolute inset-x-0 top-full hidden bg-negre transition-[clip-path,visibility] duration-500 ease-racha nav:block ${panel ? "visible [clip-path:inset(0_0_-80px_0)]" : "invisible [clip-path:inset(0_0_100%_0)]"}`}>
+      <div id="panel-nav" onPointerEnter={() => window.clearTimeout(timer.current)} className={`absolute inset-x-0 top-full hidden bg-negre transition-[clip-path,visibility] duration-500 ease-racha nav:block ${panel ? "visible [clip-path:inset(0_0_-80px_0)]" : "invisible [clip-path:inset(0_0_100%_0)]"}`}>
         {panel && (
           <div className="marco grid grid-cols-[1fr_minmax(0,420px)] gap-12 pb-10 pt-6">
             <ul className={`grid content-start gap-x-10 ${panel === "actividades" ? "grid-cols-2" : ""}`}>

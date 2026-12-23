@@ -1,9 +1,10 @@
 @import "tailwindcss";
 
 @custom-variant tall (@media (min-height: 520px));
+@custom-variant short (@media (max-height: 519px) and (max-width: 63.99rem));
 
 @theme {
-  --breakpoint-nav: 70rem;
+  --breakpoint-nav: 76rem;
   --color-negre: #000000;
   --color-carbo: #171614;
   --color-carbo-linia: #3a3733;
@@ -88,6 +89,17 @@
     .t-2 { font-size: calc(var(--u) * 4.5); }
     .t-3 { font-size: clamp(1.35rem, calc(var(--u) * 1.95), 2.3rem); }
     .entrada { font-size: clamp(1.08rem, calc(var(--u) * 1.45), 1.5rem); }
+  }
+  /* Móvil en horizontal */
+  @media (max-height: 519px) and (max-width: 63.99rem) {
+    .t-0 { font-size: min(8.6vw, 19svh); }
+    .t-1 { font-size: min(6.4vw, 14svh); }
+    .t-2 { font-size: min(5vw, 11svh); }
+  }
+  /* Con 320 px, la palabra más larga del alemán y el ruso cabe entera */
+  @media (max-width: 24rem) {
+    .t-1 { font-size: 11vw; }
+    .t-2 { font-size: 9.4vw; }
   }
   .aire { padding-block: var(--aire); }
 
@@ -292,6 +304,11 @@ html[data-mov="menos"] {
 }
 html[data-mov="menos"]::view-transition-group(*), html[data-mov="menos"]::view-transition-old(*), html[data-mov="menos"]::view-transition-new(*) { animation: none !important; }
 
+/* Pantallas de 320 px: las palabras largas en alemán o ruso no empujan la página */
+@media (max-width: 24rem) {
+  main :is(p, li, dd, dt, a) { overflow-wrap: anywhere; }
+}
+
 /* Deslizador de viento */
 .viento {
   -webkit-appearance: none;
@@ -304,7 +321,7 @@ html[data-mov="menos"]::view-transition-group(*), html[data-mov="menos"]::view-t
 .viento::-webkit-slider-runnable-track {
   height: 6px;
   border-radius: 6px;
-  background: linear-gradient(90deg, var(--color-carpa) var(--v, 40%), rgb(255 255 255 / 0.28) var(--v, 40%));
+  background: linear-gradient(90deg, var(--color-carpa) calc(15px + (100% - 30px) * var(--v, 0.4)), rgb(255 255 255 / 0.28) 0);
 }
 .viento::-moz-range-track { height: 6px; border-radius: 6px; background: rgb(255 255 255 / 0.28); }
 .viento::-moz-range-progress { height: 6px; border-radius: 6px; background: var(--color-carpa); }
@@ -320,7 +337,8 @@ html[data-mov="menos"]::view-transition-group(*), html[data-mov="menos"]::view-t
   transition: transform 180ms var(--racha);
 }
 .viento::-moz-range-thumb { width: 20px; height: 20px; border-radius: 50%; background: var(--color-carpa); border: 5px solid var(--color-negre); box-shadow: 0 0 0 2px var(--color-carpa); }
-.viento:active::-webkit-slider-thumb { transform: scale(1.15); }
+.viento:hover::-webkit-slider-thumb { transform: scale(1.12); }
+.viento:active::-webkit-slider-thumb { transform: scale(1.28); }
 
 /* Sobre cabeceras amarillas el logo amarillo no se lee: la barra pasa a negro */
 body:has([data-barra="negra"]) .barra { background: var(--color-negre); }

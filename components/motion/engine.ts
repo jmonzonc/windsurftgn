@@ -176,7 +176,7 @@ function waves(lenis: Lenis) {
 }
 
 export function createEngine(): Engine {
-  const lenis = new Lenis({ lerp: 0.11, wheelMultiplier: 1.05, anchors: { offset: -64 }, stopInertiaOnNavigate: true });
+  const lenis = new Lenis({ lerp: 0.11, wheelMultiplier: 1.05, anchors: true, stopInertiaOnNavigate: true });
   lenis.on("scroll", ScrollTrigger.update);
   const raf = (t: number) => lenis.raf(t * 1000);
   gsap.ticker.add(raf);

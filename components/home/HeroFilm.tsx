@@ -132,7 +132,7 @@ export function HeroFilm({ locale, slogan, title, lead, alt, ctaPlan, ctaActivit
 
   return (
     <section ref={box} className="sobre-oscuro relative h-[165svh] bg-carpa text-white">
-      <div data-agua className="sticky top-0 h-svh min-h-[520px] overflow-clip">
+      <div data-agua className="sticky top-0 h-svh min-h-[520px] overflow-clip short:min-h-[340px]">
         <div ref={frame} className="absolute inset-0 overflow-hidden bg-negre">
           <video ref={film} data-capa="" autoPlay muted loop playsInline preload="auto" poster="/video/portada.webp" aria-label={alt} onPlay={() => setPaused(false)} onPause={() => setPaused(true)} className="absolute inset-0 h-full w-full object-cover">
             <source media="(max-width: 767px)" src="/video/portada-movil.mp4" type="video/mp4" />
@@ -145,10 +145,10 @@ export function HeroFilm({ locale, slogan, title, lead, alt, ctaPlan, ctaActivit
         <div ref={copy} className="marco relative flex h-full flex-col justify-end pb-5 pt-[calc(var(--cabecera)+12px)] lg:pb-7">
           <h1>
             <span className="t-0 inclina block text-balance text-carpa lg:max-w-[13ch]" style={{ "--larga": longest(slogan) } as CSSProperties}><Rise text={slogan} /></span>
-            <span className="luego mt-3 block max-w-[34ch] text-[clamp(1.25rem,1rem+1vw,1.7rem)] leading-[1.12] tracking-tight lg:mt-[calc(var(--u)*2.3)] lg:max-w-none lg:text-[clamp(1.4rem,calc(var(--u)*2.1),2.3rem)]" style={{ "--d": "420ms" } as CSSProperties}>{title}</span>
+            <span className="luego mt-3 block max-w-[34ch] short:mt-1 short:max-w-none text-[clamp(1.25rem,1rem+1vw,1.7rem)] leading-[1.12] tracking-tight lg:mt-[calc(var(--u)*2.3)] lg:max-w-none lg:text-[clamp(1.4rem,calc(var(--u)*2.1),2.3rem)]" style={{ "--d": "420ms" } as CSSProperties}>{title}</span>
           </h1>
           <div className="luego mt-4 flex flex-col gap-6 lg:mt-[calc(var(--u)*.9)] lg:flex-row lg:items-end lg:justify-between" style={{ "--d": "560ms" } as CSSProperties}>
-            <p className="entrada max-w-[52ch] text-white/90 max-sm:hidden">{lead}</p>
+            <p className="entrada max-w-[52ch] text-white/90 max-sm:hidden short:hidden">{lead}</p>
             <div className="flex flex-wrap gap-3">
               <a href="#reserva" className="boton boton-carpa">{ctaPlan}</a>
               <Link href={`/${locale}/actividades`} className="boton boton-linea max-sm:hidden">{ctaActivities}</Link>
@@ -156,7 +156,7 @@ export function HeroFilm({ locale, slogan, title, lead, alt, ctaPlan, ctaActivit
             </div>
           </div>
 
-          <div className="luego mt-5 flex items-start gap-6 lg:mt-[calc(var(--u)*2.4)]" style={{ "--d": "700ms" } as CSSProperties}>
+          <div className="luego mt-5 flex items-start short:mt-3 gap-6 lg:mt-[calc(var(--u)*2.4)]" style={{ "--d": "700ms" } as CSSProperties}>
             <ul className="grid flex-1 grid-cols-3 gap-x-3 gap-y-1  lg:gap-x-7">
               {CHAPTERS.map((s) => (
                 <li key={s}>
