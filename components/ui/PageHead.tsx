@@ -8,7 +8,7 @@ type Props = {
   title: string;
   lead: string;
   photo?: PhotoType;
-  clip?: { src: string; poster: string };
+  clip?: { src: string; poster: string; frames?: string };
   backdrop?: ReactNode;
   children?: ReactNode;
 };

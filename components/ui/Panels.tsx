@@ -13,7 +13,7 @@ export type Panel = {
   body?: ReactNode;
   photo: PhotoType;
   alt: string;
-  clip?: { src: string; poster: string };
+  clip?: { src: string; poster: string; frames?: string };
   /** La foto original corta al deportista por la izquierda: se tapa con el mismo corte inclinado. */
   cropped?: boolean | "corte";
   morph?: string;

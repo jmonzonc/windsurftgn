@@ -134,7 +134,7 @@ export function HeroFilm({ locale, slogan, title, lead, alt, ctaPlan, ctaActivit
     <section ref={box} className="sobre-oscuro relative h-[165svh] bg-carpa text-white">
       <div data-agua className="sticky top-0 h-svh min-h-[520px] overflow-clip short:min-h-[340px]">
         <div ref={frame} className="absolute inset-0 overflow-hidden bg-negre">
-          <video ref={film} data-capa="" autoPlay muted loop playsInline preload="auto" poster="/video/portada.webp" aria-label={alt} onPlay={() => setPaused(false)} onPause={() => setPaused(true)} className="absolute inset-0 h-full w-full object-cover">
+          <video ref={film} data-capa="portada" data-cuadros="8,8,4" autoPlay muted loop playsInline preload="auto" poster="/video/portada.webp" aria-label={alt} onPlay={() => setPaused(false)} onPause={() => setPaused(true)} className="absolute inset-0 h-full w-full object-cover">
             <source media="(max-width: 767px)" src="/video/portada-movil.mp4" type="video/mp4" />
             <source src="/video/portada-av1.mp4" type='video/mp4; codecs="av01.0.08M.08"' />
             <source src="/video/portada.mp4" type="video/mp4" />
