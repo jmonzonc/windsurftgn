@@ -8,12 +8,14 @@ import { PLACES, SITE } from "@/lib/site";
 import { Clip } from "@/components/motion/Clip";
 import { MotionToggle } from "@/components/motion/MotionToggle";
 import { Icon, WhatsAppIcon } from "@/components/ui/Icon";
+import { Wave } from "@/components/ui/Wave";
 
 export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   const p = `/${locale}`;
   const link = "inline-block py-1.5 text-white/85 no-underline transition-colors hover:text-carpa";
   return (
-    <footer className="sobre-oscuro bg-negre text-white">
+    <footer className="sobre-oscuro relative z-10 bg-negre text-white">
+      <Wave flip className="text-negre" />
       <div data-m="abre" data-agua className="relative isolate overflow-hidden">
         <div data-fondo className="absolute inset-0 -z-10">
           <Clip {...CLIPS.ola} />

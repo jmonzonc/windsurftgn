@@ -50,8 +50,7 @@ export function Motion() {
 
   useEffect(() => {
     if (!ready || !engine.current) return;
-    const unmount = engine.current.mount();
-    document.documentElement.dataset.motor = "";
+    const unmount = engine.current.mount(() => { document.documentElement.dataset.motor = ""; });
     return unmount;
   }, [ready, pathname, version]);
 

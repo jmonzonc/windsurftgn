@@ -87,9 +87,10 @@ export function Planner({ locale, t, units, onRequest, names, es, initial = "win
               const v = d ? iso(d) : "";
               const active = !!v && v === day;
               return (
-                <button key={i} type="button" disabled={!d} aria-pressed={active} aria-label={d ? part(d, { weekday: "long", day: "numeric", month: "long" }) : undefined} onClick={() => setDay(active ? "" : v)} className={`flex h-[72px] flex-col items-center justify-center rounded-2xl border-2 transition-colors duration-300 ${active ? "border-negre bg-negre text-carpa" : "border-negre/15 bg-white hover:border-negre"}`}>
-                  <span className="text-[0.9rem] leading-none">{d && part(d, { weekday: "short" })}</span>
-                  <span className="mt-1 text-[1.6rem] font-extrabold leading-none tabular-nums tracking-tight">{d?.getDate()}</span>
+                <button key={i} type="button" disabled={!d} aria-pressed={active} onClick={() => setDay(active ? "" : v)} className={`flex h-[72px] flex-col items-center justify-center rounded-2xl border-2 transition-colors duration-300 ${active ? "border-negre bg-negre text-carpa" : "border-negre/15 bg-white hover:border-negre"}`}>
+                  <span className="sr-only">{d && part(d, { weekday: "long", day: "numeric", month: "long" })}</span>
+                  <span aria-hidden="true" className="text-[0.9rem] leading-none">{d && part(d, { weekday: "short" })}</span>
+                  <span aria-hidden="true" className="mt-1 text-[1.6rem] font-extrabold leading-none tabular-nums tracking-tight">{d?.getDate()}</span>
                 </button>
               );
             })}

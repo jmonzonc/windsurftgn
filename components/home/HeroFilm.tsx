@@ -65,15 +65,15 @@ export function HeroFilm({ locale, slogan, title, lead, alt, ctaPlan, ctaActivit
 
   // El vídeo marca qué deporte suena; el scroll lo recoge dentro de un marco amarillo
   useEffect(() => {
+    const el = box.current;
+    const v = film.current;
+    if (!el || !v) return;
     let id = 0;
     let last = "";
+    let shown = -1;
+    let moved = true;
     const loop = () => {
       id = requestAnimationFrame(loop);
-      const el = box.current;
-      const v = film.current;
-      if (!el || !v || !frame.current || !copy.current) return;
-      const r = el.getBoundingClientRect();
-      if (r.bottom < 0) return;
       const i = FILM.findLastIndex((f) => v.currentTime >= f.at - 0.02);
       const cut = FILM[Math.max(0, i)];
       const end = FILM[i + 1]?.at ?? FILM_LENGTH;
@@ -85,16 +85,36 @@ export function HeroFilm({ locale, slogan, title, lead, alt, ctaPlan, ctaActivit
         const b = bars.current[s];
         if (b) b.style.transform = `scaleX(${s === cut.slug ? Math.min(1, (v.currentTime - cut.at) / (end - cut.at)) : 0})`;
       }
-      if (document.documentElement.dataset.mov !== "todo") return;
+      // Solo se mide tras un scroll: leer la posición en cada fotograma obliga a recalcular la página
+      if (!moved || !frame.current || !copy.current || document.documentElement.dataset.mov !== "todo") return;
+      moved = false;
+      const r = el.getBoundingClientRect();
       const p = Math.min(1, Math.max(0, -r.top / Math.max(1, r.height - window.innerHeight)));
+      if (p === shown) return;
+      shown = p;
       frame.current.style.clipPath = p ? `inset(${p * 9}% ${p * 7}% ${p * 9}% ${p * 7}% round ${p * 44}px)` : "";
       v.style.transform = `scale(${1.02 + p * 0.22})`;
       if (shade.current) shade.current.style.opacity = String(1 - p * 0.9);
       copy.current.style.transform = `translate3d(0,${p * -16}vh,0)`;
       copy.current.style.opacity = String(Math.max(0, 1 - Math.max(0, p - 0.06) * 3.2));
     };
-    id = requestAnimationFrame(loop);
-    return () => cancelAnimationFrame(id);
+    const onScroll = () => { moved = true; };
+    const io = new IntersectionObserver(([e]) => {
+      cancelAnimationFrame(id);
+      moved = true;
+      if (e.isIntersecting) id = requestAnimationFrame(loop);
+    });
+    io.observe(el);
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll);
+    window.addEventListener("mov", onScroll);
+    return () => {
+      cancelAnimationFrame(id);
+      io.disconnect();
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
+      window.removeEventListener("mov", onScroll);
+    };
   }, []);
 
   const seek = (slug: Slug) => {

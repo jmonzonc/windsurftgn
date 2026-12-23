@@ -204,6 +204,9 @@ html[data-telon="si"][data-mov="todo"] .telon img { animation: telon-logo 1300ms
   a:hover .corte-izq { clip-path: polygon(6% 0, 100% 0, 100% 100%, 0 100%); }
 }
 
+/* Sin motor, la galería se recorre con su propia barra */
+html:not([data-motor]) [data-m="pista"] > div { overflow-x: auto; }
+
 /* Cinta */
 .cinta { display: flex; width: max-content; will-change: transform; }
 html[data-mov="menos"] .cinta { transform: none !important; }

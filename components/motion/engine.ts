@@ -5,15 +5,15 @@ import { SplitText } from "gsap/SplitText";
 import { createCursor } from "./cursor";
 import { createWater } from "./water";
 
-export type Engine = { lenis: Lenis; mount: () => () => void; destroy: () => void };
+export type Engine = { lenis: Lenis; mount: (onReady: () => void) => () => void; destroy: () => void };
 
 gsap.registerPlugin(ScrollTrigger, SplitText);
 
 const all = <T extends HTMLElement = HTMLElement>(q: string, root: ParentNode = document) => Array.from(root.querySelectorAll<T>(q));
 
 /** Titulares: las líneas suben inclinadas desde detrás de una máscara y se enderezan. */
-function titles() {
-  for (const el of all('[data-m="titulo"]')) {
+function titles(from: number, to?: number) {
+  for (const el of all('[data-m="titulo"]').slice(from, to)) {
     SplitText.create(el, {
       type: "lines",
       aria: /^H\d$/.test(el.tagName) ? "auto" : "none",
@@ -38,7 +38,7 @@ function titles() {
 function words() {
   for (const el of all('[data-m="palabras"]')) {
     const s = SplitText.create(el, { type: "words", aria: "none" });
-    gsap.fromTo(s.words, { opacity: 0.45 }, { opacity: 1, stagger: 0.05, ease: "none", scrollTrigger: { trigger: el, start: "top 82%", end: "bottom 45%", scrub: 0.6 } });
+    gsap.fromTo(s.words, { opacity: 0.55 }, { opacity: 1, stagger: 0.05, ease: "none", scrollTrigger: { trigger: el, start: "top 82%", end: "bottom 45%", scrub: 0.6 } });
   }
 }
 
@@ -184,20 +184,33 @@ export function createEngine(): Engine {
   const offCursor = createCursor();
   const offWater = createWater();
 
-  const mount = () => {
+  const mount = (onReady: () => void) => {
     const wide = window.matchMedia("(min-width: 1024px) and (min-height: 520px)").matches;
     let clean: (() => void)[] = [];
     const ctx = gsap.context(() => {
       clean = tracks(wide);
-      titles();
-      words();
-      rises();
-      photos();
-      openings();
-      stacks(wide);
-      gsap.fromTo("[data-lectura]", { scaleX: 0 }, { scaleX: 1, ease: "none", scrollTrigger: { start: 0, end: "max", scrub: 0.3 } });
+      titles(0, 1);
     });
-    clean.push(ribbons(lenis), waves(lenis));
+    // El resto se reparte en tareas cortas para no bloquear el primer toque
+    const steps = [
+      () => { ctx.add(() => { rises(); openings(); }); },
+      ...[1, 5, 9, 13].map((n) => () => { ctx.add(() => titles(n, n < 13 ? n + 4 : undefined)); }),
+      () => { ctx.add(photos); },
+      () => {
+        ctx.add(() => {
+          words();
+          stacks(wide);
+          gsap.fromTo("[data-lectura]", { scaleX: 0 }, { scaleX: 1, ease: "none", scrollTrigger: { start: 0, end: "max", scrub: 0.3 } });
+        });
+      },
+      () => { clean.push(ribbons(lenis), waves(lenis)); onReady(); },
+    ];
+    let pending = 0;
+    const next = () => {
+      steps.shift()?.();
+      if (steps.length) pending = window.setTimeout(next, 0);
+    };
+    pending = window.setTimeout(next, 0);
     // El contenido puede crecer (fotos, desplegables): se recalculan las posiciones
     let t = 0;
     let last = document.body.offsetHeight;
@@ -210,6 +223,7 @@ export function createEngine(): Engine {
     });
     ro.observe(document.body);
     return () => {
+      window.clearTimeout(pending);
       window.clearTimeout(t);
       ro.disconnect();
       clean.forEach((f) => f());

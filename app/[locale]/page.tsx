@@ -17,6 +17,7 @@ import { Faq } from "@/components/ui/Faq";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { Photo } from "@/components/ui/Photo";
 import { Places } from "@/components/ui/Places";
+import { Wave } from "@/components/ui/Wave";
 import { WindLab } from "@/components/wind/WindLab";
 
 type Props = { params: Promise<{ locale: string }> };
@@ -64,7 +65,10 @@ export default async function Home({ params }: Props) {
 
       <ActivityTrack locale={locale} dict={dict} />
 
-      <WindLab t={dict.wind} title={h.windTitle} more={h.windLink} href={`/${locale}/viento`} live={now ? { knots: now.knots, dir: now.dir, deg: now.deg } : null} />
+      <div className="relative z-10">
+        <Wave className="text-negre" />
+        <WindLab t={dict.wind} title={h.windTitle} more={h.windLink} href={`/${locale}/viento`} live={now ? { knots: now.knots, dir: now.dir, deg: now.deg } : null} />
+      </div>
 
       <section aria-labelledby="t-grupos" className="bg-negre">
         <div data-m="abre" data-agua className="sobre-oscuro relative isolate flex min-h-[78svh] flex-col justify-end overflow-hidden bg-negre lg:min-h-svh text-white">
@@ -82,7 +86,8 @@ export default async function Home({ params }: Props) {
         </div>
       </section>
 
-      <section aria-labelledby="t-opiniones" className="tela sobre-claro relative bg-carpa aire">
+      <section aria-labelledby="t-opiniones" className="tela sobre-claro relative z-10 bg-carpa aire">
+        <Wave flip className="text-carpa" />
         <div className="marco">
           <h2 id="t-opiniones" data-m="titulo" className="t-3 font-extrabold">{h.reviewsTitle}</h2>
           <figure className="mt-10 lg:mt-14">
