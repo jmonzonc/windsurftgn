@@ -74,6 +74,7 @@
     "play": "Reprendre l'animació",
     "dirs": { "N": "Tramuntana", "NE": "Gregal", "E": "Llevant", "SE": "Xaloc", "S": "Migjorn", "SW": "Garbí", "W": "Ponent", "NW": "Mestral" },
     "b0": "Mar en calma: caiac, paddle surf i banana.",
+    "offshore": "El vent bufa de terra i allunya de la riba: pregunta’ns abans de sortir.",
     "b1": "Brisa suau: bon dia per a la teva primera classe de windsurf.",
     "b2": "Vent per navegar: windsurf i wing foil.",
     "b3": "Vent fort: per a qui ja planeja.",

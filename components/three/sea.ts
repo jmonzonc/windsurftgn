@@ -65,6 +65,14 @@ export type Sea = {
 
 export async function createSea({ canvas, wind, frozen, onReady }: SeaOptions): Promise<Sea> {
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: "high-performance" });
+  // Sin GPU cada fotograma bloquea la página: se queda la imagen fija
+  const gl = renderer.getContext();
+  const info = gl.getExtension("WEBGL_debug_renderer_info");
+  const gpu = String(gl.getParameter(info ? info.UNMASKED_RENDERER_WEBGL : gl.RENDERER));
+  if (!frozen && /swiftshader|llvmpipe|software|basic render/i.test(gpu)) {
+    renderer.dispose();
+    throw new Error("Sin aceleración gráfica");
+  }
   renderer.toneMapping = THREE.NoToneMapping;
   const scene = new THREE.Scene();
   const camera = new THREE.PerspectiveCamera(34, 1, 0.1, 900);

@@ -74,6 +74,7 @@
     "play": "Resume the animation",
     "dirs": { "N": "north", "NE": "north-east", "E": "east", "SE": "south-east", "S": "south", "SW": "south-west", "W": "west", "NW": "north-west" },
     "b0": "Flat sea: kayak, paddleboard and banana boat.",
+    "offshore": "The wind is blowing offshore, away from the beach: ask us before going out.",
     "b1": "Light breeze: a good day for your first windsurf lesson.",
     "b2": "Sailing wind: windsurf and wing foil.",
     "b3": "Strong wind: for people who already plane.",

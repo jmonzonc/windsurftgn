@@ -1,7 +1,7 @@
 import type { Dictionary } from "@/lib/dictionary";
 import type { WindPoint } from "@/lib/wind-band";
 import { intlLocale, type Locale } from "@/lib/i18n";
-import { windBand } from "@/lib/wind-band";
+import { windAdvice, windBand } from "@/lib/wind-band";
 
 const FILL = { b0: "bg-[#C5E8F8]", b1: "bg-celeste", b2: "bg-carpa", b3: "bg-llarga", b4: "bg-petroli" } as const;
 
@@ -17,7 +17,7 @@ export function Forecast({ points, locale, dict, title }: { points: WindPoint[];
       <p className="mt-3 flex items-baseline gap-2">
         <span className="text-5xl font-extrabold tabular-nums tracking-tight">{now.knots}</span> {w.knots} {w.from} {w.dirs[now.dir]}
       </p>
-      <p className="mt-1 text-tinta-2">{w[windBand(now.knots)]}</p>
+      <p className="mt-1 text-tinta-2">{w[windAdvice(now.knots, now.dir)]}</p>
       <table className="mt-6 w-full border-collapse tabular-nums">
         <caption className="sr-only">{title}</caption>
         <thead>

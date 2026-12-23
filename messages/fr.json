@@ -74,6 +74,7 @@
     "play": "Reprendre l'animation",
     "dirs": { "N": "nord", "NE": "nord-est", "E": "est", "SE": "sud-est", "S": "sud", "SW": "sud-ouest", "W": "ouest", "NW": "nord-ouest" },
     "b0": "Mer calme : kayak, paddle et banane.",
+    "offshore": "Le vent souffle de terre et éloigne du bord : demande-nous avant de sortir.",
     "b1": "Brise légère : bonne journée pour ton premier cours de windsurf.",
     "b2": "Du vent pour naviguer : windsurf et wing foil.",
     "b3": "Vent fort : pour ceux qui planent déjà.",

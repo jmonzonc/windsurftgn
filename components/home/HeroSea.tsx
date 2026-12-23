@@ -4,7 +4,7 @@ import Image from "next/image";
 import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
 import type { Dictionary } from "@/lib/dictionary";
 import type { Sea } from "@/components/three/sea";
-import { windBand, type WindDir } from "@/lib/wind-band";
+import { windAdvice, windBand, type WindDir } from "@/lib/wind-band";
 import { Icon } from "@/components/ui/Icon";
 
 type Live = { knots: number; dir: WindDir } | null;
@@ -126,7 +126,7 @@ export function HeroSea({ t, alt, live, children }: Props) {
               {showLive && <> {t.from} {t.dirs[live.dir]}</>}
             </span>
           </p>
-          <p className="mt-1 text-[0.98rem] leading-snug lg:mt-0 lg:text-base" aria-live="polite">{t[windBand(knots)]}</p>
+          <p className="mt-1 text-[0.98rem] leading-snug lg:mt-0 lg:text-base" aria-live="polite">{t[showLive ? windAdvice(live.knots, live.dir) : windBand(knots)]}</p>
           <div className="lg:-mb-1">
             <label htmlFor="viento" className="mt-1 block text-sm text-white/80 lg:-mb-2 lg:mt-0">
               {showLive ? `${t.now} (${t.forecast}). ${t.label}` : t.label}

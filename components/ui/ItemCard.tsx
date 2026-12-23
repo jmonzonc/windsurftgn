@@ -20,7 +20,7 @@ export function ItemCard({ slug, locale, dict, sizes, className = "", big, headi
   const item = CATALOG[slug];
   const t = dict.items[slug];
   return (
-    <Link href={`/${locale}${itemPath(slug)}`} className={`grupo-foto group relative isolate block overflow-hidden rounded-2xl bg-petroli text-white no-underline ${className}`}>
+    <Link href={`/${locale}${itemPath(slug)}`} className={`grupo-foto group relative isolate block overflow-hidden rounded-2xl bg-celeste-clar text-white no-underline ${className}`}>
       <ViewTransition name={`foto-${slug}`} share="foto" default="none">
         <div className="absolute inset-0 -z-10 overflow-hidden rounded-2xl">
           <Photo photo={item.photo} alt={t.alt} sizes={sizes} />

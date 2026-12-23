@@ -74,6 +74,7 @@
     "play": "Reanudar la animación",
     "dirs": { "N": "Tramontana", "NE": "Gregal", "E": "Levante", "SE": "Siroco", "S": "Mediodía", "SW": "Garbí", "W": "Poniente", "NW": "Mistral" },
     "b0": "Mar en calma: kayak, paddle surf y banana.",
+    "offshore": "El viento sopla de tierra y aleja de la orilla: pregúntanos antes de salir.",
     "b1": "Brisa suave: buen día para tu primera clase de windsurf.",
     "b2": "Viento para navegar: windsurf y wing foil.",
     "b3": "Viento fuerte: para quien ya planea.",

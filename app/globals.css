@@ -44,6 +44,8 @@
     line-height: 1.04;
     text-wrap: balance;
     overflow-wrap: break-word;
+    hyphens: auto;
+    hyphenate-limit-chars: 14 6 5;
   }
   p, li { text-wrap: pretty; }
   ::selection { background: #FFDD00; color: #062F45; }

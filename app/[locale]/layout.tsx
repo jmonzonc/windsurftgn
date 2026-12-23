@@ -14,7 +14,7 @@ import { slugNames } from "@/components/planner/PlannerSection";
 import { JsonLd } from "@/components/ui/JsonLd";
 import "../globals.css";
 
-const geologica = Geologica({ subsets: ["latin", "latin-ext", "cyrillic"], axes: ["slnt"], variable: "--font-geologica", display: "swap" });
+const geologica = Geologica({ subsets: ["latin"], axes: ["slnt"], variable: "--font-geologica", display: "swap" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
