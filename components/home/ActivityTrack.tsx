@@ -24,8 +24,8 @@ export function ActivityTrack({ locale, dict }: { locale: Locale; dict: Dictiona
                 <ItemCard slug={slug} locale={locale} dict={dict} drift className="aspect-[3/4] lg:tall:aspect-auto lg:tall:h-[70vh] lg:not-tall:aspect-[4/3]" sizes="(min-width: 1024px) 50vw, 80vw" />
               </div>
             ))}
-            <Link href={`/${locale}/actividades`} className="group flex shrink-0 snap-start flex-col items-start justify-center gap-6 px-8 no-underline max-lg:w-[70vw] lg:w-[30vw]">
-              <span className="t-2 escora font-extrabold">{dict.common.seeAll}</span>
+            <Link href={`/${locale}/actividades`} className="group flex shrink-0 snap-start flex-col items-start justify-center gap-6 px-8 no-underline max-lg:w-[74vw] lg:w-max lg:max-w-[42vw]">
+              <span className="t-2 escora max-w-[8ch] font-extrabold">{dict.common.seeAll}</span>
               <span className="flex h-20 w-20 items-center justify-center rounded-full bg-negre text-carpa transition-transform duration-700 ease-racha group-hover:translate-x-5"><Icon name="arrow" className="h-9 w-9" /></span>
             </Link>
           </div>
