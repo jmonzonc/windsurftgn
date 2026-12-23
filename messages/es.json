@@ -51,8 +51,8 @@
   },
   "schedule": {
     "title": "Horario de verano",
-    "week": "De lunes a viernes, de 10 a 14 h",
-    "weekend": "Sábados y domingos, de 11 a 14 h y de 16 a 19 h",
+    "week": "De lunes a viernes, de 10 a 14 h",
+    "weekend": "Sábados y domingos, de 11 a 14 h y de 16 a 19 h",
     "winter": "El resto del año, cursos con cita previa."
   },
   "places": {

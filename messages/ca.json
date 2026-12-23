@@ -51,8 +51,8 @@
   },
   "schedule": {
     "title": "Horari d'estiu",
-    "week": "De dilluns a divendres, de 10 a 14 h",
-    "weekend": "Dissabtes i diumenges, d'11 a 14 h i de 16 a 19 h",
+    "week": "De dilluns a divendres, de 10 a 14 h",
+    "weekend": "Dissabtes i diumenges, d'11 a 14 h i de 16 a 19 h",
     "winter": "La resta de l'any, cursos amb cita prèvia."
   },
   "places": {

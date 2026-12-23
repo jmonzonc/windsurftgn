@@ -51,8 +51,8 @@
   },
   "schedule": {
     "title": "Horaires d'été",
-    "week": "Du lundi au vendredi, de 10 h à 14 h",
-    "weekend": "Samedi et dimanche, de 11 h à 14 h et de 16 h à 19 h",
+    "week": "Du lundi au vendredi, de 10 h à 14 h",
+    "weekend": "Samedi et dimanche, de 11 h à 14 h et de 16 h à 19 h",
     "winter": "Le reste de l'année, cours sur rendez-vous."
   },
   "places": {

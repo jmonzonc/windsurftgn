@@ -125,7 +125,7 @@ export function ItemPage({ slug, locale, dict }: { slug: Slug; locale: Locale; d
       )}
 
       <Ribbon items={[t.name]} className="sobre-oscuro bg-negre py-6 text-carpa lg:py-10" textClass="t-1" />
-      <PlannerSection locale={locale} dict={dict} initial={slug} />
+      <PlannerSection locale={locale} dict={dict} initial={slug} wave={false} />
 
       <section className="marco aire">
         <h2 data-m="titulo" className="t-1 mb-8 lg:mb-[calc(var(--u)*4)]">{f.where}</h2>

@@ -51,8 +51,8 @@
   },
   "schedule": {
     "title": "Summer hours",
-    "week": "Monday to Friday, 10 am to 2 pm",
-    "weekend": "Saturday and Sunday, 11 am to 2 pm and 4 pm to 7 pm",
+    "week": "Monday to Friday, 10 am to 2 pm",
+    "weekend": "Saturday and Sunday, 11 am to 2 pm and 4 pm to 7 pm",
     "winter": "The rest of the year, courses by appointment."
   },
   "places": {
