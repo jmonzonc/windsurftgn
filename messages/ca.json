@@ -1,269 +1,298 @@
 {
-  "meta": {
-    "title": "Windsurf Tarragona · Escola Nàutica & Activitats Aquàtiques a Platja Llarga",
-    "description": "Escola nàutica i centre d'activitats aquàtiques a Platja Llarga i al Port Esportiu de Tarragona. Cursos de windsurf, wing-foil, esquí nàutic i wake. Banana boat, caiac, passejades en vaixell. +20 anys a la Costa Daurada.",
-    "ogTitle": "Windsurf Tarragona · Viu l'Aigua"
+  "common": {
+    "skip": "Salta al contingut",
+    "book": "Reservar",
+    "bookWhatsapp": "Reservar per WhatsApp",
+    "call": "Trucar",
+    "from": "des de",
+    "onRequest": "Preu a consultar",
+    "perPerson": "per persona",
+    "seeAll": "Veure totes les activitats",
+    "seeSchool": "Veure els cursos",
+    "openMaps": "Obrir a Google Maps",
+    "loadMap": "Carregar el mapa",
+    "mapNote": "En carregar-lo, Google rep la teva IP i pot instal·lar galetes.",
+    "home": "Inici",
+    "menu": "Menú",
+    "close": "Tancar",
+    "language": "Idioma",
+    "others": "També pots fer",
+    "newTab": "s'obre en una altra pestanya"
   },
-  "nav": {
-    "escuela": "Escola",
-    "actividades": "Activitats",
-    "grupos": "Grups",
-    "contacto": "Contacte"
+  "nav": { "escuela": "Escola", "actividades": "Activitats", "grupos": "Grups", "viento": "Vent", "contacto": "Contacte" },
+  "units": {
+    "h": "1 hora",
+    "half": "mig dia",
+    "day": "1 dia",
+    "person12": "per persona, 12 min",
+    "soloH": "classe individual, 1 hora",
+    "pack3H": "per persona i hora, grup de 3",
+    "pull12": "estirada de 12 min",
+    "micro": "microcurs de sortida de l'aigua"
   },
-  "locations": {
-    "playa": {
-      "label": "Platja Llarga",
-      "address": "Camping Las Palmeras · Ctra. N-340, Km 1168",
-      "sub": "Cursos, lloguer i activitats de platja"
+  "facts": { "price": "Preu", "where": "On", "capacity": "Places", "level": "Nivell", "levelAll": "Des de zero", "levelKnow": "Amb experiència prèvia", "schedule": "Horari" },
+  "schedule": {
+    "title": "Horari d'estiu",
+    "week": "De dilluns a divendres, de 10 a 14 h",
+    "weekend": "Dissabtes i diumenges, d'11 a 14 h i de 16 a 19 h",
+    "winter": "La resta de l'any, cursos amb cita prèvia."
+  },
+  "places": {
+    "playa": { "name": "Platja Llarga", "address": "Ctra. N-340, km 1168, al costat del Càmping Las Palmeras, Tarragona", "text": "La base de l'escola. Aquí es fan els cursos de windsurf i wing foil i es lloguen caiacs, taules de paddle surf i material de windsurf." },
+    "puerto": { "name": "Port Esportiu de Tarragona", "address": "Moll de Costa, amarratge 3, Tarragona", "text": "D'aquí surten la llanxa i tot el que porta al darrere: banana, esquí nàutic, wakeboard, training foil i passejades en barca." },
+    "ambas": { "name": "Platja Llarga i Port Esportiu" }
+  },
+  "home": {
+    "seoTitle": "Windsurf Tarragona: escola nàutica i activitats a la Platja Llarga",
+    "seoDesc": "Cursos de windsurf, wing foil i esquí nàutic, banana boat, caiac, paddle surf i passejades en barca a la Platja Llarga i el Port Esportiu de Tarragona. Des del 2004.",
+    "h1": "Escola de windsurf i activitats nàutiques a Tarragona",
+    "lead": "Cursos, lloguer i sortides en grup a la Platja Llarga i el Port Esportiu. Som a l'aigua des del 2004.",
+    "ctaPlan": "Organitza el teu dia",
+    "ctaActivities": "Veure activitats",
+    "sceneAlt": "Escena en 3D d'una persona fent windsurf amb vela groga davant la costa de Tarragona",
+    "schoolTitle": "Aprèn amb monitor a la Platja Llarga",
+    "schoolText": "Tres disciplines, des de la primera classe. Comences a la sorra, practiques els gestos en sec i entres a l'aigua quan ja saps què fer amb les mans.",
+    "activitiesTitle": "Una estona a l'aigua, sense curs previ",
+    "activitiesText": "Banana, caiac, taules i llanxa. Tries, reserves per WhatsApp i vens en banyador.",
+    "groupsTitle": "Fins a 50 persones a l'aigua alhora",
+    "groupsText": "Escoles, empreses, amics i comiats. Muntem diverses estacions i els grups van rotant entre l'aigua i la sorra.",
+    "groupsCta": "Veure opcions per a grups",
+    "reviewsTitle": "El que expliquen els qui han vingut",
+    "reviewsLink": "Llegir les ressenyes a Google",
+    "placesTitle": "Dos punts de sortida a Tarragona",
+    "faqTitle": "Abans de venir",
+    "planTitle": "Organitza el teu dia a l'aigua"
+  },
+  "wind": {
+    "label": "Prova de canviar el vent",
+    "now": "Ara a la Platja Llarga",
+    "forecast": "previsió",
+    "knots": "nusos",
+    "from": "de",
+    "reset": "Tornar al vent real",
+    "pause": "Aturar l'animació",
+    "play": "Reprendre l'animació",
+    "dirs": { "N": "Tramuntana", "NE": "Gregal", "E": "Llevant", "SE": "Xaloc", "S": "Migjorn", "SW": "Garbí", "W": "Ponent", "NW": "Mestral" },
+    "b0": "Mar en calma: caiac, paddle surf i banana.",
+    "b1": "Brisa suau: bon dia per a la teva primera classe de windsurf.",
+    "b2": "Vent per navegar: windsurf i wing foil.",
+    "b3": "Vent fort: per a qui ja planeja.",
+    "b4": "Massa vent: avui mirem el mar des de la sorra."
+  },
+  "windPage": {
+    "seoTitle": "Vent i meteo a la Platja Llarga, Tarragona",
+    "seoDesc": "Previsió de vent per hores a la Platja Llarga i el Port Esportiu de Tarragona, amb els vents de la zona explicats: garbí, mestral i llevant.",
+    "h1": "Vent a la Platja Llarga i el port de Tarragona",
+    "lead": "Previsió per hores per als dos punts de sortida. La decisió d'entrar a l'aigua la pren sempre l'equip a la platja.",
+    "gusts": "ratxes",
+    "temp": "aire",
+    "hour": "Hora",
+    "speed": "Vent",
+    "direction": "Direcció",
+    "source": "Dades de MET Norway, llicència CC BY 4.0. Actualitzades cada 30 minuts.",
+    "unavailable": "Ara mateix no podem llegir la previsió. Escriu-nos per WhatsApp i et diem com està el mar.",
+    "guideTitle": "Els vents d'aquesta costa",
+    "guide": [
+      { "name": "Garbí", "dir": "Sud-oest", "text": "La brisa de les tardes d'estiu. Entra des del mar, puja al migdia i sol afluixar al vespre." },
+      { "name": "Mestral", "dir": "Nord-oest", "text": "Sec i a ratxes. Bufa de terra cap a mar, així que allunya de la riba: no és un vent per a principiants." },
+      { "name": "Llevant", "dir": "Est", "text": "Arriba amb onada. Quan dura uns quants dies deixa el mar regirat encara que el vent ja hagi baixat." }
+    ]
+  },
+  "school": {
+    "seoTitle": "Cursos de windsurf, wing foil i esquí nàutic a Tarragona",
+    "seoDesc": "Escola nàutica a la Platja Llarga, Tarragona. Classes de windsurf des de 50 € per persona i hora en grup de 3, wing foil en tres fases, esquí nàutic i wakeboard.",
+    "h1": "Cursos de windsurf, wing foil i esquí nàutic",
+    "lead": "Classes amb monitor a la Platja Llarga i el Port Esportiu de Tarragona, per començar o per millorar el que ja fas."
+  },
+  "activitiesPage": {
+    "seoTitle": "Activitats aquàtiques a Tarragona: banana, caiac, paddle surf i barca",
+    "seoDesc": "Banana boat a 20 € per persona, caiac i paddle surf des de 25 € l'hora, big paddle surf i passejades en barca amb patró a Tarragona. Preus i reserva.",
+    "h1": "Activitats aquàtiques i lloguer a Tarragona",
+    "lead": "Tot el que pots fer sense curs, amb el preu i el punt de sortida.",
+    "filterAll": "Totes",
+    "filterLabel": "Filtrar per punt de sortida"
+  },
+  "items": {
+    "windsurf": {
+      "name": "Windsurf",
+      "seoTitle": "Curs de windsurf a Tarragona, Platja Llarga",
+      "seoDesc": "Classes de windsurf a la Platja Llarga, Tarragona: 90 € l'hora individual o 50 € per persona en grup de 3. Per començar de zero o millorar.",
+      "h1": "Curs de windsurf a la Platja Llarga",
+      "short": "Una taula, una vela i el vent. Comences dret a la sorra i acabes la classe navegant.",
+      "body": ["La primera part és a terra: com s'aixeca la vela, on van els peus i què cal fer quan el vent apreta. Després entres a l'aigua amb una taula ampla i estable i una vela petita.", "Pots venir sol o muntar un grup de tres i repartir el cost. Si ja navegues, la classe se centra en el que vulguis treballar: virada, trabujada o els primers planeigs."],
+      "tips": ["Porta banyador, tovallola i crema solar.", "Reserva amb antelació: el dia s'ajusta al vent.", "Fora de l'estiu fem classes amb cita prèvia."],
+      "alt": "Dos windsurfistes planejant entre onades amb la vela inclinada"
     },
-    "puerto": {
-      "label": "Port Esportiu de Tarragona",
-      "address": "Moll de Costa, amarratge 3",
-      "sub": "Banana · Esquí/Wake · Training-foil · Passejades en llanxa"
+    "wing-foil": {
+      "name": "Wing foil",
+      "seoTitle": "Curs de wing foil a Tarragona en tres fases",
+      "seoDesc": "Aprèn wing foil a Tarragona en tres fases: ala i taula gran a la Platja Llarga, foil amb llanxa al port i, al final, tot junt sobre l'aigua.",
+      "h1": "Curs de wing foil en tres fases",
+      "short": "Una ala a les mans i un foil sota la taula. Quan agafa velocitat, la taula s'aixeca i deixa de tocar l'aigua.",
+      "body": ["Separem l'aprenentatge en tres fases perquè no ho hagis d'aprendre tot el mateix dia. Primer domines l'ala, després el vol i al final ho ajuntes.", "La fase del foil es fa remolcat per la llanxa des del Port Esportiu: sense ala a les mans, només et preocupes de l'equilibri."],
+      "tips": ["Haver fet windsurf o paddle surf ajuda, però no és obligatori.", "El preu depèn de la fase: pregunta'ns.", "Digue'ns el teu nivell per WhatsApp i et direm per quina fase començar."],
+      "alt": "Persona volant sobre l'aigua amb una taula de foil i una ala vermella i blanca"
     },
-    "ambas": {
-      "label": "Platja Llarga + Port Esportiu"
+    "esqui-wake": {
+      "name": "Esquí nàutic i wakeboard",
+      "seoTitle": "Esquí nàutic i wakeboard a Tarragona, des del port",
+      "seoDesc": "Esquí nàutic i wakeboard al Port Esportiu de Tarragona. Estirades de 12 minuts per 75 € i microcurs de sortida de l'aigua per 150 €.",
+      "h1": "Esquí nàutic i wakeboard al port de Tarragona",
+      "short": "La llanxa estira i tu t'aixeques. Amb esquís o amb taula, en estirades de 12 minuts.",
+      "body": ["El més difícil és sortir de l'aigua. Si és el primer cop, el microcurs es dedica només a això: posició, braços estirats i deixar que la llanxa faci la feina.", "Si ja en saps, reserva estirades de 12 minuts i tria esquí o wakeboard."],
+      "tips": ["Dotze minuts seguits cansen més del que sembla.", "Sortim del Moll de Costa, amarratge 3.", "El preu és per estirada, no per persona a bord."],
+      "alt": "Llanxa vermella i blanca de l'escola amb el patró a bord"
     },
-    "badgeTitle": "Ubicació",
-    "whereTitle": "On?"
-  },
-  "hero": {
-    "location": "Platja Llarga · Port Esportiu de Tarragona · Costa Daurada",
-    "pre": "Escola Nàutica & Centre d'Activitats Aquàtiques",
-    "title1": "VIU",
-    "title2": "L'AIGUA",
-    "sub1": "Windsurf · Wing-Foil · Paddle Surf · Vela · Catamarà · Patí Català",
-    "sub2": "Banana Boat · Caiac · Esquí Nàutic · Passejades en vaixell",
-    "sub3": "+20 anys a la Costa Daurada",
-    "cta1": "🍌 Banana Boat",
-    "cta2": "🏄 Cursos",
-    "cta3": "🛶 Activitats",
-    "scroll": "Descobreix"
-  },
-  "banana": {
-    "pill": "🍌 L'experiència més divertida del Mediterrani",
-    "title1": "🍌 BANANA",
-    "title2": "BOAT",
-    "desc": "L'experiència més divertida del Mediterrani. Agafa't fort, riu sense parar i crea records que duren tota la vida.",
-    "allAges": "Totes les edats.",
-    "location": "📍 Sortida des del Port Esportiu de Tarragona (Moll de Costa)",
-    "cta": "El vull! 🎉",
-    "price": "20€/pers · 12 min"
-  },
-  "stats": {
-    "years": "+20",
-    "yearsLabel": "Anys de passió",
-    "people": "10K+",
-    "peopleLabel": "Persones felices",
-    "activities": "15",
-    "activitiesLabel": "Activitats",
-    "days": "365",
-    "daysLabel": "Dies a l'any"
-  },
-  "escuela": {
-    "pill": "🎓 Escola Nàutica · Monitors FVE/RFEV",
-    "title1": "APRÈN A",
-    "title2": "NAVEGAR",
-    "allLevels": "Tots els nivells",
-    "book": "Reservar classe →",
-    "moreInfo": "Més info",
-    "courses": {
-      "windsurf": {
-        "name": "Windsurf",
-        "desc": "El clàssic. Tu, una taula i el vent. Domina l'equilibri i navega amb total llibertat.",
-        "price": "Curs individual 90€/h · Pack 3 persones 50€/h per persona",
-        "seoDesc": "Curs de windsurf a Platja Llarga, Tarragona. Monitors titulats FVE/RFEV, tots els nivells. Aprèn a navegar a la Costa Daurada amb +20 anys d'experiència."
-      },
-      "wing-foil": {
-        "name": "Wing-Foil",
-        "desc": "Nou! Vola sobre l'aigua amb un wing i un foil. Curs en 3 fases: wing + taula gran, foil + llanxa (training-foil), wing + foil. Fases 1 i 3 a Platja Llarga, fase 2 al Port Esportiu de Tarragona.",
-        "price": "Consultar",
-        "seoDesc": "Curs de wing-foil a Tarragona. Aprèn wing-foil en 3 fases progressives amb monitors titulats: Platja Llarga i Port Esportiu de Tarragona. +20 anys a la Costa Daurada."
-      },
-      "esqui-wake": {
-        "name": "Esquí / Wake",
-        "desc": "Esquí nàutic i wakeboard arrossegat per la nostra llanxa. Adrenalina pura sobre l'aigua, per a principiants i avançats.",
-        "price": "75€/estirada 12 min · Micro-curs sortida de l'aigua 150€",
-        "seoDesc": "Esquí nàutic i wakeboard al Port Esportiu de Tarragona. Estirades de 12 min i micro-cursos de sortida de l'aigua amb llanxa professional. Tots els nivells a la Costa Daurada."
-      }
+    "banana-boat": {
+      "name": "Banana boat",
+      "seoTitle": "Banana boat a Tarragona: 20 € per persona",
+      "seoDesc": "Banana boat des del Port Esportiu de Tarragona. 12 minuts per 20 € per persona, fins a 10 persones a cada sortida. Reserva per WhatsApp.",
+      "h1": "Banana boat a Tarragona",
+      "short": "Deu places, una llanxa i dotze minuts agafats a la nansa. En algun revolt, més d'un acaba a l'aigua.",
+      "body": ["Us asseieu en fila, la llanxa accelera i la resta depèn dels revolts. Porteu armilla i casc durant tota la sortida.", "És la sortida més demanada per grups d'amics i comiats. Si sou més de deu, se n'encadenen unes quantes."],
+      "tips": ["Deixa el mòbil i les ulleres a terra.", "Si vens amb nens, pregunta'ns abans l'edat mínima.", "Al juliol i a l'agost, reserva amb uns dies de marge."],
+      "alt": "Grup amb casc i armilla sobre una banana groga remolcada per la llanxa"
+    },
+    "kayak": {
+      "name": "Caiac",
+      "seoTitle": "Lloguer de caiac a Tarragona, Platja Llarga",
+      "seoDesc": "Lloguer de caiac a la Platja Llarga, Tarragona: 25 € l'hora, 70 € mig dia i 100 € el dia sencer. Caiacs de fins a 4 places.",
+      "h1": "Lloguer de caiac a la Platja Llarga",
+      "short": "Surts des de la sorra i remes al teu ritme, amb la platja i els pins a un costat.",
+      "body": ["El caiac és la manera més tranquil·la de veure aquesta costa des de l'aigua. Hi ha models de fins a quatre places, així que hi cap una família.", "Abans de sortir t'expliquem com remar, fins on anar i què mirar en el vent perquè la tornada no costi."],
+      "tips": ["Al matí el mar sol estar més pla.", "Porta aigua, gorra i crema solar.", "Per a una excursió llarga surt a compte el mig dia."],
+      "alt": "Dues persones remant en un caiac groc a prop de la costa"
+    },
+    "alquiler-windsurf": {
+      "name": "Lloguer de windsurf",
+      "seoTitle": "Lloguer de material de windsurf a Tarragona",
+      "seoDesc": "Lloguer de taula i vela de windsurf a la Platja Llarga, Tarragona, per 25 € l'hora. Material segons el teu nivell i el vent del dia.",
+      "h1": "Lloguer de material de windsurf",
+      "short": "Taula i vela segons el teu pes, el teu nivell i el vent que faci aquell dia.",
+      "body": ["Digue'ns quant peses i què has navegat, i et muntem l'equip que toca per al vent d'aquell dia.", "Si encara no saps navegar, comença per una classe: n'aprendràs abans i amb menys remullades."],
+      "tips": ["Pensat per a qui ja sap virar i tornar a la platja.", "Mira la previsió a la pàgina de vent.", "Avisa per WhatsApp per tenir l'equip a punt."],
+      "alt": "Windsurfista amb vela verda i groga planejant al costat d'una boia"
+    },
+    "alquiler-surf": {
+      "name": "Paddle surf i surf",
+      "seoTitle": "Lloguer de paddle surf i surf a Tarragona",
+      "seoDesc": "Lloguer de taules de paddle surf i surf a la Platja Llarga, Tarragona: 25 € l'hora, 70 € mig dia i 100 € el dia sencer.",
+      "h1": "Lloguer de paddle surf i taules de surf",
+      "short": "Amb el mar pla, paddle surf. Quan entra onada, la taula de surf.",
+      "body": ["El paddle surf s'aprèn en deu minuts: comences de genolls, trobes l'equilibri i et poses dret.", "Els dies d'onada també tenim taules de surf i de bodysurf. Et diem quina encaixa amb el mar que hi hagi."],
+      "tips": ["A primera hora hi ha menys vent i menys gent.", "Fes servir sempre la corretja que uneix la taula al turmell.", "Si no ho has provat mai, t'ensenyem el bàsic a la riba."],
+      "alt": "Home remant dret sobre una taula de paddle surf davant la Platja Llarga"
+    },
+    "paseos-barco": {
+      "name": "Passejades en barca",
+      "seoTitle": "Passejades en barca amb patró a Tarragona",
+      "seoDesc": "Passejada en llanxa amb patró des del Port Esportiu de Tarragona: 200 € l'hora per a fins a 6 persones. No cal titulació.",
+      "h1": "Passejades en barca amb patró",
+      "short": "Una llanxa amb patró només per a vosaltres, fins a sis persones.",
+      "body": ["Sortiu del Moll de Costa i recorreu la costa de Tarragona. El patró condueix; no necessiteu titulació.", "El preu és per la llanxa, no per persona, així que entre sis surt a poc més de 33 € per cap l'hora."],
+      "tips": ["La ruta es decideix el mateix dia segons el vent.", "Porta tovallola i una dessuadora: en marxa refresca.", "Es pot combinar amb esquí nàutic o wakeboard."],
+      "alt": "Llanxa vermella i blanca fondejada amb el patró dret"
+    },
+    "big-paddle-surf": {
+      "name": "Big paddle surf",
+      "seoTitle": "Big paddle surf a Tarragona per a grups",
+      "seoDesc": "Taula gegant de paddle surf per a fins a 12 persones a la Platja Llarga, Tarragona. 100 € l'hora per taula, també en format de fins a 5 persones.",
+      "h1": "Big paddle surf per a grups",
+      "short": "Una taula gegant per a dotze. O remeu alhora o no es mou.",
+      "body": ["Hi pugeu tots, repartim els rems i el primer és posar-se d'acord. Després arriben les curses i les empentes.", "Hi ha una taula per a fins a dotze persones i una altra de més petita per a fins a cinc. El preu és per taula."],
+      "tips": ["Entre dotze surt a menys de 9 € per persona.", "Bona opció per a comiats i equips d'empresa.", "Es fa amb el mar en calma."],
+      "alt": "Grup remant de genolls sobre una taula gegant de paddle surf"
     }
   },
-  "actividades": {
-    "pill": "🎉 Lloguer & diversió · Totes les edats",
-    "title1": "PASSA-T'HO",
-    "title2": "INCREÏBLE",
-    "discover": "Descobrir",
-    "star": "⭐ Nº1",
-    "items": {
-      "banana-boat": {
-        "name": "Banana Boat",
-        "price": "20€/pers · 12 min",
-        "capacity": "Fins a 10 persones",
-        "seoDesc": "Banana boat des del Port Esportiu de Tarragona (Moll de Costa). 20€/persona, 12 minuts de diversió. Fins a 10 persones. L'activitat aquàtica més divertida de la Costa Daurada."
-      },
-      "kayak": {
-        "name": "Caiac",
-        "price": "25€/h · Mig dia 70€ · 1 dia 100€",
-        "capacity": "Fins a 4 places",
-        "seoDesc": "Lloguer de caiac a Platja Llarga, Tarragona. Des de 25€/h, fins a 4 places. Explora la costa de Tarragona en caiac. Sense experiència prèvia, totes les edats."
-      },
-      "alquiler-windsurf": {
-        "name": "Lloguer Windsurf",
-        "price": "25€/h",
-        "capacity": "",
-        "seoDesc": "Lloguer de material de windsurf a Platja Llarga, Tarragona. 25€/hora. Taules i veles per a tots els nivells a la Costa Daurada."
-      },
-      "alquiler-surf": {
-        "name": "Lloguer Paddle Surf / Surf",
-        "price": "25€/h · Mig dia 70€ · 1 dia 100€",
-        "capacity": "",
-        "seoDesc": "Lloguer de paddle surf i taules de surf a Platja Llarga, Tarragona. Des de 25€/hora. Material de qualitat per a SUP, surf i body-surf a la Costa Daurada."
-      },
-      "paseos-barco": {
-        "name": "Passejades en Vaixell",
-        "price": "200€/h",
-        "capacity": "Fins a 6 persones · Amb patró",
-        "seoDesc": "Passejades en vaixell des del Port Esportiu de Tarragona. 200€/hora, fins a 6 persones amb patró. Excursions en llanxa per la costa de Tarragona i la Costa Daurada."
-      },
-      "big-paddle-surf": {
-        "name": "Big Paddle Surf",
-        "price": "100€/h",
-        "capacity": "Fins a 12 persones · També format reduït fins a 5 persones",
-        "seoDesc": "Big Paddle Surf a Platja Llarga, Tarragona. Fins a 12 persones (també format reduït fins a 5). Activitat grupal perfecta per a amics, empreses i comiats a la Costa Daurada."
-      }
+  "phases": {
+    "title": "Les tres fases",
+    "items": [
+      { "title": "Ala i taula gran", "text": "Aprens a manejar l'ala sobre una taula ampla, sense foil.", "place": "Platja Llarga" },
+      { "title": "Foil amb llanxa", "text": "La llanxa et remolca i practiques el vol sense ala.", "place": "Port Esportiu" },
+      { "title": "Ala i foil", "text": "Ajuntes les dues coses i voles amb el vent.", "place": "Platja Llarga" }
+    ]
+  },
+  "gear": {
+    "title": "El material, peça a peça",
+    "text": "Gira l'equip i toca cada part. Són les paraules que sentiràs a la primera classe.",
+    "hint": "Arrossega per girar",
+    "parts": {
+      "sail": { "name": "Vela", "text": "Recull el vent. Per aprendre es fan servir mides petites, que pesen poc." },
+      "mast": { "name": "Pal", "text": "Aguanta la vela i gira en totes direccions sobre la base. Inclinar-lo és el que canvia el rumb." },
+      "boom": { "name": "Botavara", "text": "L'arc on poses les mans. Acostar-la o deixar-la anar dona o treu potència." },
+      "board": { "name": "Taula", "text": "Com més ampla, més estable. La teva del primer dia serà de les grans." },
+      "fin": { "name": "Aleta", "text": "Va a sota, al darrere. Evita que la taula se'n vagi de costat." }
     }
   },
-  "grupos": {
-    "title1": "VENIU EN",
-    "title2": "GRUP",
-    "title3": "? 🎊",
-    "cta": "Demana pressupost 🤙",
+  "groups": {
+    "seoTitle": "Activitats nàutiques per a grups, escoles i empreses a Tarragona",
+    "seoDesc": "Sortides de fi de curs, team building, comiats i grups d'amics a Tarragona. Fins a 50 persones a l'aigua alhora i més de 100 rotant.",
+    "h1": "Activitats nàutiques per a grups a Tarragona",
+    "lead": "Digue'ns quants sou, quin dia i quant de temps teniu. Et tornem un pla amb horaris i pressupost.",
+    "cta": "Demanar pressupost",
+    "photoAlt": "Grup escolar amb samarretes blaves saludant a la sorra de la Platja Llarga",
     "items": {
-      "colegios": {
-        "title": "Col·legis",
-        "desc": "Sortides de fi de curs pedagògiques i divertides",
-        "long": "Activitats rotatives simultànies pensades per a grups escolars: diferents estacions nàutiques funcionant alhora perquè ningú esperi. Sortides de fi de curs pedagògiques, segures i divertides.",
-        "highlight": "Fins a 50 persones alhora a l'aigua · +100 rotant aigua/terra"
-      },
-      "team-building": {
-        "title": "Empreses / Team Building",
-        "desc": "Reforça el teu equip amb el desafiament del mar",
-        "long": "Jornades de team building al mar per reforçar la comunicació i la confiança de l'equip. Programes a mida per a empreses de qualsevol mida, amb activitats per a tots els nivells."
-      },
-      "amigos": {
-        "title": "Amics",
-        "desc": "Aventura nàutica a mida per al grup",
-        "long": "Un pla diferent per passar-ho d'allò més bé amb el teu grup. Trieu les activitats i nosaltres muntem l'aventura nàutica perfecta. L'important: gaudir de l'aigua junts."
-      },
-      "despedidas": {
-        "title": "Comiats",
-        "desc": "El comiat més diferent i memorable",
-        "long": "El comiat de solter/a més divertit i original de la Costa Daurada. Diversió assegurada a l'aigua perquè el dia sigui absolutament inoblidable."
-      }
-    },
-    "custom": {
-      "title": "Dissenya la teva pròpia experiència",
-      "text": "Tu decideixes quines activitats feu segons us abelleixi. Combinem cursos, lloguer i activitats a mida, i ens adaptem a qualsevol grup, edat i nivell."
+      "colegios": { "title": "Escoles", "text": "Diverses estacions nàutiques funcionen alhora i cada grup va canviant, perquè ningú es quedi esperant. És el format de les sortides de fi de curs.", "fact": "Fins a 50 alumnes a l'aigua alhora i més de 100 rotant entre aigua i terra." },
+      "team-building": { "title": "Empreses", "text": "Activitats per equips al mar, com big paddle surf, caiac o banana. El programa es munta segons el temps que tingueu.", "fact": "Per a empreses de qualsevol mida i per a tots els nivells." },
+      "amigos": { "title": "Amics", "text": "Trieu dues o tres activitats i les encadenem perquè passeu el matí o la tarda a l'aigua.", "fact": "Si combineu platja i port, compteu amb el desplaçament entre els dos punts." },
+      "despedidas": { "title": "Comiats", "text": "Banana, big paddle surf o una llanxa només per a vosaltres. El que porti després la nit ja és cosa vostra.", "fact": "A la llanxa hi caben fins a 6 persones; a la banana, 10; al big paddle, 12." }
     }
   },
   "reviews": {
-    "title1": "+10.000 PERSONES",
-    "title2": "FELICES",
-    "title3": "🌊",
-    "rating": "⭐ 4.9/5 a Google · +150 ressenyes verificades",
-    "more": "Llegir més",
-    "less": "Menys",
+    "translated": "Traduïdes del castellà. Els originals són a Google.",
+    "more": "Llegir sencera",
+    "less": "Mostrar menys",
     "items": [
-      {
-        "text": "Hem sigut un grup escolar de 40 persones. 16 dels quals són francesos. El tracte de gestió previ a l'activitat fantàstic, confiança al 100%. L'activitat espectacular, molt bon tracte, molt bons professionals i l'activitat molt divertida! La recomano al 100%",
-        "name": "Anna López",
-        "from": "Barcelona",
-        "emoji": "🏄"
-      },
-      {
-        "text": "Vam fer amb ells diverses activitats en família amb els nens: Banana Boat i pàdel surf i genial! Molt ben organitzat, les explicacions, tot! Els nois supermacos!!! En Jose és una passada!! Enhorabona pel vostre equip!! Repetirem!!!!",
-        "name": "Olivia Pereda",
-        "from": "Tarragona",
-        "emoji": "🍌"
-      },
-      {
-        "text": "Vam passar un matí fantàstic practicant foil amb la llanxa, els monitors molt professionals i sempre molt atents a que tots aprenguéssim al màxim, molt recomanable!",
-        "name": "artoleta",
-        "from": "Tarragona",
-        "emoji": "✈️"
-      },
-      {
-        "text": "Excellent equip, vaig contactar amb ells buscant a Google, vaig enviar un missatge i em va contestar l'Eneko, molt amable, m'ho va explicar tot genial i ens va recomanar on aparcar. Un tracte excellent. En arribar ens vam trobar un equip fantàstic que ens va tractar súper bé. Vam passar una estona súper divertida, recomano moltíssim el Big Paddle, tal com em va recomanar l'Eneko, va ser genial. Vam tenir la sort de trobar l'Eneko al mar, el qual ens va gravar un súper vídeo que portarem al record. Un comiat de soltera per tot el alt gràcies a ells. Gràcies nois, amb ganes de repetir.",
-        "name": "Gloria González",
-        "from": "Madrid",
-        "emoji": "💍"
-      }
+      { "name": "Anna López", "text": "Hem estat un grup escolar de 40 persones, 16 de les quals franceses. El tracte de gestió previ a l'activitat, estupend, confiança al 100%. L'activitat espectacular, molt bon tracte, molt bons professionals i l'activitat molt divertida! La recomano al 100%" },
+      { "name": "Olivia Pereda", "text": "Vam fer amb ells diverses activitats en família amb els nens: Banana Boat i paddle surf, i genial! Molt ben organitzat, les explicacions, tot! Els nois, encantadors!!! En Jose és una passada!! Enhorabona pel vostre equip!! Repetirem!!!!" },
+      { "name": "artoleta", "text": "Vam passar un matí fantàstic practicant foil amb la llanxa, els monitors molt professionals i sempre molt atents perquè tots aprenguéssim al màxim, molt recomanable!" },
+      { "name": "Gloria González", "text": "Excel·lent equip, hi vaig contactar buscant a Google, vaig enviar un missatge i em va contestar l'Eneko, molt amable, m'ho va explicar tot genial i ens va recomanar on aparcar, i un tracte excel·lent. En arribar ens vam trobar un equip estupend que ens va tractar superbé. Vam passar una estona superdivertida, recomano moltíssim el Big Paddle, tal com em va recomanar l'Eneko, va ser genial. Vam tenir la sort de trobar-lo al mar i ens va gravar un supervídeo que ens quedarà de record. Un comiat de soltera per tot lo alt gràcies a ells. Gràcies, nois, amb ganes de repetir." }
     ]
   },
-  "contacto": {
-    "title1": "ENS",
-    "title2": "VEIEM",
-    "title3": "? 🌊",
-    "subtitle": "T'esperem a Platja Llarga i al Port Esportiu de Tarragona.",
-    "phone": {
-      "title": "Truca'ns",
-      "text": "609 874 869",
-      "sub": "Dl-Dv 10h-14h · Cap de setmana 11h-14h / 16h-19h"
-    },
-    "location": {
-      "title": "Platja Llarga",
-      "text": "Camping Las Palmeras",
-      "sub": "Cursos, lloguer i activitats"
-    },
-    "location2": {
-      "title": "Port Esportiu de Tarragona",
-      "text": "Moll de Costa, amarratge 3",
-      "sub": "Banana · Esquí/Wake · Passejades"
-    },
-    "social": {
-      "title": "Segueix-nos",
-      "text": "@windsurftarragona",
-      "sub": "Instagram & Facebook"
-    },
-    "whatsapp": {
-      "title": "WhatsApp",
-      "text": "609 874 869",
-      "sub": "Resposta ràpida"
-    },
-    "mapLabel": "📍 Windsurf Tarragona",
-    "mapAddress": "Ctra. N-340, Km 1168 · Camping Las Palmeras",
-    "mapLabel2": "⚓ Port Esportiu de Tarragona",
-    "mapAddress2": "Moll de Costa, amarratge 3",
-    "mapCta": "Com arribar →"
+  "faq": [
+    { "q": "Necessito experiència prèvia?", "a": "No per a la banana, el caiac, el paddle surf ni la primera classe de windsurf. Per llogar material de windsurf pel teu compte sí que convé que ja sàpigues navegar i tornar a la platja." },
+    { "q": "Des d'on surt cada activitat?", "a": "Windsurf, caiac, paddle surf i big paddle surf, des de la Platja Llarga, al costat del Càmping Las Palmeras. Banana boat, esquí nàutic, wakeboard i passejades en barca, des del Moll de Costa, al port de Tarragona. El wing foil fa servir els dos punts." },
+    { "q": "Quant costa una classe de windsurf?", "a": "La classe individual costa 90 € l'hora. En grup de tres són 50 € per persona i hora." },
+    { "q": "Què passa si no fa vent?", "a": "Escriu-nos el dia abans i mirem la previsió amb tu. Amb el mar en calma es pot fer caiac, paddle surf, banana o big paddle surf." },
+    { "q": "Obriu a l'hivern?", "a": "L'horari fix és el d'estiu. La resta de l'any fem cursos amb cita prèvia per WhatsApp o per telèfon." },
+    { "q": "Com es reserva?", "a": "Per WhatsApp o per telèfon, al 609 874 869. Al web prepares el missatge amb l'activitat, el dia i les persones; no es paga res en línia." }
+  ],
+  "planner": {
+    "what": "Activitat",
+    "when": "Dia",
+    "people": "Persones",
+    "note": "Alguna cosa que hàgim de saber",
+    "notePh": "Nivell, edats, hora que et va millor",
+    "less": "Treure una persona",
+    "more": "Afegir una persona",
+    "estimate": "Preu orientatiu",
+    "rates": "Tarifes",
+    "message": "Aquest és el missatge que ens arribarà",
+    "send": "Enviar per WhatsApp",
+    "email": "Enviar per correu",
+    "privacy": "El web no desa aquestes dades: només prepara el missatge.",
+    "hello": "Hola, vull reservar",
+    "dayPending": "dia per decidir",
+    "one": "1 persona",
+    "many": "{n} persones",
+    "group": "Activitat per a un grup"
+  },
+  "contact": {
+    "seoTitle": "Contacte i com arribar-hi: Windsurf Tarragona",
+    "seoDesc": "Reserva per WhatsApp o telèfon al 609 874 869. Com arribar a la base de la Platja Llarga i a l'amarratge del Moll de Costa, a Tarragona, i horari d'estiu.",
+    "h1": "Contacte i com arribar-hi",
+    "lead": "El més ràpid és WhatsApp. Si prefereixes parlar, truca en horari d'obertura.",
+    "arriveTitle": "Com arribar-hi",
+    "parking": "Per a la Platja Llarga, l'aparcament queda a uns 10 minuts a peu de la base.",
+    "parkingLink": "Veure l'aparcament a Google Maps"
   },
   "footer": {
-    "tagline": "Platja Llarga & Port Esportiu de Tarragona · Costa Daurada · Des de 2004",
-    "copy": "© 2026 Windsurf Tarragona · Fet amb aigua, sol i passió pel mar 🌊☀️",
+    "since": "A Tarragona des del 2004",
+    "follow": "Xarxes",
+    "legal": "Avís legal",
     "privacy": "Privacitat",
-    "legal": "Avís Legal"
+    "cookies": "Galetes",
+    "design": "Disseny web"
   },
-  "privacy": {
-    "title": "Política de Privacitat",
-    "content": "Contingut de política de privacitat pendent de redacció legal."
-  },
-  "gruposPage": {
-    "title": "Grups",
-    "subtitle": "Activitats nàutiques per a grups de totes les edats",
-    "cta": "Sol·licitar pressupost"
-  },
-  "contactoPage": {
-    "title": "Contacte",
-    "subtitle": "Som a Platja Llarga i al Port Esportiu de Tarragona",
-    "formName": "Nom",
-    "formEmail": "Email",
-    "formPhone": "Telèfon",
-    "formMessage": "Missatge",
-    "formSend": "Enviar missatge",
-    "formSuccess": "Missatge enviat correctament"
-  },
-  "gallery": {
-    "title1": "MOMENTS",
-    "title2": "REALS",
-    "subtitle": "Clients gaudint a Platja Llarga i el Port Esportiu de Tarragona"
-  }
+  "notFound": { "title": "Aquesta pàgina se l'ha endut el vent", "text": "L'adreça no existeix o ha canviat. Des d'aquí pots continuar:" }
 }

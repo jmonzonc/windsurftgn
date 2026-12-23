@@ -1,111 +1,182 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
+
+@theme {
+  --color-petroli: #062f45;
+  --color-abisal: #041f2f;
+  --color-carpa: #ffdd00;
+  --color-carpa-hover: #ffe84d;
+  --color-carpa-activo: #f2c800;
+  --color-llarga: #00709e;
+  --color-llarga-hover: #005a80;
+  --color-celeste: #5cc8f7;
+  --color-celeste-clar: #ddf3fd;
+  --color-escuma: #f2f9fd;
+  --color-tinta-2: #3d6073;
+  --color-linia: #6a8ca0;
+  --color-boia: #d42b1e;
+  --color-boia-clar: #ff8a7d;
+  --font-sans: var(--font-geologica), sans-serif;
+  --ease-racha: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+:root {
+  --racha: cubic-bezier(0.16, 1, 0.3, 1);
+  --cabecera: 72px;
+  --foco: #00709E;
+}
 
 @layer base {
-  * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-  }
-
   html {
-    scroll-behavior: smooth;
+    scroll-padding-top: calc(var(--cabecera) + 16px);
+    -webkit-text-size-adjust: 100%;
+    accent-color: #00709E;
+    scrollbar-color: #6A8CA0 #F2F9FD;
   }
-
   body {
-    overflow-x: hidden;
-    background: #000B18;
-    -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
+    @apply bg-white font-sans text-petroli antialiased;
+    font-size: 1.0625rem;
+    line-height: 1.55;
+    font-synthesis: none;
   }
-
-  ::selection {
-    background: rgba(0, 212, 170, 0.27);
-    color: #001428;
+  h1, h2, h3 {
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1.04;
+    text-wrap: balance;
+    overflow-wrap: break-word;
   }
-
-  ::-webkit-scrollbar {
-    width: 8px;
-  }
-  ::-webkit-scrollbar-track {
-    background: #000B18;
-  }
-  ::-webkit-scrollbar-thumb {
-    background: rgba(0, 212, 170, 0.27);
-    border-radius: 4px;
-  }
-  ::-webkit-scrollbar-thumb:hover {
-    background: rgba(0, 212, 170, 0.4);
-  }
+  p, li { text-wrap: pretty; }
+  ::selection { background: #FFDD00; color: #062F45; }
+  :focus-visible { outline: 3px solid var(--foco); outline-offset: 3px; border-radius: 6px; }
+  .sobre-oscuro { --foco: #5CC8F7; }
+  summary::-webkit-details-marker { display: none; }
+  button, summary, [role="button"] { cursor: pointer; }
 }
 
 @layer components {
-  .gradient-text-turq {
-    @apply bg-gradient-to-r from-turq via-aqua to-cyan bg-clip-text text-transparent;
-    background-size: 300% 100%;
-  }
+  .marco { @apply mx-auto w-full max-w-[1360px] px-5 sm:px-8 lg:px-12; }
+  .t-1 { font-size: clamp(2.35rem, 1.3rem + 4.4vw, 5.25rem); line-height: 0.98; }
+  .t-2 { font-size: clamp(2rem, 1.35rem + 2.7vw, 3.9rem); }
+  .t-3 { font-size: clamp(1.4rem, 1.15rem + 1vw, 2.1rem); }
+  .entrada { font-size: clamp(1.08rem, 1rem + 0.4vw, 1.3rem); line-height: 1.5; }
 
-  .gradient-text-ocean {
-    @apply bg-gradient-to-r from-turq to-ocean bg-clip-text text-transparent;
+  .boton {
+    @apply relative inline-flex min-h-[52px] items-center justify-center gap-2.5 overflow-hidden rounded-full px-7 py-3 text-center font-semibold leading-tight no-underline;
+    isolation: isolate;
+    transition: transform 180ms var(--racha), background-color 180ms, color 180ms, border-color 180ms;
   }
+  .boton:active { transform: scale(0.97); }
+  .boton-carpa { @apply bg-carpa text-petroli; }
+  .boton-carpa::before {
+    content: "";
+    position: absolute;
+    inset: 0 -30%;
+    z-index: -1;
+    background: #FFF08A;
+    transform: translateX(-110%) skewX(-20deg);
+    transition: transform 600ms var(--racha);
+  }
+  .boton-carpa:active { background: #F2C800; }
+  .boton-petroli { @apply bg-petroli text-white; }
+  .boton-petroli:hover { @apply bg-llarga; }
+  .boton-linea { @apply border-2 border-current text-petroli; }
+  .boton-linea:hover { @apply border-petroli bg-petroli text-white; }
+  .sobre-oscuro .boton-linea { @apply text-white; }
+  .sobre-oscuro .boton-linea:hover { @apply border-white bg-white text-petroli; }
 
-  .gradient-text-gold {
-    @apply bg-gradient-to-r from-gold to-sun bg-clip-text text-transparent;
+  .enlace {
+    @apply font-semibold text-llarga;
+    text-decoration: none;
+    background: linear-gradient(currentColor, currentColor) 0 100% / 100% 2px no-repeat;
+    padding-bottom: 3px;
+    transition: background-size 450ms var(--racha), color 180ms;
   }
+  .enlace:hover { @apply text-llarga-hover; animation: subraya 600ms var(--racha); }
+  .sobre-oscuro .enlace { @apply text-celeste; }
+  .sobre-oscuro .enlace:hover { @apply text-white; }
 
-  .btn-primary {
-    @apply font-body font-bold px-8 py-3.5 rounded-full border-none cursor-pointer
-           bg-gradient-to-br from-turq to-ocean text-white
-           shadow-[0_8px_32px_rgba(0,212,170,0.16)]
-           transition-all duration-300 ease-expo
-           hover:translate-y-[-3px] hover:scale-[1.03]
-           hover:shadow-[0_16px_48px_rgba(0,212,170,0.27)];
-  }
+  /* El gesto de marca: la letra se inclina como quien compensa el viento */
+  .escora { transition: font-variation-settings 500ms var(--racha), transform 500ms var(--racha); font-variation-settings: "slnt" 0; }
+  .grupo-foto { overflow: hidden; }
+  .grupo-foto img { transition: transform 900ms var(--racha); }
 
-  .btn-outline {
-    @apply font-body font-semibold px-7 py-3.5 rounded-full cursor-pointer
-           border-[1.5px] border-turq/20 bg-white/[0.04]
-           text-white backdrop-blur-lg
-           transition-all duration-400 ease-expo
-           hover:bg-turq/[0.07] hover:translate-y-[-3px] hover:scale-[1.03];
+  .campo {
+    @apply min-h-[52px] w-full rounded-xl border-[1.5px] border-linia bg-white px-4 py-3 text-petroli;
+    transition: border-color 180ms;
   }
-
-  .btn-ghost {
-    @apply font-body font-semibold rounded-full cursor-pointer
-           border-[1.5px] border-white/30 bg-white/[0.07]
-           text-white backdrop-blur-lg
-           transition-all duration-300 ease-expo
-           hover:bg-white/[0.15] hover:border-white/50
-           hover:translate-y-[-3px] hover:scale-[1.03];
-  }
-
-  .btn-wa {
-    @apply font-body font-bold px-8 py-3.5 rounded-full border-none cursor-pointer
-           bg-[#25D366] text-white
-           shadow-[0_8px_32px_rgba(37,211,102,0.25)]
-           transition-all duration-300 ease-expo
-           hover:translate-y-[-3px] hover:scale-[1.03]
-           hover:shadow-[0_16px_48px_rgba(37,211,102,0.35)];
-  }
-
-  .section-pill {
-    @apply inline-flex items-center gap-2 rounded-full px-4 sm:px-5 py-1.5 sm:py-2 mb-3 sm:mb-4
-           text-xs font-bold tracking-[2px] sm:tracking-[2.5px] uppercase;
-  }
-
-  .card-hover {
-    @apply transition-all duration-500 ease-expo
-           hover:translate-y-[-6px] hover:shadow-xl;
-  }
+  .campo:hover { @apply border-llarga; }
+  .campo::placeholder { @apply text-tinta-2; opacity: 1; }
 }
 
-@layer utilities {
-  .scrollbar-hide {
-    -ms-overflow-style: none;
-    scrollbar-width: none;
-  }
-  .scrollbar-hide::-webkit-scrollbar {
-    display: none;
+@media (hover: hover) {
+  .boton-carpa:hover::before { transform: translateX(0) skewX(-20deg); }
+  a:hover .escora, .escora-activa { font-variation-settings: "slnt" -12; }
+  a:hover .grupo-foto img, a.grupo-foto:hover img { transform: scale(1.045); }
+}
+
+@keyframes subraya { from { background-size: 0 2px; } to { background-size: 100% 2px; } }
+
+/* Movimiento ligado al scroll: mejora progresiva, sin JavaScript */
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+  html.lenis { scroll-behavior: auto; }
+  @supports (animation-timeline: view()) {
+    .titular {
+      animation: endereza linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 32%;
+    }
+    .deriva img {
+      animation: deriva linear both;
+      animation-timeline: view();
+    }
+    .ola path { animation: ola linear both; animation-timeline: view(); }
   }
 }
+@keyframes endereza { from { font-variation-settings: "slnt" -12; } to { font-variation-settings: "slnt" 0; } }
+@keyframes deriva { from { object-position: 50% 30%; scale: 1.1; } to { object-position: 50% 70%; scale: 1; } }
+@keyframes ola { from { transform: translateX(-6%) scaleX(1.14); } to { transform: translateX(-8%) scaleX(1.14); } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 1ms !important; animation-iteration-count: 1 !important; transition-duration: 1ms !important; }
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
+}
+
+/* Entrada de portada: una sola vez */
+.entra { animation: entra 900ms var(--racha) both; }
+@keyframes entra { from { font-variation-settings: "slnt" -12; transform: translateX(-14px); } to { font-variation-settings: "slnt" 0; transform: none; } }
+
+/* Transición entre páginas: la foto de la tarjeta pasa a ser la de la ficha */
+::view-transition-group(.foto) { animation-duration: 620ms; animation-timing-function: var(--racha); }
+::view-transition-old(.foto), ::view-transition-new(.foto) { height: 100%; width: 100%; object-fit: cover; }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: 260ms; }
+
+/* Deslizador de viento */
+.viento {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 44px;
+  width: 100%;
+  background: transparent;
+  touch-action: pan-y;
+}
+.viento::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: 6px;
+  background: linear-gradient(90deg, #FFDD00 var(--v, 40%), rgb(255 255 255 / 0.28) var(--v, 40%));
+}
+.viento::-moz-range-track { height: 6px; border-radius: 6px; background: rgb(255 255 255 / 0.28); }
+.viento::-moz-range-progress { height: 6px; border-radius: 6px; background: #FFDD00; }
+.viento::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 30px;
+  height: 30px;
+  margin-top: -12px;
+  border-radius: 50%;
+  background: #FFDD00;
+  border: 5px solid #062F45;
+  box-shadow: 0 0 0 2px #FFDD00;
+  transition: transform 180ms var(--racha);
+}
+.viento::-moz-range-thumb { width: 20px; height: 20px; border-radius: 50%; background: #FFDD00; border: 5px solid #062F45; box-shadow: 0 0 0 2px #FFDD00; }
+.viento:active::-webkit-slider-thumb { transform: scale(1.15); }

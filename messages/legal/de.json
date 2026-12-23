@@ -1,0 +1,135 @@
+{
+  "note": "Text vom Inhaber noch zu ergänzen und juristisch zu prüfen. Im Zweifel gilt die spanische Fassung.",
+  "updated": "Letzte Aktualisierung: Dezember 2026",
+  "legal": {
+    "title": "Impressum",
+    "desc": "Inhaber von windsurftarragona.com, Nutzungsbedingungen, Preise, Buchungen und Beschwerden.",
+    "sections": [
+      {
+        "h": "Inhaber der Website",
+        "p": [
+          "Inhaber: [[Name oder Firma]]. Steuernummer: [[NIF]]. Anschrift: [[Geschäftsadresse]]. Registereintrag, falls Gesellschaft: [[Handelsregister]].",
+          "E-Mail: info@windsurftarragona.com. Telefon: +34 609 874 869.",
+          "Genehmigungen und Eintragung für Sportaktivitäten: [[Behörde und Nummer]]."
+        ]
+      },
+      {
+        "h": "Nutzung der Website",
+        "p": [
+          "Diese Website informiert über Kurse, Verleih und Aktivitäten von Windsurf Tarragona. Du kannst sie frei ansehen. Eine Nutzung zu rechtswidrigen Zwecken oder in einer Weise, die den Betrieb stört, ist nicht erlaubt."
+        ]
+      },
+      {
+        "h": "Preise und Buchungen",
+        "p": [
+          "Die Preise sind in Euro angegeben. Steuern: [[klären, ob die Mehrwertsteuer enthalten ist]]. Die Website kassiert nichts und bestätigt keine Buchung: Sie bereitet eine Nachricht vor, die du per WhatsApp oder E-Mail sendest. Die Buchung gilt, sobald das Team sie bestätigt.",
+          "Anzahlung, Änderungen, Stornierung und schlechtes Wetter: [[Buchungsbedingungen]].",
+          "Das 14-tägige Widerrufsrecht gilt nicht für Freizeitleistungen, die für ein bestimmtes Datum gebucht werden (Artikel 103.l des spanischen Verbraucherschutzgesetzes)."
+        ]
+      },
+      {
+        "h": "Sicherheit und Versicherung",
+        "p": [
+          "Die Aktivitäten finden auf dem Meer statt und hängen vom Wetter ab. Das Team kann sie verschieben oder absagen. Mindestalter und Voraussetzungen je Aktivität: [[Voraussetzungen]]. Haftpflichtversicherung: [[Versicherer und Policennummer]]."
+        ]
+      },
+      {
+        "h": "Beschwerden",
+        "p": [
+          "Du kannst dich per E-Mail, telefonisch oder vor Ort beschweren. Offizielle Beschwerdeformulare liegen bereit, und wir antworten innerhalb von höchstens einem Monat."
+        ]
+      },
+      {
+        "h": "Geistiges Eigentum",
+        "p": [
+          "Texte, Fotos, Logo und Gestaltung gehören dem Inhaber oder werden mit Erlaubnis genutzt. Eine Wiedergabe ohne Genehmigung ist nicht gestattet."
+        ]
+      },
+      {
+        "h": "Anwendbares Recht",
+        "p": [
+          "Es gilt spanisches Recht. Als Verbraucher kannst du dich an die Gerichte deines Wohnorts wenden."
+        ]
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Datenschutzerklärung",
+    "desc": "Welche personenbezogenen Daten Windsurf Tarragona verarbeitet, wenn du schreibst oder anrufst, wozu, wie lange und welche Rechte du hast.",
+    "sections": [
+      {
+        "h": "Verantwortlicher",
+        "p": [
+          "[[Name oder Firma]], Steuernummer [[NIF]], [[Geschäftsadresse]]. E-Mail: info@windsurftarragona.com."
+        ]
+      },
+      {
+        "h": "Welche Daten wir verarbeiten",
+        "p": [
+          "Die Website hat keine Formulare, die Daten an einen Server senden. Der Buchungsplaner bereitet die Nachricht in deinem Browser vor und speichert nichts.",
+          "Wenn du schreibst oder anrufst, verarbeiten wir die Daten, die du uns gibst: Name, Telefon, E-Mail, Aktivität, Datum, Personenzahl und was du sonst in die Nachricht schreibst. Gib keine Gesundheitsdaten an, außer sie sind für deine Sicherheit bei der Aktivität nötig."
+        ]
+      },
+      {
+        "h": "Zweck und Rechtsgrundlage",
+        "p": [
+          "Um deine Anfrage zu beantworten und die Buchung abzuwickeln, weil du es wünschst (Artikel 6 Abs. 1 lit. b DSGVO), und um steuerliche und buchhalterische Pflichten zu erfüllen (Artikel 6 Abs. 1 lit. c)."
+        ]
+      },
+      {
+        "h": "Speicherdauer",
+        "p": [
+          "Solange die Anfrage oder Buchung bearbeitet wird und danach für die gesetzlichen Fristen."
+        ]
+      },
+      {
+        "h": "Weitere Empfänger",
+        "p": [
+          "WhatsApp, wenn du diesen Weg wählst, nach dessen eigenen Bedingungen. Unser E-Mail-Anbieter. Vercel, das die Website hostet und technische Daten wie die IP-Adresse protokolliert; das Unternehmen sitzt in den USA. Wir verkaufen keine Daten und nutzen sie nicht für Werbung."
+        ]
+      },
+      {
+        "h": "Fotos und Videos",
+        "p": [
+          "Ohne deine Erlaubnis veröffentlichen wir keine Bilder, auf denen du erkennbar bist. Bei Minderjährigen müssen Eltern oder Vormund zustimmen. Du kannst jederzeit verlangen, dass ein Foto entfernt wird."
+        ]
+      },
+      {
+        "h": "Deine Rechte",
+        "p": [
+          "Du kannst Auskunft, Berichtigung, Löschung, Einschränkung, Übertragbarkeit und Widerspruch per E-Mail an info@windsurftarragona.com verlangen. Wenn du meinst, dass wir das nicht richtig gelöst haben, kannst du dich bei der spanischen Datenschutzbehörde beschweren (aepd.es)."
+        ]
+      }
+    ]
+  },
+  "cookies": {
+    "title": "Cookie-Richtlinie",
+    "desc": "Diese Website setzt keine eigenen Cookies und keine Analyse-Cookies. Was beim Laden einer Google-Karte passiert.",
+    "sections": [
+      {
+        "h": "Welche Cookies diese Website nutzt",
+        "p": [
+          "Keine eigenen: weder technische noch Analyse- oder Werbe-Cookies. Deshalb siehst du keinen Cookie-Hinweis."
+        ]
+      },
+      {
+        "h": "Google-Karten",
+        "p": [
+          "Karten laden nicht von selbst. Wenn du auf „Karte laden“ klickst, verbindet sich dein Browser mit Google. Google erhält deine IP-Adresse und kann eigene Cookies setzen. Willst du das vermeiden, nutze den Link „In Google Maps öffnen“ oder die ausgeschriebene Adresse."
+        ]
+      },
+      {
+        "h": "Links zu anderen Websites",
+        "p": [
+          "WhatsApp, Instagram, Facebook und Google haben eigene Cookie-Richtlinien. Sie gelten, sobald du diese Website verlässt."
+        ]
+      },
+      {
+        "h": "Änderungen",
+        "p": [
+          "Sollten wir Cookies einsetzen, die deine Erlaubnis brauchen, fragen wir vorher, und Ablehnen wird genauso einfach sein wie Zustimmen."
+        ]
+      }
+    ]
+  }
+}

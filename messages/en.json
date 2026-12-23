@@ -1,269 +1,298 @@
 {
-  "meta": {
-    "title": "Windsurf Tarragona · Nautical School & Water Activities in Playa Larga",
-    "description": "Nautical school and water sports center in Playa Larga and the Tarragona Marina. Windsurf, wing-foil, water skiing and wakeboard courses. Banana boat, kayak, boat rides. +20 years on the Costa Dorada.",
-    "ogTitle": "Windsurf Tarragona · Live the Water"
+  "common": {
+    "skip": "Skip to content",
+    "book": "Book",
+    "bookWhatsapp": "Book on WhatsApp",
+    "call": "Call",
+    "from": "from",
+    "onRequest": "Price on request",
+    "perPerson": "per person",
+    "seeAll": "See all activities",
+    "seeSchool": "See the courses",
+    "openMaps": "Open in Google Maps",
+    "loadMap": "Load the map",
+    "mapNote": "When it loads, Google receives your IP address and may set cookies.",
+    "home": "Home",
+    "menu": "Menu",
+    "close": "Close",
+    "language": "Language",
+    "others": "Other things to do",
+    "newTab": "opens in a new tab"
   },
-  "nav": {
-    "escuela": "School",
-    "actividades": "Activities",
-    "grupos": "Groups",
-    "contacto": "Contact"
+  "nav": { "escuela": "School", "actividades": "Activities", "grupos": "Groups", "viento": "Wind", "contacto": "Contact" },
+  "units": {
+    "h": "1 hour",
+    "half": "half day",
+    "day": "1 day",
+    "person12": "per person, 12 min",
+    "soloH": "private lesson, 1 hour",
+    "pack3H": "per person per hour, group of 3",
+    "pull12": "12-minute run",
+    "micro": "water-start mini course"
   },
-  "locations": {
-    "playa": {
-      "label": "Playa Larga",
-      "address": "Camping Las Palmeras · Ctra. N-340, Km 1168",
-      "sub": "Courses, rentals and beach activities"
+  "facts": { "price": "Price", "where": "Where", "capacity": "Places", "level": "Level", "levelAll": "From scratch", "levelKnow": "Previous experience", "schedule": "Opening hours" },
+  "schedule": {
+    "title": "Summer hours",
+    "week": "Monday to Friday, 10 am to 2 pm",
+    "weekend": "Saturday and Sunday, 11 am to 2 pm and 4 pm to 7 pm",
+    "winter": "The rest of the year, courses by appointment."
+  },
+  "places": {
+    "playa": { "name": "Playa Larga", "address": "Ctra. N-340, km 1168, next to Camping Las Palmeras, Tarragona", "text": "The school's base. Windsurf and wing foil courses happen here, along with kayak, paddleboard and windsurf gear rental." },
+    "puerto": { "name": "Tarragona Marina", "address": "Moll de Costa, berth 3, Tarragona", "text": "Home of the motorboat and everything it tows: banana boat, water skiing, wakeboarding, foil training and boat trips." },
+    "ambas": { "name": "Playa Larga and Tarragona Marina" }
+  },
+  "home": {
+    "seoTitle": "Windsurf Tarragona: water sports school at Playa Larga beach",
+    "seoDesc": "Windsurf, wing foil and water ski lessons, banana boat, kayak, paddleboarding and boat trips at Playa Larga beach and Tarragona Marina, Spain. Since 2004.",
+    "h1": "Windsurf school and water activities in Tarragona",
+    "lead": "Lessons, rental and group days at Playa Larga beach and Tarragona Marina. On the water since 2004.",
+    "ctaPlan": "Plan your day",
+    "ctaActivities": "See activities",
+    "sceneAlt": "3D scene of a person windsurfing with a yellow sail off the coast of Tarragona",
+    "schoolTitle": "Learn with an instructor at Playa Larga",
+    "schoolText": "Three disciplines, starting from your very first lesson. You begin on the sand, practise the moves on dry land and get in the water once your hands know what to do.",
+    "activitiesTitle": "Time on the water, no course needed",
+    "activitiesText": "Banana boat, kayaks, boards and a motorboat. Pick one, book on WhatsApp and turn up in your swimwear.",
+    "groupsTitle": "Up to 50 people on the water at once",
+    "groupsText": "Schools, companies, friends, stag and hen parties. We run several stations and groups rotate between the water and the sand.",
+    "groupsCta": "See group options",
+    "reviewsTitle": "What people say after coming",
+    "reviewsLink": "Read the reviews on Google",
+    "placesTitle": "Two starting points in Tarragona",
+    "faqTitle": "Before you come",
+    "planTitle": "Plan your day on the water"
+  },
+  "wind": {
+    "label": "Try changing the wind",
+    "now": "Now at Playa Larga",
+    "forecast": "forecast",
+    "knots": "knots",
+    "from": "from the",
+    "reset": "Back to the real wind",
+    "pause": "Pause the animation",
+    "play": "Resume the animation",
+    "dirs": { "N": "north", "NE": "north-east", "E": "east", "SE": "south-east", "S": "south", "SW": "south-west", "W": "west", "NW": "north-west" },
+    "b0": "Flat sea: kayak, paddleboard and banana boat.",
+    "b1": "Light breeze: a good day for your first windsurf lesson.",
+    "b2": "Sailing wind: windsurf and wing foil.",
+    "b3": "Strong wind: for people who already plane.",
+    "b4": "Too much wind: today we watch the sea from the sand."
+  },
+  "windPage": {
+    "seoTitle": "Wind forecast for Playa Larga, Tarragona",
+    "seoDesc": "Hourly wind forecast for Playa Larga beach and Tarragona Marina, with the local winds explained: garbí, mestral and llevant.",
+    "h1": "Wind at Playa Larga and Tarragona harbour",
+    "lead": "Hourly forecast for both starting points. The team on the beach always makes the final call on going out.",
+    "gusts": "gusts",
+    "temp": "air",
+    "hour": "Time",
+    "speed": "Wind",
+    "direction": "Direction",
+    "source": "Data from MET Norway, CC BY 4.0 licence. Updated every 30 minutes.",
+    "unavailable": "We can't read the forecast right now. Message us on WhatsApp and we'll tell you what the sea is doing.",
+    "guideTitle": "The winds on this coast",
+    "guide": [
+      { "name": "Garbí", "dir": "South-west", "text": "The summer afternoon breeze. It comes in off the sea, builds around midday and usually drops towards sunset." },
+      { "name": "Mestral", "dir": "North-west", "text": "Dry and gusty. It blows from the land out to sea and pushes you away from the shore, so it is not a wind for beginners." },
+      { "name": "Llevant", "dir": "East", "text": "It brings waves. After a few days of it the sea stays rough even once the wind has gone." }
+    ]
+  },
+  "school": {
+    "seoTitle": "Windsurf, wing foil and water ski lessons in Tarragona",
+    "seoDesc": "Water sports school at Playa Larga, Tarragona. Windsurf lessons from €50 per person per hour in a group of 3, wing foil in three stages, water ski and wakeboard.",
+    "h1": "Windsurf, wing foil and water ski lessons",
+    "lead": "Lessons with an instructor at Playa Larga and Tarragona Marina, to get started or to improve what you already do."
+  },
+  "activitiesPage": {
+    "seoTitle": "Water activities in Tarragona: banana boat, kayak, SUP and boat trips",
+    "seoDesc": "Banana boat at €20 per person, kayak and paddleboard rental from €25 an hour, big SUP and skippered boat trips in Tarragona. Prices and booking.",
+    "h1": "Water activities and rental in Tarragona",
+    "lead": "Everything you can do without a course, with its price and where it leaves from.",
+    "filterAll": "All",
+    "filterLabel": "Filter by starting point"
+  },
+  "items": {
+    "windsurf": {
+      "name": "Windsurf",
+      "seoTitle": "Windsurf lessons in Tarragona, Playa Larga beach",
+      "seoDesc": "Windsurf lessons at Playa Larga, Tarragona: €90 an hour for a private lesson or €50 per person in a group of 3. For beginners and improvers.",
+      "h1": "Windsurf lessons at Playa Larga",
+      "short": "A board, a sail and the wind. You start standing on the sand and finish the lesson sailing.",
+      "body": ["The first part is on land: how to lift the sail, where your feet go and what to do when the wind picks up. Then you get in the water with a wide, stable board and a small sail.", "Come on your own or make up a group of three and split the cost. If you already sail, the lesson focuses on what you want to work on: tacking, gybing or your first planing runs."],
+      "tips": ["Bring swimwear, a towel and sun cream.", "Book ahead: we pick the day around the wind.", "Outside summer we teach by appointment."],
+      "alt": "Two windsurfers planing through waves with their sails tilted"
     },
-    "puerto": {
-      "label": "Tarragona Marina",
-      "address": "Moll de Costa, berth 3",
-      "sub": "Banana · Ski/Wake · Training-foil · Boat rides"
+    "wing-foil": {
+      "name": "Wing foil",
+      "seoTitle": "Wing foil course in Tarragona in three stages",
+      "seoDesc": "Learn to wing foil in Tarragona in three stages: wing and big board at Playa Larga, foil behind the boat at the marina, then both together.",
+      "h1": "Wing foil course in three stages",
+      "short": "A wing in your hands and a foil under the board. Once it has speed, the board lifts and stops touching the water.",
+      "body": ["We split the learning into three stages so you don't have to take it all in on one day. First the wing, then flying, and finally the two together.", "The foil stage is done behind the motorboat from Tarragona Marina. With no wing to hold, all you think about is balance."],
+      "tips": ["Having tried windsurfing or paddleboarding helps, but isn't required.", "The price depends on the stage: ask us.", "Tell us your level on WhatsApp and we'll say which stage to start with."],
+      "alt": "Person flying above the water on a foil board holding a red and white wing"
     },
-    "ambas": {
-      "label": "Playa Larga + Port"
+    "esqui-wake": {
+      "name": "Water ski and wakeboard",
+      "seoTitle": "Water skiing and wakeboarding in Tarragona, from the marina",
+      "seoDesc": "Water skiing and wakeboarding at Tarragona Marina. 12-minute runs for €75 and a water-start mini course for €150.",
+      "h1": "Water skiing and wakeboarding in Tarragona",
+      "short": "The boat pulls and you stand up. On skis or a board, in 12-minute runs.",
+      "body": ["Getting up out of the water is the hard part. If it's your first time, the mini course covers just that: body position, straight arms and letting the boat do the work.", "If you can already do it, book 12-minute runs and choose skis or wakeboard."],
+      "tips": ["Twelve minutes in a row is more tiring than it sounds.", "We leave from Moll de Costa, berth 3.", "The price is per run, not per person on board."],
+      "alt": "The school's red and white motorboat with its skipper on board"
     },
-    "badgeTitle": "Location",
-    "whereTitle": "Where?"
-  },
-  "hero": {
-    "location": "Playa Larga · Tarragona Marina · Costa Dorada",
-    "pre": "Nautical School & Water Activities Center",
-    "title1": "LIVE THE",
-    "title2": "WATER",
-    "sub1": "Windsurf · Wing-Foil · Paddle Surf · Sailing · Catamaran · Catalan Boat",
-    "sub2": "Banana Boat · Kayak · Water Skiing · Boat rides",
-    "sub3": "+20 years on the Costa Dorada",
-    "cta1": "🍌 Banana Boat",
-    "cta2": "🏄 Courses",
-    "cta3": "🛶 Activities",
-    "scroll": "Discover"
-  },
-  "banana": {
-    "pill": "🍌 The most fun experience in the Mediterranean",
-    "title1": "🍌 BANANA",
-    "title2": "BOAT",
-    "desc": "The most fun experience in the Mediterranean. Hold on tight, laugh non-stop and create memories that last a lifetime.",
-    "allAges": "All ages.",
-    "location": "📍 Departs from the Tarragona Marina (Moll de Costa)",
-    "cta": "I want it! 🎉",
-    "price": "€20/pers · 12 min"
-  },
-  "stats": {
-    "years": "+20",
-    "yearsLabel": "Years of passion",
-    "people": "10K+",
-    "peopleLabel": "Happy people",
-    "activities": "15",
-    "activitiesLabel": "Activities",
-    "days": "365",
-    "daysLabel": "Days a year"
-  },
-  "escuela": {
-    "pill": "🎓 Nautical School · FVE/RFEV Instructors",
-    "title1": "LEARN TO",
-    "title2": "SAIL",
-    "allLevels": "All levels",
-    "book": "Book a class →",
-    "moreInfo": "More info",
-    "courses": {
-      "windsurf": {
-        "name": "Windsurf",
-        "desc": "The classic. You, a board and the wind. Master your balance and sail with total freedom.",
-        "price": "Private lesson €90/h · 3-person pack €50/h per person",
-        "seoDesc": "Windsurfing course in Playa Larga, Tarragona. Certified FVE/RFEV instructors, all levels. Learn to windsurf on Spain's Costa Dorada with +20 years of experience."
-      },
-      "wing-foil": {
-        "name": "Wing-Foil",
-        "desc": "New! Fly over the water with a wing and a foil. 3-phase course: wing + large board, foil + motorboat (training-foil), wing + foil. Phases 1 & 3 at Playa Larga, phase 2 at the Tarragona Marina.",
-        "price": "Ask for prices",
-        "seoDesc": "Wing-foil course in Tarragona. Learn wing-foil in 3 progressive phases with certified instructors: Playa Larga and the Tarragona Marina. +20 years on Spain's Costa Dorada."
-      },
-      "esqui-wake": {
-        "name": "Water Skiing / Wake",
-        "desc": "Water skiing and wakeboard towed by our motorboat. Pure adrenaline on the water, for beginners and advanced riders.",
-        "price": "€75/ride 12 min · Water-start mini-course €150",
-        "seoDesc": "Water skiing and wakeboard at the Tarragona Marina. 12-minute rides and water-start mini-courses with professional motorboat. All levels on Spain's Costa Dorada."
-      }
+    "banana-boat": {
+      "name": "Banana boat",
+      "seoTitle": "Banana boat in Tarragona: €20 per person",
+      "seoDesc": "Banana boat rides from Tarragona Marina. 12 minutes for €20 per person, up to 10 people per ride. Book on WhatsApp.",
+      "h1": "Banana boat in Tarragona",
+      "short": "Ten seats, a motorboat and twelve minutes hanging on to a handle. On some bend or other, someone goes in.",
+      "body": ["You sit in a line, the boat speeds up and the bends do the rest. Everyone wears a life jacket and a helmet for the whole ride.", "It's the ride friends and hen or stag groups ask for most. If there are more than ten of you, we run several back to back."],
+      "tips": ["Leave your phone and glasses ashore.", "Coming with children? Ask us about the minimum age first.", "In July and August, book a few days ahead."],
+      "alt": "Group in helmets and life jackets on a yellow banana boat towed by the motorboat"
+    },
+    "kayak": {
+      "name": "Kayak",
+      "seoTitle": "Kayak rental in Tarragona, Playa Larga beach",
+      "seoDesc": "Kayak rental at Playa Larga, Tarragona: €25 an hour, €70 half day and €100 full day. Kayaks for up to 4 people.",
+      "h1": "Kayak rental at Playa Larga",
+      "short": "Launch from the sand and paddle at your own pace, with the beach and the pine trees beside you.",
+      "body": ["A kayak is the calmest way to see this coast from the water. Some models seat up to four, so a family fits.", "Before you go we explain how to paddle, how far to go and what to watch in the wind so the way back isn't hard work."],
+      "tips": ["The sea is usually flatter in the morning.", "Bring water, a cap and sun cream.", "For a long outing the half day works out cheaper."],
+      "alt": "Two people paddling a yellow kayak near the coast"
+    },
+    "alquiler-windsurf": {
+      "name": "Windsurf rental",
+      "seoTitle": "Windsurf equipment rental in Tarragona",
+      "seoDesc": "Rent a windsurf board and sail at Playa Larga, Tarragona, for €25 an hour. Gear matched to your level and the day's wind.",
+      "h1": "Windsurf equipment rental",
+      "short": "A board and sail to suit your weight, your level and the wind that day.",
+      "body": ["Tell us how much you weigh and what you've sailed, and we'll rig the right gear for the day's wind.", "If you can't sail yet, start with a lesson: you'll learn sooner and fall in less."],
+      "tips": ["Meant for people who can already tack and get back to the beach.", "Check the forecast on the wind page.", "Message us on WhatsApp so your gear is ready."],
+      "alt": "Windsurfer with a green and yellow sail planing past a buoy"
+    },
+    "alquiler-surf": {
+      "name": "Paddleboard and surf",
+      "seoTitle": "Paddleboard (SUP) and surfboard rental in Tarragona",
+      "seoDesc": "Paddleboard and surfboard rental at Playa Larga, Tarragona: €25 an hour, €70 half day and €100 full day.",
+      "h1": "Paddleboard and surfboard rental",
+      "short": "When the sea is flat, a paddleboard. When waves come in, a surfboard.",
+      "body": ["You can pick up paddleboarding in ten minutes: start on your knees, find your balance and stand up.", "On wave days we also have surfboards and bodysurf boards. We'll tell you which one suits the sea that day."],
+      "tips": ["Early morning has less wind and fewer people.", "Always wear the leash that ties the board to your ankle.", "Never tried it? We show you the basics at the water's edge."],
+      "alt": "Man standing and paddling a paddleboard off Playa Larga beach"
+    },
+    "paseos-barco": {
+      "name": "Boat trips",
+      "seoTitle": "Skippered boat trips in Tarragona",
+      "seoDesc": "Motorboat trip with a skipper from Tarragona Marina: €200 an hour for up to 6 people. No licence needed.",
+      "h1": "Boat trips with a skipper",
+      "short": "A motorboat and skipper just for your group, up to six people.",
+      "body": ["You leave from Moll de Costa and follow the Tarragona coastline. The skipper drives, so you don't need a licence.", "The price is for the boat, not per person, so between six it comes to just over €33 each per hour."],
+      "tips": ["The route is decided on the day, depending on the wind.", "Bring a towel and a sweatshirt: it gets cool at speed.", "You can combine it with water skiing or wakeboarding."],
+      "alt": "Red and white motorboat at anchor with the skipper standing"
+    },
+    "big-paddle-surf": {
+      "name": "Big SUP",
+      "seoTitle": "Big SUP for groups in Tarragona",
+      "seoDesc": "Giant paddleboard for up to 12 people at Playa Larga, Tarragona. €100 an hour per board, with a smaller one for up to 5 people.",
+      "h1": "Big SUP for groups",
+      "short": "One giant board for twelve. Paddle together or it goes nowhere.",
+      "body": ["Everyone gets on, we hand out the paddles and the first job is agreeing on a direction. The races and the pushing come later.", "There's one board for up to twelve people and a smaller one for up to five. The price is per board."],
+      "tips": ["Between twelve it's under €9 per person.", "A good choice for hen and stag parties and company teams.", "It's done on calm seas."],
+      "alt": "Group kneeling and paddling on a giant paddleboard"
     }
   },
-  "actividades": {
-    "pill": "🎉 Rental & fun · All ages",
-    "title1": "HAVE AN",
-    "title2": "AMAZING TIME",
-    "discover": "Discover",
-    "star": "⭐ #1",
-    "items": {
-      "banana-boat": {
-        "name": "Banana Boat",
-        "price": "€20/pers · 12 min",
-        "capacity": "Up to 10 people",
-        "seoDesc": "Banana boat ride from the Tarragona Marina (Moll de Costa). €20/person, 12 minutes of fun. Up to 10 people. The most fun water activity on the Costa Dorada."
-      },
-      "kayak": {
-        "name": "Kayak",
-        "price": "€25/h · Half day €70 · Full day €100",
-        "capacity": "Up to 4 seats",
-        "seoDesc": "Kayak rental in Playa Larga, Tarragona. From €25/h, up to 4 seats. Explore the Tarragona coast by kayak. No experience needed, all ages welcome."
-      },
-      "alquiler-windsurf": {
-        "name": "Windsurf Rental",
-        "price": "€25/h",
-        "capacity": "",
-        "seoDesc": "Windsurf equipment rental in Playa Larga, Tarragona. €25/hour. Boards and sails for all levels on the Costa Dorada."
-      },
-      "alquiler-surf": {
-        "name": "Paddle Surf / Surf Rental",
-        "price": "€25/h · Half day €70 · Full day €100",
-        "capacity": "",
-        "seoDesc": "Paddle surf and surfboard rental in Playa Larga, Tarragona. From €25/hour. Quality SUP, surf and body-surf equipment on Spain's Costa Dorada."
-      },
-      "paseos-barco": {
-        "name": "Boat Rides",
-        "price": "€200/h",
-        "capacity": "Up to 6 people · With skipper",
-        "seoDesc": "Boat rides from the Tarragona Marina. €200/hour, up to 6 people with skipper. Trips along the Tarragona coast and Costa Dorada. Groups, families and parties."
-      },
-      "big-paddle-surf": {
-        "name": "Big Paddle Surf",
-        "price": "€100/h",
-        "capacity": "Up to 12 people · Also reduced format up to 5 people",
-        "seoDesc": "Big Paddle Surf in Playa Larga, Tarragona. Up to 12 people (also reduced format up to 5). Perfect group activity for friends, companies and parties on Spain's Costa Dorada."
-      }
+  "phases": {
+    "title": "The three stages",
+    "items": [
+      { "title": "Wing and big board", "text": "You learn to handle the wing on a wide board, without a foil.", "place": "Playa Larga" },
+      { "title": "Foil behind the boat", "text": "The boat tows you and you practise flying without a wing.", "place": "Tarragona Marina" },
+      { "title": "Wing and foil", "text": "You put both together and fly with the wind.", "place": "Playa Larga" }
+    ]
+  },
+  "gear": {
+    "title": "The gear, piece by piece",
+    "text": "Turn the rig and tap each part. These are the words you'll hear in your first lesson.",
+    "hint": "Drag to turn",
+    "parts": {
+      "sail": { "name": "Sail", "text": "Catches the wind. Beginners use small ones, which weigh very little." },
+      "mast": { "name": "Mast", "text": "Holds the sail and tilts in any direction from its base. Tilting it is how you steer." },
+      "boom": { "name": "Boom", "text": "The curved bar you hold. Pull it in for power, let it out to lose it." },
+      "board": { "name": "Board", "text": "The wider, the steadier. Your first one will be one of the big ones." },
+      "fin": { "name": "Fin", "text": "Sits underneath at the back. It stops the board sliding sideways." }
     }
   },
-  "grupos": {
-    "title1": "COMING AS A",
-    "title2": "GROUP",
-    "title3": "? 🎊",
-    "cta": "Get a quote 🤙",
+  "groups": {
+    "seoTitle": "Group water activities in Tarragona: schools, companies, stag and hen",
+    "seoDesc": "End-of-year school trips, team building, stag and hen parties and friends in Tarragona. Up to 50 people on the water at once and over 100 rotating.",
+    "h1": "Water activities for groups in Tarragona",
+    "lead": "Tell us how many you are, which day and how long you have. We'll send back a plan with times and a quote.",
+    "cta": "Ask for a quote",
+    "photoAlt": "School group in blue T-shirts waving on the sand at Playa Larga",
     "items": {
-      "colegios": {
-        "title": "Schools",
-        "desc": "Fun and educational end-of-year outings",
-        "long": "Simultaneous rotating activities designed for school groups: several nautical stations running at once so nobody waits. Educational, safe and fun end-of-year trips.",
-        "highlight": "Up to 50 people in the water at once · 100+ rotating water/land"
-      },
-      "team-building": {
-        "title": "Companies / Team Building",
-        "desc": "Strengthen your team with the challenge of the sea",
-        "long": "Team-building days at sea to strengthen your team's communication and trust. Tailor-made programs for companies of any size, with activities for all levels."
-      },
-      "amigos": {
-        "title": "Friends",
-        "desc": "Custom nautical adventure for your group",
-        "long": "A different plan to have a great time with your group. You choose the activities and we build the perfect water adventure. What matters: enjoying the water together."
-      },
-      "despedidas": {
-        "title": "Stag & Hen Parties",
-        "desc": "The most different and memorable party",
-        "long": "The most fun and original stag/hen party on the Costa Dorada. Guaranteed fun on the water for a truly unforgettable day."
-      }
-    },
-    "custom": {
-      "title": "Design your own experience",
-      "text": "You decide which activities you do, based on what you fancy. We mix courses, rentals and custom activities, adapting to any group, age and level."
+      "colegios": { "title": "Schools", "text": "Several water stations run at the same time and each group moves from one to the next, so nobody is left waiting. It's how our end-of-year trips work.", "fact": "Up to 50 pupils on the water at once and over 100 rotating between water and beach." },
+      "team-building": { "title": "Companies", "text": "Team activities at sea such as big SUP, kayak or banana boat. The programme is built around the time you have.", "fact": "For companies of any size and for all levels." },
+      "amigos": { "title": "Friends", "text": "Choose two or three activities and we'll line them up so you spend the morning or afternoon on the water.", "fact": "If you mix beach and marina, allow time to get between the two." },
+      "despedidas": { "title": "Stag and hen parties", "text": "Banana boat, big SUP or a motorboat of your own. What happens later that night is up to you.", "fact": "The motorboat takes up to 6 people, the banana boat 10 and the big SUP 12." }
     }
   },
   "reviews": {
-    "title1": "+10,000 HAPPY",
-    "title2": "PEOPLE",
-    "title3": "🌊",
-    "rating": "⭐ 4.9/5 on Google · +150 verified reviews",
-    "more": "Read more",
-    "less": "Read less",
+    "translated": "Translated from Spanish. The originals are on Google.",
+    "more": "Read in full",
+    "less": "Show less",
     "items": [
-      {
-        "text": "We were a school group of 40 people, 16 of whom were French. The pre-activity coordination was fantastic, 100% trust. The activity was spectacular — great treatment, very professional staff and so much fun! I recommend it 100%",
-        "name": "Anna López",
-        "from": "Barcelona",
-        "emoji": "🏄"
-      },
-      {
-        "text": "We did several family activities with the kids — Banana Boat and paddle surf — and it was great! Very well organised, the explanations, everything! The guys are lovely!!! Jose is amazing!! Congrats to your team!! We'll be back!!!!",
-        "name": "Olivia Pereda",
-        "from": "Tarragona",
-        "emoji": "🍌"
-      },
-      {
-        "text": "We spent a fantastic morning practising foil with the motorboat. The instructors were very professional and always attentive to making sure we all learned as much as possible. Highly recommended!",
-        "name": "artoleta",
-        "from": "Tarragona",
-        "emoji": "✈️"
-      },
-      {
-        "text": "Excellent team. I found them on Google, sent a message and Eneko replied — very kind, explained everything perfectly and recommended where to park. When we arrived the whole team was wonderful. We had an amazing time. I highly recommend the Big Paddle, just as Eneko suggested — it was brilliant. We were lucky to find Eneko on the water too, who filmed a great video we'll treasure forever. A hen party to remember thanks to them. Thank you guys, can't wait to come back.",
-        "name": "Gloria González",
-        "from": "Madrid",
-        "emoji": "💍"
-      }
+      { "name": "Anna López", "text": "We were a school group of 40 people, 16 of them French. The handling before the activity was wonderful, 100% trust. The activity was spectacular, very good treatment, very good professionals and great fun! I recommend it 100%" },
+      { "name": "Olivia Pereda", "text": "We did several activities with them as a family with the kids: banana boat and paddle surf, and it was great! Very well organised, the explanations, everything! The guys are lovely!!! Jose is amazing!! Congratulations on your team!! We'll be back!!!!" },
+      { "name": "artoleta", "text": "We spent a fantastic morning practising foil with the motorboat, the instructors were very professional and always very attentive so that we all learned as much as possible, highly recommended!" },
+      { "name": "Gloria González", "text": "Excellent team. I got in touch after searching on Google, sent a message and Eneko answered, very kind, he explained everything really well and recommended where to park. When we arrived we found a wonderful team who treated us really well. We had a super fun time, I highly recommend the Big Paddle, just as Eneko recommended it to me, it was great. We were lucky to come across Eneko at sea and he filmed a brilliant video that we'll keep as a memory. A hen party in style thanks to them. Thanks guys, looking forward to coming again." }
     ]
   },
-  "contacto": {
-    "title1": "SHALL WE",
-    "title2": "MEET",
-    "title3": "? 🌊",
-    "subtitle": "Find us at Playa Larga and the Tarragona Marina.",
-    "phone": {
-      "title": "Call us",
-      "text": "609 874 869",
-      "sub": "Mon-Fri 10am-2pm · Weekends 11am-2pm / 4pm-7pm"
-    },
-    "location": {
-      "title": "Playa Larga",
-      "text": "Camping Las Palmeras",
-      "sub": "Courses, rentals & activities"
-    },
-    "location2": {
-      "title": "Tarragona Marina",
-      "text": "Moll de Costa, berth 3",
-      "sub": "Banana · Ski/Wake · Boat rides"
-    },
-    "social": {
-      "title": "Follow us",
-      "text": "@windsurftarragona",
-      "sub": "Instagram & Facebook"
-    },
-    "whatsapp": {
-      "title": "WhatsApp",
-      "text": "609 874 869",
-      "sub": "Quick response"
-    },
-    "mapLabel": "📍 Windsurf Tarragona",
-    "mapAddress": "Ctra. N-340, Km 1168 · Camping Las Palmeras",
-    "mapLabel2": "⚓ Tarragona Marina",
-    "mapAddress2": "Moll de Costa, berth 3",
-    "mapCta": "Get directions →"
+  "faq": [
+    { "q": "Do I need any experience?", "a": "Not for the banana boat, kayak, paddleboard or your first windsurf lesson. To rent windsurf gear on your own you should already be able to sail and get back to the beach." },
+    { "q": "Where does each activity leave from?", "a": "Windsurf, kayak, paddleboard and big SUP start at Playa Larga beach, next to Camping Las Palmeras. Banana boat, water ski, wakeboard and boat trips leave from Moll de Costa, in Tarragona harbour. Wing foil uses both." },
+    { "q": "How much is a windsurf lesson?", "a": "A private lesson costs €90 an hour. In a group of three it's €50 per person per hour." },
+    { "q": "What if there's no wind?", "a": "Message us the day before and we'll go through the forecast with you. On a calm sea you can do kayak, paddleboard, banana boat or big SUP." },
+    { "q": "Are you open in winter?", "a": "Fixed opening hours are for summer. The rest of the year we run courses by appointment, arranged by WhatsApp or phone." },
+    { "q": "How do I book?", "a": "By WhatsApp or phone, on +34 609 874 869. On this website you put together the message with the activity, day and number of people. Nothing is paid online." }
+  ],
+  "planner": {
+    "what": "Activity",
+    "when": "Day",
+    "people": "People",
+    "note": "Anything we should know",
+    "notePh": "Level, ages, best time for you",
+    "less": "Remove one person",
+    "more": "Add one person",
+    "estimate": "Estimated price",
+    "rates": "Prices",
+    "message": "This is the message we'll receive",
+    "send": "Send on WhatsApp",
+    "email": "Send by email",
+    "privacy": "This website doesn't store these details. It only prepares the message.",
+    "hello": "Hi, I'd like to book",
+    "dayPending": "day to be decided",
+    "one": "1 person",
+    "many": "{n} people",
+    "group": "Group activity"
+  },
+  "contact": {
+    "seoTitle": "Contact and directions: Windsurf Tarragona",
+    "seoDesc": "Book on WhatsApp or by phone on +34 609 874 869. How to get to our base at Playa Larga and our berth at Moll de Costa, Tarragona, plus summer hours.",
+    "h1": "Contact and directions",
+    "lead": "WhatsApp is the quickest way. If you'd rather talk, call during opening hours.",
+    "arriveTitle": "How to get here",
+    "parking": "For Playa Larga, the car park is about a 10-minute walk from our base.",
+    "parkingLink": "See the car park on Google Maps"
   },
   "footer": {
-    "tagline": "Playa Larga & Tarragona Marina · Costa Dorada · Since 2004",
-    "copy": "© 2026 Windsurf Tarragona · Made with water, sun and passion for the sea 🌊☀️",
+    "since": "In Tarragona since 2004",
+    "follow": "Follow us",
+    "legal": "Legal notice",
     "privacy": "Privacy",
-    "legal": "Legal Notice"
+    "cookies": "Cookies",
+    "design": "Web design"
   },
-  "privacy": {
-    "title": "Privacy Policy",
-    "content": "Privacy policy content pending legal drafting."
-  },
-  "gruposPage": {
-    "title": "Groups",
-    "subtitle": "Nautical activities for groups of all ages",
-    "cta": "Request a quote"
-  },
-  "contactoPage": {
-    "title": "Contact",
-    "subtitle": "We're at Playa Larga and the Tarragona Marina",
-    "formName": "Name",
-    "formEmail": "Email",
-    "formPhone": "Phone",
-    "formMessage": "Message",
-    "formSend": "Send message",
-    "formSuccess": "Message sent successfully"
-  },
-  "gallery": {
-    "title1": "REAL",
-    "title2": "MOMENTS",
-    "subtitle": "Guests having fun at Playa Larga and the Tarragona Marina"
-  }
+  "notFound": { "title": "The wind has carried this page off", "text": "The address doesn't exist or has changed. You can carry on from here:" }
 }

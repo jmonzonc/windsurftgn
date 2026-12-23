@@ -1,0 +1,298 @@
+{
+  "common": {
+    "skip": "Zum Inhalt springen",
+    "book": "Buchen",
+    "bookWhatsapp": "Per WhatsApp buchen",
+    "call": "Anrufen",
+    "from": "ab",
+    "onRequest": "Preis auf Anfrage",
+    "perPerson": "pro Person",
+    "seeAll": "Alle Aktivitäten ansehen",
+    "seeSchool": "Kurse ansehen",
+    "openMaps": "In Google Maps öffnen",
+    "loadMap": "Karte laden",
+    "mapNote": "Beim Laden erhält Google deine IP-Adresse und kann Cookies setzen.",
+    "home": "Startseite",
+    "menu": "Menü",
+    "close": "Schließen",
+    "language": "Sprache",
+    "others": "Was du sonst noch machen kannst",
+    "newTab": "öffnet in neuem Tab"
+  },
+  "nav": { "escuela": "Schule", "actividades": "Aktivitäten", "grupos": "Gruppen", "viento": "Wind", "contacto": "Kontakt" },
+  "units": {
+    "h": "1 Stunde",
+    "half": "halber Tag",
+    "day": "1 Tag",
+    "person12": "pro Person, 12 Min.",
+    "soloH": "Einzelstunde, 1 Stunde",
+    "pack3H": "pro Person und Stunde, Dreiergruppe",
+    "pull12": "Fahrt von 12 Min.",
+    "micro": "Minikurs Wasserstart"
+  },
+  "facts": { "price": "Preis", "where": "Ort", "capacity": "Plätze", "level": "Niveau", "levelAll": "Ohne Vorkenntnisse", "levelKnow": "Mit Vorkenntnissen", "schedule": "Öffnungszeiten" },
+  "schedule": {
+    "title": "Öffnungszeiten im Sommer",
+    "week": "Montag bis Freitag, 10 bis 14 Uhr",
+    "weekend": "Samstag und Sonntag, 11 bis 14 Uhr und 16 bis 19 Uhr",
+    "winter": "Im restlichen Jahr Kurse nach Vereinbarung."
+  },
+  "places": {
+    "playa": { "name": "Playa Larga", "address": "Ctra. N-340, km 1168, neben dem Camping Las Palmeras, Tarragona", "text": "Die Basis der Schule. Hier finden die Kurse für Windsurfen und Wingfoilen statt, und hier leihst du Kajaks, SUP-Boards und Windsurfmaterial." },
+    "puerto": { "name": "Sporthafen Tarragona", "address": "Moll de Costa, Liegeplatz 3, Tarragona", "text": "Von hier startet das Motorboot mit allem, was es zieht: Bananenboot, Wasserski, Wakeboard und Foil-Training, dazu die Bootsfahrten." },
+    "ambas": { "name": "Playa Larga und Sporthafen" }
+  },
+  "home": {
+    "seoTitle": "Windsurf Tarragona: Wassersportschule am Strand Playa Larga",
+    "seoDesc": "Kurse für Windsurfen, Wingfoilen und Wasserski, Bananenboot, Kajak, SUP und Bootsfahrten am Strand Playa Larga und im Sporthafen von Tarragona. Seit 2004.",
+    "h1": "Windsurfschule und Wassersport in Tarragona",
+    "lead": "Kurse, Verleih und Gruppenausflüge an der Playa Larga und im Sporthafen. Seit 2004 auf dem Wasser.",
+    "ctaPlan": "Plane deinen Tag",
+    "ctaActivities": "Aktivitäten ansehen",
+    "sceneAlt": "3D-Szene: eine Person beim Windsurfen mit gelbem Segel vor der Küste von Tarragona",
+    "schoolTitle": "Lerne mit Lehrer an der Playa Larga",
+    "schoolText": "Drei Sportarten, von der ersten Stunde an. Du beginnst im Sand, übst die Griffe an Land und gehst ins Wasser, wenn deine Hände wissen, was sie tun.",
+    "activitiesTitle": "Raus aufs Wasser, ganz ohne Kurs",
+    "activitiesText": "Bananenboot, Kajaks, Boards und Motorboot. Aussuchen, per WhatsApp buchen und in Badesachen vorbeikommen.",
+    "groupsTitle": "Bis zu 50 Personen gleichzeitig auf dem Wasser",
+    "groupsText": "Schulen, Firmen, Freunde und Junggesellenabschiede. Wir bauen mehrere Stationen auf, und die Gruppen wechseln zwischen Wasser und Strand.",
+    "groupsCta": "Angebote für Gruppen",
+    "reviewsTitle": "Was Gäste erzählen",
+    "reviewsLink": "Bewertungen auf Google lesen",
+    "placesTitle": "Zwei Startpunkte in Tarragona",
+    "faqTitle": "Bevor du kommst",
+    "planTitle": "Plane deinen Tag auf dem Wasser"
+  },
+  "wind": {
+    "label": "Ändere den Wind",
+    "now": "Jetzt an der Playa Larga",
+    "forecast": "Vorhersage",
+    "knots": "Knoten",
+    "from": "aus",
+    "reset": "Zurück zum echten Wind",
+    "pause": "Animation anhalten",
+    "play": "Animation fortsetzen",
+    "dirs": { "N": "Nord", "NE": "Nordost", "E": "Ost", "SE": "Südost", "S": "Süd", "SW": "Südwest", "W": "West", "NW": "Nordwest" },
+    "b0": "Ruhige See: Kajak, SUP und Bananenboot.",
+    "b1": "Leichte Brise: ein guter Tag für deine erste Windsurfstunde.",
+    "b2": "Segelwind: Windsurfen und Wingfoilen.",
+    "b3": "Starker Wind: für alle, die schon gleiten.",
+    "b4": "Zu viel Wind: Heute schauen wir vom Strand aus zu."
+  },
+  "windPage": {
+    "seoTitle": "Windvorhersage für Playa Larga, Tarragona",
+    "seoDesc": "Stündliche Windvorhersage für die Playa Larga und den Sporthafen von Tarragona, mit den Winden der Gegend erklärt: Garbí, Mestral und Llevant.",
+    "h1": "Wind an der Playa Larga und im Hafen von Tarragona",
+    "lead": "Stündliche Vorhersage für beide Startpunkte. Ob es aufs Wasser geht, entscheidet immer das Team am Strand.",
+    "gusts": "Böen",
+    "temp": "Luft",
+    "hour": "Uhrzeit",
+    "speed": "Wind",
+    "direction": "Richtung",
+    "source": "Daten von MET Norway, Lizenz CC BY 4.0. Alle 30 Minuten aktualisiert.",
+    "unavailable": "Die Vorhersage ist gerade nicht abrufbar. Schreib uns per WhatsApp, dann sagen wir dir, wie das Meer aussieht.",
+    "guideTitle": "Die Winde an dieser Küste",
+    "guide": [
+      { "name": "Garbí", "dir": "Südwest", "text": "Die Brise der Sommernachmittage. Sie kommt vom Meer, legt gegen Mittag zu und lässt meist zum Abend hin nach." },
+      { "name": "Mestral", "dir": "Nordwest", "text": "Trocken und böig. Er weht vom Land aufs Meer und treibt dich vom Ufer weg, also kein Wind für Anfänger." },
+      { "name": "Llevant", "dir": "Ost", "text": "Er bringt Wellen. Nach ein paar Tagen bleibt das Meer aufgewühlt, auch wenn der Wind schon nachgelassen hat." }
+    ]
+  },
+  "school": {
+    "seoTitle": "Kurse für Windsurfen, Wingfoilen und Wasserski in Tarragona",
+    "seoDesc": "Wassersportschule an der Playa Larga, Tarragona. Windsurfkurse ab 50 € pro Person und Stunde in der Dreiergruppe, Wingfoil in drei Phasen, Wasserski und Wakeboard.",
+    "h1": "Kurse für Windsurfen, Wingfoilen und Wasserski",
+    "lead": "Unterricht mit Lehrer an der Playa Larga und im Sporthafen von Tarragona, zum Einsteigen oder Besserwerden."
+  },
+  "activitiesPage": {
+    "seoTitle": "Wassersport in Tarragona: Bananenboot, Kajak, SUP und Bootsfahrt",
+    "seoDesc": "Bananenboot für 20 € pro Person, Kajak und SUP ab 25 € pro Stunde, Big SUP und Bootsfahrten mit Skipper in Tarragona. Preise und Buchung.",
+    "h1": "Wasseraktivitäten und Verleih in Tarragona",
+    "lead": "Alles, was du ohne Kurs machen kannst, mit Preis und Startpunkt.",
+    "filterAll": "Alle",
+    "filterLabel": "Nach Startpunkt filtern"
+  },
+  "items": {
+    "windsurf": {
+      "name": "Windsurfen",
+      "seoTitle": "Windsurfkurs in Tarragona, Strand Playa Larga",
+      "seoDesc": "Windsurfkurs an der Playa Larga, Tarragona: 90 € pro Stunde einzeln oder 50 € pro Person in der Dreiergruppe. Für Anfänger und Fortgeschrittene.",
+      "h1": "Windsurfkurs an der Playa Larga",
+      "short": "Ein Board, ein Segel und der Wind. Du beginnst stehend im Sand und segelst am Ende der Stunde.",
+      "body": ["Der erste Teil findet an Land statt: wie man das Segel aufholt, wo die Füße stehen und was zu tun ist, wenn der Wind zulegt. Danach geht es mit einem breiten, stabilen Board und einem kleinen Segel ins Wasser.", "Du kannst allein kommen oder zu dritt und euch die Kosten teilen. Wenn du schon surfst, geht es um das, woran du arbeiten willst: Wende, Halse oder das erste Gleiten."],
+      "tips": ["Bring Badesachen, Handtuch und Sonnencreme mit.", "Buche im Voraus: Der Tag richtet sich nach dem Wind.", "Außerhalb des Sommers unterrichten wir nach Vereinbarung."],
+      "alt": "Zwei Windsurfer gleiten mit geneigtem Segel durch die Wellen"
+    },
+    "wing-foil": {
+      "name": "Wingfoilen",
+      "seoTitle": "Wingfoil-Kurs in Tarragona in drei Phasen",
+      "seoDesc": "Wingfoilen lernen in Tarragona in drei Phasen: Wing und großes Board an der Playa Larga, Foil hinter dem Boot im Hafen und zum Schluss beides zusammen.",
+      "h1": "Wingfoil-Kurs in drei Phasen",
+      "short": "Ein Wing in den Händen und ein Foil unter dem Board. Mit genug Tempo hebt das Board ab und berührt das Wasser nicht mehr.",
+      "body": ["Wir teilen das Lernen in drei Phasen auf, damit du nicht alles an einem Tag schaffen musst. Zuerst der Wing, dann das Fliegen und am Ende beides zusammen.", "Die Foil-Phase findet hinter dem Motorboot ab dem Sporthafen statt. Ohne Wing in den Händen kümmerst du dich nur um das Gleichgewicht."],
+      "tips": ["Erfahrung mit Windsurfen oder SUP hilft, ist aber keine Voraussetzung.", "Der Preis hängt von der Phase ab: Frag uns.", "Schreib uns dein Niveau per WhatsApp, und wir sagen dir, mit welcher Phase du beginnst."],
+      "alt": "Person fliegt mit einem Foilboard und einem rot-weißen Wing über dem Wasser"
+    },
+    "esqui-wake": {
+      "name": "Wasserski und Wakeboard",
+      "seoTitle": "Wasserski und Wakeboard in Tarragona, ab Hafen",
+      "seoDesc": "Wasserski und Wakeboard im Sporthafen von Tarragona. Fahrten von 12 Minuten für 75 € und Minikurs Wasserstart für 150 €.",
+      "h1": "Wasserski und Wakeboard im Hafen von Tarragona",
+      "short": "Das Boot zieht, du stehst auf. Auf Ski oder Board, in Fahrten von 12 Minuten.",
+      "body": ["Schwierig ist vor allem der Start aus dem Wasser. Beim ersten Mal geht es im Minikurs nur darum: Haltung, gestreckte Arme und das Boot die Arbeit machen lassen.", "Wenn du es schon kannst, buchst du Fahrten von 12 Minuten und wählst Wasserski oder Wakeboard."],
+      "tips": ["Zwölf Minuten am Stück sind anstrengender, als es klingt.", "Start ist am Moll de Costa, Liegeplatz 3.", "Der Preis gilt pro Fahrt, nicht pro Person an Bord."],
+      "alt": "Rot-weißes Motorboot der Schule mit dem Skipper an Bord"
+    },
+    "banana-boat": {
+      "name": "Bananenboot",
+      "seoTitle": "Bananenboot in Tarragona: 20 € pro Person",
+      "seoDesc": "Bananenboot ab dem Sporthafen von Tarragona. 12 Minuten für 20 € pro Person, bis zu 10 Personen pro Fahrt. Buchung per WhatsApp.",
+      "h1": "Bananenboot fahren in Tarragona",
+      "short": "Zehn Plätze, ein Motorboot und zwölf Minuten am Haltegriff. In irgendeiner Kurve landet meist jemand im Wasser.",
+      "body": ["Ihr sitzt hintereinander, das Boot gibt Gas, und den Rest erledigen die Kurven. Schwimmweste und Helm tragt ihr während der ganzen Fahrt.", "Freundesgruppen und Junggesellenabschiede fragen am häufigsten danach. Seid ihr mehr als zehn, fahren wir mehrmals hintereinander."],
+      "tips": ["Lass Handy und Brille an Land.", "Mit Kindern? Frag vorher nach dem Mindestalter.", "Im Juli und August ein paar Tage im Voraus buchen."],
+      "alt": "Gruppe mit Helm und Schwimmweste auf einem gelben Bananenboot hinter dem Motorboot"
+    },
+    "kayak": {
+      "name": "Kajak",
+      "seoTitle": "Kajakverleih in Tarragona, Strand Playa Larga",
+      "seoDesc": "Kajakverleih an der Playa Larga, Tarragona: 25 € pro Stunde, 70 € halber Tag, 100 € ganzer Tag. Kajaks für bis zu 4 Personen.",
+      "h1": "Kajakverleih an der Playa Larga",
+      "short": "Du startest direkt vom Sand und paddelst in deinem Tempo, mit Strand und Pinien an der Seite.",
+      "body": ["Mit dem Kajak siehst du diese Küste am ruhigsten vom Wasser aus. Manche Modelle haben bis zu vier Plätze, da passt eine Familie hinein.", "Vor dem Start erklären wir dir, wie man paddelt, wie weit du fahren solltest und worauf du beim Wind achten musst, damit der Rückweg nicht schwerfällt."],
+      "tips": ["Morgens ist das Meer meist glatter.", "Nimm Wasser, Mütze und Sonnencreme mit.", "Für eine längere Tour lohnt sich der halbe Tag."],
+      "alt": "Zwei Personen paddeln in einem gelben Kajak nahe der Küste"
+    },
+    "alquiler-windsurf": {
+      "name": "Windsurfverleih",
+      "seoTitle": "Windsurfmaterial leihen in Tarragona",
+      "seoDesc": "Board und Segel zum Windsurfen leihen an der Playa Larga, Tarragona, für 25 € pro Stunde. Material passend zu Niveau und Wind.",
+      "h1": "Windsurfmaterial leihen",
+      "short": "Board und Segel passend zu deinem Gewicht, deinem Niveau und dem Wind des Tages.",
+      "body": ["Sag uns, wie viel du wiegst und was du bisher gefahren bist, und wir bauen dir das passende Material für den Wind des Tages auf.", "Wenn du noch nicht surfen kannst, beginne mit einer Stunde: So lernst du schneller und fällst seltener ins Wasser."],
+      "tips": ["Für alle, die schon wenden und zum Strand zurückfahren können.", "Schau dir die Vorhersage auf der Windseite an.", "Sag per WhatsApp Bescheid, dann steht das Material bereit."],
+      "alt": "Windsurfer mit grün-gelbem Segel gleitet an einer Boje vorbei"
+    },
+    "alquiler-surf": {
+      "name": "SUP und Surfen",
+      "seoTitle": "SUP- und Surfboardverleih in Tarragona",
+      "seoDesc": "Verleih von SUP- und Surfboards an der Playa Larga, Tarragona: 25 € pro Stunde, 70 € halber Tag, 100 € ganzer Tag.",
+      "h1": "SUP- und Surfboards leihen",
+      "short": "Bei glattem Meer das SUP. Wenn Wellen kommen, das Surfboard.",
+      "body": ["Stand-up-Paddling lernt man in zehn Minuten: Du beginnst auf den Knien, findest dein Gleichgewicht und stehst auf.", "An Wellentagen haben wir auch Surfboards und Bodyboards. Wir sagen dir, was zum Meer des Tages passt."],
+      "tips": ["Früh am Morgen gibt es weniger Wind und weniger Leute.", "Trage immer die Leine, die Board und Knöchel verbindet.", "Noch nie probiert? Wir zeigen dir die Grundlagen am Ufer."],
+      "alt": "Mann paddelt stehend auf einem SUP-Board vor der Playa Larga"
+    },
+    "paseos-barco": {
+      "name": "Bootsfahrten",
+      "seoTitle": "Bootsfahrten mit Skipper in Tarragona",
+      "seoDesc": "Motorbootfahrt mit Skipper ab dem Sporthafen von Tarragona: 200 € pro Stunde für bis zu 6 Personen. Kein Bootsführerschein nötig.",
+      "h1": "Bootsfahrten mit Skipper",
+      "short": "Ein Motorboot mit Skipper nur für euch, bis zu sechs Personen.",
+      "body": ["Ihr legt am Moll de Costa ab und fahrt die Küste von Tarragona entlang. Der Skipper steuert, ihr braucht keinen Führerschein.", "Der Preis gilt für das Boot, nicht pro Person. Zu sechst sind das etwas mehr als 33 € pro Kopf und Stunde."],
+      "tips": ["Die Route wird am selben Tag je nach Wind festgelegt.", "Nimm ein Handtuch und einen Pullover mit: In Fahrt wird es frisch.", "Lässt sich mit Wasserski oder Wakeboard kombinieren."],
+      "alt": "Rot-weißes Motorboot vor Anker mit stehendem Skipper"
+    },
+    "big-paddle-surf": {
+      "name": "Big SUP",
+      "seoTitle": "Big SUP für Gruppen in Tarragona",
+      "seoDesc": "Riesiges SUP-Board für bis zu 12 Personen an der Playa Larga, Tarragona. 100 € pro Stunde und Board, auch kleiner für bis zu 5 Personen.",
+      "h1": "Big SUP für Gruppen",
+      "short": "Ein riesiges Board für zwölf. Entweder ihr paddelt gemeinsam, oder es bewegt sich nichts.",
+      "body": ["Alle steigen auf, wir verteilen die Paddel, und zuerst müsst ihr euch einigen. Danach kommen die Rennen und die Rempeleien.", "Es gibt ein Board für bis zu zwölf Personen und ein kleineres für bis zu fünf. Der Preis gilt pro Board."],
+      "tips": ["Zu zwölft sind es weniger als 9 € pro Person.", "Eine gute Wahl für Junggesellenabschiede und Firmenteams.", "Findet bei ruhigem Meer statt."],
+      "alt": "Gruppe paddelt kniend auf einem riesigen SUP-Board"
+    }
+  },
+  "phases": {
+    "title": "Die drei Phasen",
+    "items": [
+      { "title": "Wing und großes Board", "text": "Du lernst, den Wing auf einem breiten Board ohne Foil zu steuern.", "place": "Playa Larga" },
+      { "title": "Foil hinter dem Boot", "text": "Das Boot zieht dich, und du übst das Fliegen ohne Wing.", "place": "Sporthafen" },
+      { "title": "Wing und Foil", "text": "Du verbindest beides und fliegst mit dem Wind.", "place": "Playa Larga" }
+    ]
+  },
+  "gear": {
+    "title": "Das Material, Teil für Teil",
+    "text": "Dreh das Rigg und tippe auf die Teile. Diese Wörter hörst du in der ersten Stunde.",
+    "hint": "Zum Drehen ziehen",
+    "parts": {
+      "sail": { "name": "Segel", "text": "Fängt den Wind. Zum Lernen nimmt man kleine Größen, die wenig wiegen." },
+      "mast": { "name": "Mast", "text": "Hält das Segel und lässt sich am Fuß in alle Richtungen neigen. Durch das Neigen steuerst du." },
+      "boom": { "name": "Gabelbaum", "text": "Der Bogen, an dem du dich festhältst. Heranziehen gibt Kraft, Öffnen nimmt sie weg." },
+      "board": { "name": "Board", "text": "Je breiter, desto stabiler. Am ersten Tag bekommst du eines der großen." },
+      "fin": { "name": "Finne", "text": "Sitzt hinten an der Unterseite. Sie verhindert, dass das Board seitlich wegrutscht." }
+    }
+  },
+  "groups": {
+    "seoTitle": "Wassersport für Gruppen, Schulen und Firmen in Tarragona",
+    "seoDesc": "Schulausflüge, Teambuilding, Junggesellenabschiede und Freundesgruppen in Tarragona. Bis zu 50 Personen gleichzeitig auf dem Wasser, über 100 im Wechsel.",
+    "h1": "Wasseraktivitäten für Gruppen in Tarragona",
+    "lead": "Sag uns, wie viele ihr seid, an welchem Tag und wie lange ihr Zeit habt. Du bekommst einen Plan mit Uhrzeiten und Angebot.",
+    "cta": "Angebot anfordern",
+    "photoAlt": "Schulgruppe in blauen T-Shirts winkt am Sandstrand Playa Larga",
+    "items": {
+      "colegios": { "title": "Schulen", "text": "Mehrere Stationen laufen gleichzeitig, und jede Gruppe wechselt weiter, damit niemand warten muss. So laufen unsere Ausflüge zum Schuljahresende ab.", "fact": "Bis zu 50 Schüler gleichzeitig auf dem Wasser und über 100 im Wechsel zwischen Wasser und Strand." },
+      "team-building": { "title": "Firmen", "text": "Teamaktivitäten auf dem Meer wie Big SUP, Kajak oder Bananenboot. Das Programm richtet sich nach der Zeit, die ihr habt.", "fact": "Für Firmen jeder Größe und für jedes Niveau." },
+      "amigos": { "title": "Freunde", "text": "Ihr sucht zwei oder drei Aktivitäten aus, und wir legen sie so, dass ihr den Vormittag oder Nachmittag auf dem Wasser verbringt.", "fact": "Wer Strand und Hafen kombiniert, plant die Fahrt zwischen beiden Orten ein." },
+      "despedidas": { "title": "Junggesellenabschiede", "text": "Bananenboot, Big SUP oder ein Motorboot nur für euch. Was danach die Nacht bringt, ist eure Sache.", "fact": "Das Motorboot fasst bis zu 6 Personen, das Bananenboot 10, das Big SUP 12." }
+    }
+  },
+  "reviews": {
+    "translated": "Aus dem Spanischen übersetzt. Die Originale stehen auf Google.",
+    "more": "Ganz lesen",
+    "less": "Weniger anzeigen",
+    "items": [
+      { "name": "Anna López", "text": "Wir waren eine Schulgruppe von 40 Personen, 16 davon aus Frankreich. Die Betreuung vor der Aktivität war wunderbar, 100 % Vertrauen. Die Aktivität war spektakulär, sehr guter Umgang, sehr gute Profis und richtig lustig! Ich empfehle es zu 100 %" },
+      { "name": "Olivia Pereda", "text": "Wir haben mit ihnen als Familie mit den Kindern mehrere Aktivitäten gemacht: Bananenboot und SUP, und es war genial! Sehr gut organisiert, die Erklärungen, alles! Die Jungs sind total nett!!! Jose ist der Hammer!! Glückwunsch zu eurem Team!! Wir kommen wieder!!!!" },
+      { "name": "artoleta", "text": "Wir haben einen fantastischen Vormittag beim Foilen mit dem Motorboot verbracht, die Lehrer sehr professionell und immer sehr aufmerksam, damit wir alle so viel wie möglich lernen, sehr zu empfehlen!" },
+      { "name": "Gloria González", "text": "Ausgezeichnetes Team. Ich habe sie über Google gefunden, eine Nachricht geschickt, und Eneko hat geantwortet, sehr freundlich, hat mir alles super erklärt und uns empfohlen, wo wir parken können. Vor Ort trafen wir auf ein tolles Team, das uns super behandelt hat. Wir hatten richtig viel Spaß, ich empfehle das Big Paddle sehr, so wie Eneko es mir empfohlen hat, es war genial. Wir hatten das Glück, Eneko auf dem Meer zu treffen, und er hat ein super Video gedreht, das uns in Erinnerung bleibt. Dank ihnen ein Junggesellinnenabschied vom Feinsten. Danke, Jungs, wir kommen gern wieder." }
+    ]
+  },
+  "faq": [
+    { "q": "Brauche ich Vorkenntnisse?", "a": "Nicht für Bananenboot, Kajak, SUP und die erste Windsurfstunde. Wenn du Windsurfmaterial auf eigene Faust leihen willst, solltest du schon surfen und zum Strand zurückkommen können." },
+    { "q": "Wo startet welche Aktivität?", "a": "Windsurfen, Kajak, SUP und Big SUP starten an der Playa Larga, neben dem Camping Las Palmeras. Bananenboot, Wasserski, Wakeboard und Bootsfahrten starten am Moll de Costa im Hafen von Tarragona. Wingfoilen nutzt beide Orte." },
+    { "q": "Was kostet eine Windsurfstunde?", "a": "Eine Einzelstunde kostet 90 €. In einer Dreiergruppe sind es 50 € pro Person und Stunde." },
+    { "q": "Was passiert, wenn kein Wind weht?", "a": "Schreib uns am Vortag, dann schauen wir gemeinsam auf die Vorhersage. Bei ruhigem Meer gehen Kajak, SUP, Bananenboot und Big SUP." },
+    { "q": "Habt ihr im Winter geöffnet?", "a": "Feste Öffnungszeiten gibt es im Sommer. Im restlichen Jahr geben wir Kurse nach Vereinbarung per WhatsApp oder Telefon." },
+    { "q": "Wie buche ich?", "a": "Per WhatsApp oder Telefon unter +34 609 874 869. Auf der Website stellst du die Nachricht mit Aktivität, Tag und Personenzahl zusammen. Online wird nichts bezahlt." }
+  ],
+  "planner": {
+    "what": "Aktivität",
+    "when": "Tag",
+    "people": "Personen",
+    "note": "Was wir wissen sollten",
+    "notePh": "Niveau, Alter, passende Uhrzeit",
+    "less": "Eine Person weniger",
+    "more": "Eine Person mehr",
+    "estimate": "Ungefährer Preis",
+    "rates": "Preise",
+    "message": "Diese Nachricht bekommen wir",
+    "send": "Per WhatsApp senden",
+    "email": "Per E-Mail senden",
+    "privacy": "Die Website speichert diese Angaben nicht. Sie bereitet nur die Nachricht vor.",
+    "hello": "Hallo, ich möchte buchen",
+    "dayPending": "Tag noch offen",
+    "one": "1 Person",
+    "many": "{n} Personen",
+    "group": "Gruppenaktivität"
+  },
+  "contact": {
+    "seoTitle": "Kontakt und Anfahrt: Windsurf Tarragona",
+    "seoDesc": "Buchung per WhatsApp oder Telefon unter +34 609 874 869. Anfahrt zur Basis an der Playa Larga und zum Liegeplatz am Moll de Costa, Tarragona, und Öffnungszeiten.",
+    "h1": "Kontakt und Anfahrt",
+    "lead": "Am schnellsten geht es per WhatsApp. Wenn du lieber sprichst, ruf während der Öffnungszeiten an.",
+    "arriveTitle": "Anfahrt",
+    "parking": "Zur Playa Larga: Der Parkplatz liegt etwa 10 Gehminuten von der Basis entfernt.",
+    "parkingLink": "Parkplatz in Google Maps ansehen"
+  },
+  "footer": {
+    "since": "In Tarragona seit 2004",
+    "follow": "Folge uns",
+    "legal": "Impressum",
+    "privacy": "Datenschutz",
+    "cookies": "Cookies",
+    "design": "Webdesign"
+  },
+  "notFound": { "title": "Diese Seite hat der Wind mitgenommen", "text": "Die Adresse gibt es nicht oder sie hat sich geändert. Von hier aus geht es weiter:" }
+}

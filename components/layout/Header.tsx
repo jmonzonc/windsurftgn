@@ -1,0 +1,191 @@
+"use client";
+
+import Image from "next/image";
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { useEffect, useRef, useState } from "react";
+import type { Dictionary } from "@/lib/dictionary";
+import { ACTIVITIES, CATALOG, COURSES, itemPath, type Slug } from "@/lib/catalog";
+import { localeNames, locales, type Locale } from "@/lib/i18n";
+import { SITE } from "@/lib/site";
+import { Icon, WhatsAppIcon } from "@/components/ui/Icon";
+import { PriceTag } from "@/components/ui/Price";
+import { LanguageSwitch, useLocalePath } from "./LanguageSwitch";
+
+type Props = {
+  locale: Locale;
+  nav: Dictionary["nav"];
+  common: Dictionary["common"];
+  names: Record<Slug, string>;
+};
+
+const PANELS = { escuela: COURSES, actividades: ACTIVITIES } as const;
+type PanelKey = keyof typeof PANELS;
+
+export function Header({ locale, nav, common, names }: Props) {
+  const pathname = usePathname() ?? "";
+  const home = pathname === `/${locale}`;
+  const [solid, setSolid] = useState(false);
+  const [panel, setPanel] = useState<PanelKey | null>(null);
+  const [preview, setPreview] = useState<Slug>("windsurf");
+  const [menu, setMenu] = useState(false);
+  const timer = useRef<number | undefined>(undefined);
+  const burger = useRef<HTMLButtonElement>(null);
+  const sheet = useRef<HTMLDivElement>(null);
+  const to = useLocalePath(locale);
+
+  useEffect(() => {
+    const onScroll = () => setSolid(window.scrollY > 24);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
+  useEffect(() => {
+    setPanel(null);
+    setMenu(false);
+  }, [pathname]);
+
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        setPanel(null);
+        if (menu) {
+          setMenu(false);
+          burger.current?.focus();
+        }
+      }
+      if (e.key === "Tab" && menu && sheet.current) {
+        const f = [burger.current!, ...sheet.current.querySelectorAll<HTMLElement>("a,button")];
+        const i = f.indexOf(document.activeElement as HTMLElement);
+        if (e.shiftKey && i <= 0) {
+          e.preventDefault();
+          f[f.length - 1].focus();
+        } else if (!e.shiftKey && i === f.length - 1) {
+          e.preventDefault();
+          f[0].focus();
+        }
+      }
+    };
+    document.addEventListener("keydown", onKey);
+    document.body.style.overflow = menu ? "hidden" : "";
+    return () => {
+      document.removeEventListener("keydown", onKey);
+      document.body.style.overflow = "";
+    };
+  }, [menu]);
+
+  const show = (key: PanelKey) => {
+    window.clearTimeout(timer.current);
+    setPanel(key);
+    setPreview(PANELS[key][0]);
+  };
+  const hide = () => {
+    timer.current = window.setTimeout(() => setPanel(null), 160);
+  };
+  const active = (key: string) => pathname.startsWith(`/${locale}/${key}`);
+  const filled = solid || panel || !home;
+
+  const links = ["escuela", "actividades", "grupos", "viento", "contacto"] as const;
+
+  return (
+    <header className="fixed inset-x-0 top-0 z-50" onMouseLeave={hide}>
+      <div className={`transition-[background-color,box-shadow] duration-500 ease-racha ${menu ? "bg-petroli" : filled ? "bg-white shadow-[0_1px_0_rgb(6_47_69/.1)]" : "bg-transparent"}`}>
+        <div className="marco flex h-[72px] items-center justify-between gap-6">
+          <Link href={`/${locale}`} className="relative block shrink-0" aria-label={`${SITE.name}, ${common.home}`}>
+            <Image src={`/marca/logo-horizontal-${menu ? "negativo" : "color"}.svg`} alt="" width={234} height={31} priority unoptimized className="h-[27px] w-auto sm:h-[31px]" />
+          </Link>
+
+          <nav aria-label={common.menu} className="hidden items-center gap-1 xl:flex">
+            {links.map((key) =>
+              key in PANELS ? (
+                <div key={key} className="flex items-center" onMouseEnter={() => show(key as PanelKey)}>
+                  <Link href={`/${locale}/${key}`} aria-current={active(key) ? "page" : undefined} className="nav-item flex min-h-[44px] items-center pl-4 font-medium no-underline">
+                    <span className={`escora ${panel === key || active(key) ? "escora-activa" : ""}`}>{nav[key]}</span>
+                  </Link>
+                  <button type="button" aria-expanded={panel === key} aria-controls="panel-nav" aria-label={`${nav[key]}: ${common.menu}`} onClick={() => (panel === key ? setPanel(null) : show(key as PanelKey))} className="flex h-11 w-8 items-center justify-center">
+                    <Icon name="chevron" className={`h-4 w-4 transition-transform duration-300 ease-racha ${panel === key ? "rotate-180" : ""}`} />
+                  </button>
+                </div>
+              ) : (
+                <Link key={key} href={`/${locale}/${key}`} onMouseEnter={hide} aria-current={active(key) ? "page" : undefined} className="flex min-h-[44px] items-center px-4 font-medium no-underline">
+                  <span className={`escora ${active(key) ? "escora-activa" : ""}`}>{nav[key]}</span>
+                </Link>
+              )
+            )}
+          </nav>
+
+          <div className="flex items-center gap-2">
+            <div className="hidden xl:block">
+              <LanguageSwitch locale={locale} label={common.language} />
+            </div>
+            <Link href={`/${locale}/contacto#reserva`} className="boton boton-carpa hidden min-h-[44px] px-6 py-2 sm:inline-flex">
+              {common.book}
+            </Link>
+            <button ref={burger} type="button" aria-expanded={menu} aria-controls="menu-movil" aria-label={menu ? common.close : common.menu} onClick={() => setMenu(!menu)} className={`flex h-12 w-12 items-center justify-center rounded-full xl:hidden ${menu ? "text-white" : ""}`}>
+              <Icon name={menu ? "close" : "menu"} className="h-7 w-7" />
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div id="panel-nav" onMouseEnter={() => window.clearTimeout(timer.current)} className={`absolute inset-x-0 top-full hidden bg-white shadow-[0_30px_60px_-30px_rgb(6_47_69/.4)] transition-[clip-path,visibility] duration-500 ease-racha xl:block ${panel ? "visible [clip-path:inset(0_0_-80px_0)]" : "invisible [clip-path:inset(0_0_100%_0)]"}`}>
+        {panel && (
+          <div className="marco grid grid-cols-[1fr_minmax(0,420px)] gap-12 pb-10 pt-6">
+            <ul className={`grid content-start gap-x-10 ${panel === "actividades" ? "grid-cols-2" : ""}`}>
+              {PANELS[panel].map((slug) => (
+                <li key={slug}>
+                  <Link href={`/${locale}${itemPath(slug)}`} onMouseEnter={() => setPreview(slug)} onFocus={() => setPreview(slug)} className="flex items-baseline justify-between gap-4 border-b border-petroli/15 py-4 no-underline">
+                    <span className="escora text-xl font-bold tracking-tight">{names[slug]}</span>
+                    <span className="whitespace-nowrap tabular-nums text-tinta-2">
+                      <PriceTag slug={slug} dict={{ common }} locale={locale} />
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+            <div className="relative aspect-[16/10] overflow-hidden rounded-2xl bg-escuma">
+              {PANELS[panel].map((slug) => (
+                <Image key={slug} src={CATALOG[slug].photo.src} alt="" fill sizes="420px" className={`object-cover transition-[opacity,scale] duration-500 ease-racha ${slug === preview ? "scale-100 opacity-100" : "scale-105 opacity-0"}`} style={{ objectPosition: CATALOG[slug].photo.focus }} />
+              ))}
+            </div>
+          </div>
+        )}
+      </div>
+
+      <div id="menu-movil" ref={sheet} data-lenis-prevent className={`sobre-oscuro fixed inset-0 top-[72px] overflow-y-auto overscroll-contain bg-petroli text-white transition-[clip-path,visibility] duration-500 ease-racha xl:hidden ${menu ? "visible [clip-path:inset(0)]" : "invisible [clip-path:inset(0_0_100%_0)]"}`}>
+        <div className="marco flex min-h-full flex-col pb-8 pt-4">
+          <ul>
+            {links.map((key, i) => (
+              <li key={key} className="border-b border-white/15">
+                <Link href={`/${locale}/${key}`} onClick={() => setMenu(false)} className="flex items-center justify-between py-4 text-[2rem] font-extrabold tracking-tight no-underline transition-transform duration-700 ease-racha" style={{ transform: menu ? "none" : "translateX(-24px)", transitionDelay: menu ? `${i * 40}ms` : "0ms" }}>
+                  {nav[key]}
+                  <Icon name="arrow" className="h-6 w-6 text-celeste" />
+                </Link>
+              </li>
+            ))}
+          </ul>
+          <ul className="mt-6 grid grid-cols-3 gap-2" aria-label={common.language}>
+            {locales.map((l) => (
+              <li key={l}>
+                <Link href={to(l)} hrefLang={l} lang={l} prefetch={false} onClick={() => setMenu(false)} aria-current={l === locale ? "true" : undefined} className={`flex min-h-[44px] items-center justify-center rounded-full border text-[0.95rem] no-underline ${l === locale ? "border-carpa bg-carpa font-semibold text-petroli" : "border-white/35"}`}>
+                  {localeNames[l]}
+                </Link>
+              </li>
+            ))}
+          </ul>
+          <div className="mt-auto grid gap-3 pt-8">
+            <a href={SITE.whatsapp} target="_blank" rel="noreferrer" className="boton boton-carpa">
+              <WhatsAppIcon />
+              {common.bookWhatsapp}
+            </a>
+            <a href={SITE.phoneHref} className="boton boton-linea">
+              <Icon name="phone" />
+              {SITE.phone}
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+  );
+}

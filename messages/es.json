@@ -1,269 +1,298 @@
 {
-  "meta": {
-    "title": "Windsurf Tarragona · Escuela Náutica & Actividades Acuáticas en Playa Larga",
-    "description": "Escuela náutica y centro de actividades acuáticas en Playa Larga y el Puerto Deportivo de Tarragona. Cursos de windsurf, wing-foil, esquí náutico y wake. Banana boat, kayak, paseos en barco. +20 años en la Costa Dorada.",
-    "ogTitle": "Windsurf Tarragona · Vive el Agua"
+  "common": {
+    "skip": "Saltar al contenido",
+    "book": "Reservar",
+    "bookWhatsapp": "Reservar por WhatsApp",
+    "call": "Llamar",
+    "from": "desde",
+    "onRequest": "Precio a consultar",
+    "perPerson": "por persona",
+    "seeAll": "Ver todas las actividades",
+    "seeSchool": "Ver los cursos",
+    "openMaps": "Abrir en Google Maps",
+    "loadMap": "Cargar el mapa",
+    "mapNote": "Al cargarlo, Google recibe tu IP y puede instalar cookies.",
+    "home": "Inicio",
+    "menu": "Menú",
+    "close": "Cerrar",
+    "language": "Idioma",
+    "others": "También puedes hacer",
+    "newTab": "se abre en otra pestaña"
   },
-  "nav": {
-    "escuela": "Escuela",
-    "actividades": "Actividades",
-    "grupos": "Grupos",
-    "contacto": "Contacto"
+  "nav": { "escuela": "Escuela", "actividades": "Actividades", "grupos": "Grupos", "viento": "Viento", "contacto": "Contacto" },
+  "units": {
+    "h": "1 hora",
+    "half": "medio día",
+    "day": "1 día",
+    "person12": "por persona, 12 min",
+    "soloH": "clase individual, 1 hora",
+    "pack3H": "por persona y hora, grupo de 3",
+    "pull12": "estirada de 12 min",
+    "micro": "microcurso de salida del agua"
   },
-  "locations": {
-    "playa": {
-      "label": "Playa Larga",
-      "address": "Camping Las Palmeras · Ctra. N-340, Km 1168",
-      "sub": "Cursos, alquiler y actividades de playa"
+  "facts": { "price": "Precio", "where": "Dónde", "capacity": "Plazas", "level": "Nivel", "levelAll": "Desde cero", "levelKnow": "Con experiencia previa", "schedule": "Horario" },
+  "schedule": {
+    "title": "Horario de verano",
+    "week": "De lunes a viernes, de 10 a 14 h",
+    "weekend": "Sábados y domingos, de 11 a 14 h y de 16 a 19 h",
+    "winter": "El resto del año, cursos con cita previa."
+  },
+  "places": {
+    "playa": { "name": "Playa Larga", "address": "Ctra. N-340, km 1168, junto al Camping Las Palmeras, Tarragona", "text": "La base de la escuela. Aquí se dan los cursos de windsurf y wing foil y se alquilan kayaks, tablas de paddle surf y material de windsurf." },
+    "puerto": { "name": "Puerto Deportivo de Tarragona", "address": "Moll de Costa, amarre 3, Tarragona", "text": "De aquí salen la lancha y todo lo que va detrás de ella: banana, esquí náutico, wakeboard, training foil y paseos en barco." },
+    "ambas": { "name": "Playa Larga y Puerto Deportivo" }
+  },
+  "home": {
+    "seoTitle": "Windsurf Tarragona: escuela náutica y actividades en Playa Larga",
+    "seoDesc": "Cursos de windsurf, wing foil y esquí náutico, banana boat, kayak, paddle surf y paseos en barco en Playa Larga y el Puerto Deportivo de Tarragona. Desde 2004.",
+    "h1": "Escuela de windsurf y actividades náuticas en Tarragona",
+    "lead": "Cursos, alquiler y salidas en grupo en Playa Larga y el Puerto Deportivo. Llevamos en el agua desde 2004.",
+    "ctaPlan": "Organiza tu día",
+    "ctaActivities": "Ver actividades",
+    "sceneAlt": "Escena en 3D de una persona haciendo windsurf con vela amarilla frente a la costa de Tarragona",
+    "schoolTitle": "Aprende con monitor en Playa Larga",
+    "schoolText": "Tres disciplinas, desde la primera clase. Empiezas en la arena, practicas los gestos en seco y entras al agua cuando ya sabes qué hacer con las manos.",
+    "activitiesTitle": "Un rato en el agua, sin curso previo",
+    "activitiesText": "Banana, kayak, tablas y lancha. Eliges, reservas por WhatsApp y vienes en bañador.",
+    "groupsTitle": "Hasta 50 personas en el agua a la vez",
+    "groupsText": "Colegios, empresas, amigos y despedidas. Montamos varias estaciones y los grupos van rotando entre el agua y la arena.",
+    "groupsCta": "Ver opciones para grupos",
+    "reviewsTitle": "Lo que cuentan quienes han venido",
+    "reviewsLink": "Leer las reseñas en Google",
+    "placesTitle": "Dos puntos de salida en Tarragona",
+    "faqTitle": "Antes de venir",
+    "planTitle": "Organiza tu día en el agua"
+  },
+  "wind": {
+    "label": "Prueba a cambiar el viento",
+    "now": "Ahora en Playa Larga",
+    "forecast": "previsión",
+    "knots": "nudos",
+    "from": "de",
+    "reset": "Volver al viento real",
+    "pause": "Pausar la animación",
+    "play": "Reanudar la animación",
+    "dirs": { "N": "Tramontana", "NE": "Gregal", "E": "Levante", "SE": "Siroco", "S": "Mediodía", "SW": "Garbí", "W": "Poniente", "NW": "Mistral" },
+    "b0": "Mar en calma: kayak, paddle surf y banana.",
+    "b1": "Brisa suave: buen día para tu primera clase de windsurf.",
+    "b2": "Viento para navegar: windsurf y wing foil.",
+    "b3": "Viento fuerte: para quien ya planea.",
+    "b4": "Demasiado viento: hoy miramos el mar desde la arena."
+  },
+  "windPage": {
+    "seoTitle": "Viento y meteo en Playa Larga, Tarragona",
+    "seoDesc": "Previsión de viento por horas en Playa Larga y el Puerto Deportivo de Tarragona, con los vientos de la zona explicados: garbí, mistral y levante.",
+    "h1": "Viento en Playa Larga y el puerto de Tarragona",
+    "lead": "Previsión por horas para los dos puntos de salida. La decisión de entrar al agua la toma siempre el equipo en la playa.",
+    "gusts": "rachas",
+    "temp": "aire",
+    "hour": "Hora",
+    "speed": "Viento",
+    "direction": "Dirección",
+    "source": "Datos de MET Norway, licencia CC BY 4.0. Actualizados cada 30 minutos.",
+    "unavailable": "Ahora mismo no podemos leer la previsión. Escríbenos por WhatsApp y te decimos cómo está el mar.",
+    "guideTitle": "Los vientos de esta costa",
+    "guide": [
+      { "name": "Garbí", "dir": "Suroeste", "text": "La brisa de las tardes de verano. Entra desde el mar, sube a mediodía y suele aflojar al atardecer." },
+      { "name": "Mistral", "dir": "Noroeste", "text": "Seco y racheado. Sopla de tierra hacia el mar, así que aleja de la orilla: no es viento para principiantes." },
+      { "name": "Levante", "dir": "Este", "text": "Llega con ola. Cuando dura varios días deja el mar revuelto aunque el viento ya haya bajado." }
+    ]
+  },
+  "school": {
+    "seoTitle": "Cursos de windsurf, wing foil y esquí náutico en Tarragona",
+    "seoDesc": "Escuela náutica en Playa Larga, Tarragona. Clases de windsurf desde 50 € por persona y hora en grupo de 3, wing foil en tres fases, esquí náutico y wakeboard.",
+    "h1": "Cursos de windsurf, wing foil y esquí náutico",
+    "lead": "Clases con monitor en Playa Larga y el Puerto Deportivo de Tarragona, para empezar o para mejorar lo que ya haces."
+  },
+  "activitiesPage": {
+    "seoTitle": "Actividades acuáticas en Tarragona: banana, kayak, paddle surf y barco",
+    "seoDesc": "Banana boat a 20 € por persona, kayak y paddle surf desde 25 € la hora, big paddle surf y paseos en barco con patrón en Tarragona. Precios y reserva.",
+    "h1": "Actividades acuáticas y alquiler en Tarragona",
+    "lead": "Todo lo que puedes hacer sin curso, con su precio y su punto de salida.",
+    "filterAll": "Todas",
+    "filterLabel": "Filtrar por punto de salida"
+  },
+  "items": {
+    "windsurf": {
+      "name": "Windsurf",
+      "seoTitle": "Curso de windsurf en Tarragona, Playa Larga",
+      "seoDesc": "Clases de windsurf en Playa Larga, Tarragona: 90 € la hora individual o 50 € por persona en grupo de 3. Para empezar de cero o mejorar.",
+      "h1": "Curso de windsurf en Playa Larga",
+      "short": "Una tabla, una vela y el viento. Empiezas de pie en la arena y acabas la clase navegando.",
+      "body": ["La primera parte es en tierra: cómo se levanta la vela, dónde van los pies y qué hacer cuando el viento aprieta. Después entras al agua con una tabla ancha y estable y una vela pequeña.", "Puedes venir solo o montar un grupo de tres y repartir el coste. Si ya navegas, la clase se centra en lo que quieras trabajar: virada, trasluchada o los primeros planeos."],
+      "tips": ["Trae bañador, toalla y crema solar.", "Reserva con antelación: el día se ajusta al viento.", "Fuera del verano damos clases con cita previa."],
+      "alt": "Dos windsurfistas planeando entre olas con la vela inclinada"
     },
-    "puerto": {
-      "label": "Puerto Deportivo de Tarragona",
-      "address": "Moll de Costa, amarre 3",
-      "sub": "Banana · Esquí/Wake · Training-foil · Paseos en lancha"
+    "wing-foil": {
+      "name": "Wing foil",
+      "seoTitle": "Curso de wing foil en Tarragona en tres fases",
+      "seoDesc": "Aprende wing foil en Tarragona en tres fases: ala y tabla grande en Playa Larga, foil con lancha en el puerto y, al final, todo junto sobre el agua.",
+      "h1": "Curso de wing foil en tres fases",
+      "short": "Un ala en las manos y un foil bajo la tabla. Cuando coge velocidad, la tabla se levanta y deja de tocar el agua.",
+      "body": ["Separamos el aprendizaje en tres fases para que no tengas que aprenderlo todo el mismo día. Primero dominas el ala, luego el vuelo y al final los juntas.", "La fase del foil se hace remolcado por la lancha desde el Puerto Deportivo: sin ala en las manos, solo te ocupas del equilibrio."],
+      "tips": ["Haber hecho windsurf o paddle surf ayuda, pero no es obligatorio.", "El precio depende de la fase: pregúntanos.", "Dinos tu nivel por WhatsApp y te decimos por qué fase empezar."],
+      "alt": "Persona volando sobre el agua con una tabla de foil y un ala roja y blanca"
     },
-    "ambas": {
-      "label": "Playa Larga + Puerto Deportivo"
+    "esqui-wake": {
+      "name": "Esquí náutico y wakeboard",
+      "seoTitle": "Esquí náutico y wakeboard en Tarragona, desde el puerto",
+      "seoDesc": "Esquí náutico y wakeboard en el Puerto Deportivo de Tarragona. Estiradas de 12 minutos por 75 € y microcurso de salida del agua por 150 €.",
+      "h1": "Esquí náutico y wakeboard en el puerto de Tarragona",
+      "short": "La lancha tira y tú te levantas. Con esquís o con tabla, en estiradas de 12 minutos.",
+      "body": ["Lo difícil es salir del agua. Si es tu primera vez, el microcurso se dedica solo a eso: posición, brazos estirados y dejar que la lancha haga el trabajo.", "Si ya sabes, reserva estiradas de 12 minutos y elige esquí o wakeboard."],
+      "tips": ["Doce minutos seguidos cansan más de lo que parece.", "Salimos del Moll de Costa, amarre 3.", "El precio es por estirada, no por persona a bordo."],
+      "alt": "Lancha roja y blanca de la escuela con su patrón a bordo"
     },
-    "badgeTitle": "Ubicación",
-    "whereTitle": "¿Dónde?"
-  },
-  "hero": {
-    "location": "Playa Larga · Puerto Deportivo de Tarragona · Costa Dorada",
-    "pre": "Escuela Náutica & Centro de Actividades Acuáticas",
-    "title1": "VIVE EL",
-    "title2": "AGUA",
-    "sub1": "Windsurf · Wing-Foil · Paddle Surf · Vela · Catamarán · Patín Catalán",
-    "sub2": "Banana Boat · Kayak · Esquí Náutico · Paseos en barco",
-    "sub3": "+20 años en la Costa Dorada",
-    "cta1": "🍌 Banana Boat",
-    "cta2": "🏄 Cursos",
-    "cta3": "🛶 Actividades",
-    "scroll": "Descubre"
-  },
-  "banana": {
-    "pill": "🍌 La experiencia más divertida del Mediterráneo",
-    "title1": "🍌 BANANA",
-    "title2": "BOAT",
-    "desc": "La experiencia más divertida del Mediterráneo. Agárrate fuerte, ríe sin parar y crea recuerdos que duran toda la vida.",
-    "allAges": "Todas las edades.",
-    "location": "📍 Salida desde el Puerto Deportivo de Tarragona (Moll de Costa)",
-    "cta": "¡Lo quiero! 🎉",
-    "price": "20€/pers · 12 min"
-  },
-  "stats": {
-    "years": "+20",
-    "yearsLabel": "Años de pasión",
-    "people": "10K+",
-    "peopleLabel": "Personas felices",
-    "activities": "15",
-    "activitiesLabel": "Actividades",
-    "days": "365",
-    "daysLabel": "Días al año"
-  },
-  "escuela": {
-    "pill": "🎓 Escuela Náutica · Monitores FVE/RFEV",
-    "title1": "APRENDE A",
-    "title2": "NAVEGAR",
-    "allLevels": "Todos los niveles",
-    "book": "Reservar clase →",
-    "moreInfo": "Más info",
-    "courses": {
-      "windsurf": {
-        "name": "Windsurf",
-        "desc": "El clásico. Tú, una tabla y el viento. Domina el equilibrio y navega con total libertad.",
-        "price": "Curso individual 90€/h · Pack 3 personas 50€/h por persona",
-        "seoDesc": "Curso de windsurf en Playa Larga, Tarragona. Monitores titulados FVE/RFEV, todos los niveles. Aprende a navegar en la Costa Dorada con +20 años de experiencia."
-      },
-      "wing-foil": {
-        "name": "Wing-Foil",
-        "desc": "¡Nuevo! Vuela sobre el agua con un wing y un foil. Curso en 3 fases: wing + tabla grande, foil + lancha (training-foil), wing + foil. Fases 1 y 3 en Playa Larga, fase 2 en el Puerto Deportivo de Tarragona.",
-        "price": "Consultar",
-        "seoDesc": "Curso de wing-foil en Tarragona. Aprende wing-foil en 3 fases progresivas con monitores titulados: Playa Larga y Puerto Deportivo de Tarragona. +20 años en la Costa Dorada."
-      },
-      "esqui-wake": {
-        "name": "Esquí / Wake",
-        "desc": "Esquí náutico y wakeboard arrastrado por nuestra lancha. Adrenalina pura sobre el agua, para principiantes y avanzados.",
-        "price": "75€/estirada 12 min · Micro-curso salida del agua 150€",
-        "seoDesc": "Esquí náutico y wakeboard en el Puerto Deportivo de Tarragona. Estiradas de 12 min y micro-cursos de salida del agua con lancha profesional. Todos los niveles en la Costa Dorada."
-      }
+    "banana-boat": {
+      "name": "Banana boat",
+      "seoTitle": "Banana boat en Tarragona: 20 € por persona",
+      "seoDesc": "Banana boat desde el Puerto Deportivo de Tarragona. 12 minutos por 20 € por persona, hasta 10 personas en cada salida. Reserva por WhatsApp.",
+      "h1": "Banana boat en Tarragona",
+      "short": "Diez plazas, una lancha y doce minutos agarrados al asa. En alguna curva, más de uno acaba en el agua.",
+      "body": ["Os sentáis en fila, la lancha acelera y el resto depende de las curvas. Lleváis chaleco y casco durante toda la salida.", "Es la salida más pedida por grupos de amigos y despedidas. Si sois más de diez, se encadenan varias."],
+      "tips": ["Deja el móvil y las gafas en tierra.", "Si vienes con niños, pregúntanos antes la edad mínima.", "En julio y agosto, reserva con unos días de margen."],
+      "alt": "Grupo con casco y chaleco sobre una banana amarilla remolcada por la lancha"
+    },
+    "kayak": {
+      "name": "Kayak",
+      "seoTitle": "Alquiler de kayak en Tarragona, Playa Larga",
+      "seoDesc": "Alquiler de kayak en Playa Larga, Tarragona: 25 € la hora, 70 € medio día y 100 € el día entero. Kayaks de hasta 4 plazas.",
+      "h1": "Alquiler de kayak en Playa Larga",
+      "short": "Sales desde la arena y remas a tu ritmo, con la playa y los pinos a un lado.",
+      "body": ["El kayak es la forma más tranquila de ver esta costa desde el agua. Hay modelos de hasta cuatro plazas, así que cabe una familia.", "Antes de salir te explicamos cómo remar, hasta dónde ir y qué mirar en el viento para que la vuelta no cueste."],
+      "tips": ["Por la mañana el mar suele estar más plano.", "Lleva agua, gorra y crema solar.", "Para una excursión larga compensa el medio día."],
+      "alt": "Dos personas remando en un kayak amarillo cerca de la costa"
+    },
+    "alquiler-windsurf": {
+      "name": "Alquiler de windsurf",
+      "seoTitle": "Alquiler de material de windsurf en Tarragona",
+      "seoDesc": "Alquiler de tabla y vela de windsurf en Playa Larga, Tarragona, por 25 € la hora. Material según tu nivel y el viento del día.",
+      "h1": "Alquiler de material de windsurf",
+      "short": "Tabla y vela según tu peso, tu nivel y el viento que haga ese día.",
+      "body": ["Dinos cuánto pesas y qué has navegado, y te montamos el equipo que toca para el viento de ese día.", "Si todavía no sabes navegar, empieza por una clase: aprenderás antes y con menos remojones."],
+      "tips": ["Pensado para quien ya sabe virar y volver a la playa.", "Mira la previsión en la página de viento.", "Avisa por WhatsApp para tener el equipo listo."],
+      "alt": "Windsurfista con vela verde y amarilla planeando junto a una boya"
+    },
+    "alquiler-surf": {
+      "name": "Paddle surf y surf",
+      "seoTitle": "Alquiler de paddle surf y surf en Tarragona",
+      "seoDesc": "Alquiler de tablas de paddle surf y surf en Playa Larga, Tarragona: 25 € la hora, 70 € medio día y 100 € el día entero.",
+      "h1": "Alquiler de paddle surf y tablas de surf",
+      "short": "Con el mar plano, paddle surf. Cuando entra ola, la tabla de surf.",
+      "body": ["El paddle surf se aprende en diez minutos: empiezas de rodillas, encuentras el equilibrio y te pones de pie.", "Los días de ola también tenemos tablas de surf y de bodysurf. Te decimos cuál encaja con el mar que haya."],
+      "tips": ["A primera hora hay menos viento y menos gente.", "Usa siempre la correa que une la tabla a tu tobillo.", "Si nunca lo has probado, te enseñamos lo básico en la orilla."],
+      "alt": "Hombre remando de pie sobre una tabla de paddle surf frente a Playa Larga"
+    },
+    "paseos-barco": {
+      "name": "Paseos en barco",
+      "seoTitle": "Paseos en barco con patrón en Tarragona",
+      "seoDesc": "Paseo en lancha con patrón desde el Puerto Deportivo de Tarragona: 200 € la hora para hasta 6 personas. Sin necesidad de titulación.",
+      "h1": "Paseos en barco con patrón",
+      "short": "Una lancha con patrón para vosotros solos, hasta seis personas.",
+      "body": ["Salís del Moll de Costa y recorréis la costa de Tarragona. El patrón conduce; no necesitáis titulación.", "El precio es por la lancha, no por persona, así que entre seis sale a poco más de 33 € por cabeza la hora."],
+      "tips": ["La ruta se decide ese mismo día según el viento.", "Trae toalla y una sudadera: en marcha refresca.", "Se puede combinar con esquí náutico o wakeboard."],
+      "alt": "Lancha roja y blanca fondeada con el patrón de pie"
+    },
+    "big-paddle-surf": {
+      "name": "Big paddle surf",
+      "seoTitle": "Big paddle surf en Tarragona para grupos",
+      "seoDesc": "Tabla gigante de paddle surf para hasta 12 personas en Playa Larga, Tarragona. 100 € la hora por tabla, también en formato de hasta 5 personas.",
+      "h1": "Big paddle surf para grupos",
+      "short": "Una tabla gigante para doce. O remáis a la vez o no se mueve.",
+      "body": ["Subís todos, repartimos los remos y lo primero es ponerse de acuerdo. Luego llegan las carreras y los empujones.", "Hay una tabla para hasta doce personas y otra más pequeña para hasta cinco. El precio es por tabla."],
+      "tips": ["Entre doce sale a menos de 9 € por persona.", "Buena opción para despedidas y equipos de empresa.", "Se hace con el mar en calma."],
+      "alt": "Grupo remando de rodillas sobre una tabla gigante de paddle surf"
     }
   },
-  "actividades": {
-    "pill": "🎉 Alquiler & diversión · Todas las edades",
-    "title1": "PÁSALO",
-    "title2": "INCREÍBLE",
-    "discover": "Descubrir",
-    "star": "⭐ Nº1",
-    "items": {
-      "banana-boat": {
-        "name": "Banana Boat",
-        "price": "20€/pers · 12 min",
-        "capacity": "Hasta 10 personas",
-        "seoDesc": "Banana boat desde el Puerto Deportivo de Tarragona (Moll de Costa). 20€/persona, 12 minutos de diversión. Hasta 10 personas. La actividad acuática más divertida de la Costa Dorada."
-      },
-      "kayak": {
-        "name": "Kayak",
-        "price": "25€/h · Medio día 70€ · 1 día 100€",
-        "capacity": "Hasta 4 plazas",
-        "seoDesc": "Alquiler de kayak en Playa Larga, Tarragona. Desde 25€/h, hasta 4 plazas. Explora la costa de Tarragona en kayak. Sin experiencia previa, todas las edades."
-      },
-      "alquiler-windsurf": {
-        "name": "Alquiler Windsurf",
-        "price": "25€/h",
-        "capacity": "",
-        "seoDesc": "Alquiler de material de windsurf en Playa Larga, Tarragona. 25€/hora. Tablas y velas para todos los niveles en la Costa Dorada."
-      },
-      "alquiler-surf": {
-        "name": "Alquiler Paddle Surf / Surf",
-        "price": "25€/h · Medio día 70€ · 1 día 100€",
-        "capacity": "",
-        "seoDesc": "Alquiler de paddle surf y tablas de surf en Playa Larga, Tarragona. Desde 25€/hora. Material de calidad para SUP, surf y body-surf en la Costa Dorada."
-      },
-      "paseos-barco": {
-        "name": "Paseos en Barco",
-        "price": "200€/h",
-        "capacity": "Hasta 6 personas · Con patrón",
-        "seoDesc": "Paseos en barco desde el Puerto Deportivo de Tarragona. 200€/hora, hasta 6 personas con patrón. Excursiones en lancha por la costa de Tarragona y la Costa Dorada. Grupos, familias y despedidas."
-      },
-      "big-paddle-surf": {
-        "name": "Big Paddle Surf",
-        "price": "100€/h",
-        "capacity": "Hasta 12 personas · También formato reducido hasta 5 personas",
-        "seoDesc": "Big Paddle Surf en Playa Larga, Tarragona. Hasta 12 personas (también formato reducido hasta 5). Actividad grupal perfecta para amigos, empresas y despedidas en la Costa Dorada."
-      }
+  "phases": {
+    "title": "Las tres fases",
+    "items": [
+      { "title": "Ala y tabla grande", "text": "Aprendes a manejar el ala sobre una tabla ancha, sin foil.", "place": "Playa Larga" },
+      { "title": "Foil con lancha", "text": "La lancha te remolca y practicas el vuelo sin ala.", "place": "Puerto Deportivo" },
+      { "title": "Ala y foil", "text": "Juntas las dos cosas y vuelas con el viento.", "place": "Playa Larga" }
+    ]
+  },
+  "gear": {
+    "title": "El material, pieza a pieza",
+    "text": "Gira el equipo y toca cada parte. Son las palabras que oirás en la primera clase.",
+    "hint": "Arrastra para girar",
+    "parts": {
+      "sail": { "name": "Vela", "text": "Recoge el viento. Para aprender se usan tamaños pequeños, que pesan poco." },
+      "mast": { "name": "Mástil", "text": "Sostiene la vela y gira en todas direcciones sobre su base. Inclinarlo es lo que cambia el rumbo." },
+      "boom": { "name": "Botavara", "text": "El arco donde pones las manos. Acercarla o soltarla da o quita potencia." },
+      "board": { "name": "Tabla", "text": "Cuanto más ancha, más estable. La tuya del primer día será de las grandes." },
+      "fin": { "name": "Aleta", "text": "Va debajo, atrás. Evita que la tabla se vaya de lado." }
     }
   },
-  "grupos": {
-    "title1": "¿VENÍS EN",
-    "title2": "GRUPO",
-    "title3": "? 🎊",
-    "cta": "Pide presupuesto 🤙",
+  "groups": {
+    "seoTitle": "Actividades náuticas para grupos, colegios y empresas en Tarragona",
+    "seoDesc": "Salidas de fin de curso, team building, despedidas y grupos de amigos en Tarragona. Hasta 50 personas en el agua a la vez y más de 100 rotando.",
+    "h1": "Actividades náuticas para grupos en Tarragona",
+    "lead": "Dinos cuántos sois, qué día y cuánto tiempo tenéis. Te devolvemos un plan con horarios y presupuesto.",
+    "cta": "Pedir presupuesto",
+    "photoAlt": "Grupo escolar con camisetas azules saludando en la arena de Playa Larga",
     "items": {
-      "colegios": {
-        "title": "Colegios",
-        "desc": "Salidas de fin de curso pedagógicas y divertidas",
-        "long": "Actividades rotativas simultáneas pensadas para grupos escolares: distintas estaciones náuticas funcionando a la vez para que nadie espere. Salidas de fin de curso pedagógicas, seguras y divertidas.",
-        "highlight": "Hasta 50 personas a la vez en el agua · +100 rotando agua/tierra"
-      },
-      "team-building": {
-        "title": "Empresas / Team Building",
-        "desc": "Refuerza tu equipo con el desafío del mar",
-        "long": "Jornadas de team building en el mar para reforzar la comunicación y la confianza del equipo. Programas a medida para empresas de cualquier tamaño, con actividades para todos los niveles."
-      },
-      "amigos": {
-        "title": "Amigos",
-        "desc": "Aventura náutica a medida para el grupo",
-        "long": "Un plan diferente para pasarlo en grande con tu grupo. Elegís las actividades y nosotros montamos la aventura náutica perfecta. Lo importante: disfrutar del agua juntos."
-      },
-      "despedidas": {
-        "title": "Despedidas",
-        "desc": "La despedida más diferente y memorable",
-        "long": "La despedida de soltero/a más divertida y original de la Costa Dorada. Diversión asegurada en el agua para que el día sea absolutamente inolvidable."
-      }
-    },
-    "custom": {
-      "title": "Diseña tu propia experiencia",
-      "text": "Tú decides qué actividades hacéis según os apetezca. Combinamos cursos, alquiler y actividades a medida, y nos adaptamos a cualquier grupo, edad y nivel."
+      "colegios": { "title": "Colegios", "text": "Varias estaciones náuticas funcionan a la vez y cada grupo va cambiando, para que nadie se quede esperando. Es el formato de las salidas de fin de curso.", "fact": "Hasta 50 alumnos en el agua a la vez y más de 100 rotando entre agua y tierra." },
+      "team-building": { "title": "Empresas", "text": "Actividades por equipos en el mar, como big paddle surf, kayak o banana. El programa se monta según el tiempo que tengáis.", "fact": "Para empresas de cualquier tamaño y para todos los niveles." },
+      "amigos": { "title": "Amigos", "text": "Elegís dos o tres actividades y las encadenamos para que paséis la mañana o la tarde en el agua.", "fact": "Si combináis playa y puerto, contad con el desplazamiento entre los dos puntos." },
+      "despedidas": { "title": "Despedidas", "text": "Banana, big paddle surf o una lancha para vosotros solos. Lo que lleve después la noche ya es cosa vuestra.", "fact": "La lancha admite hasta 6 personas; la banana, 10; el big paddle, 12." }
     }
   },
   "reviews": {
-    "title1": "+10.000 PERSONAS",
-    "title2": "FELICES",
-    "title3": "🌊",
-    "rating": "⭐ 4.9/5 en Google · +150 reseñas verificadas",
-    "more": "Leer más",
-    "less": "Menos",
+    "translated": "",
+    "more": "Leer entera",
+    "less": "Mostrar menos",
     "items": [
-      {
-        "text": "Hemos sido un grupo escolar de 40 personas. 16 de los cuales son franceses. El trato de gestión anterior a la actividad estupendo, confianza al 100%. La actividad espectacular, muy buen trato, muy buenos profesionales y la actividad muy divertida! La recomiendo al 100%",
-        "name": "Anna López",
-        "from": "Barcelona",
-        "emoji": "🏄"
-      },
-      {
-        "text": "Hicimos con ellos varias actividades en familia con los niños: Banana Boat y pádel surf y genial! Muy bien organizado, las explicaciones, todo! Los chicos majísimos!!! Jose es una pasada!! Enhorabuena por vuestro equipo!! Repetiremos!!!!",
-        "name": "Olivia Pereda",
-        "from": "Tarragona",
-        "emoji": "🍌"
-      },
-      {
-        "text": "Pasamos una mañana fantástica practicando foil con la lancha, los monitores muy profesionales y siempre muy atentos a que todos aprendieramos al máximo, muy recomendable!",
-        "name": "artoleta",
-        "from": "Tarragona",
-        "emoji": "✈️"
-      },
-      {
-        "text": "Excelente equipo, contacté con ellos buscando en Google, envié un mensaje y me contestó Eneko, muy amable, me lo explicó todo genial y nos recomendó dónde aparcar y un trato excelente. Al llegar nos encontramos con un equipo estupendo el cual nos trató súper bien. Pasamos un rato súper divertido, recomiendo muchísimo el Big Paddle, tal como me recomendó Eneko, fue genial. Tuvimos suerte de encontrar en el mar a Eneko el cual nos grabó un súper vídeo que llevaremos en el recuerdo. Una despedida de soltera por todo lo alto gracias a ellos. Gracias chicos, con ganas de repetir.",
-        "name": "Gloria González",
-        "from": "Madrid",
-        "emoji": "💍"
-      }
+      { "name": "Anna López", "text": "Hemos sido un grupo escolar de 40 personas. 16 de los cuales son franceses. El trato de gestión anterior a la actividad estupendo, confianza al 100%. La actividad espectacular, muy buen trato, muy buenos profesionales y la actividad muy divertida! La recomiendo al 100%" },
+      { "name": "Olivia Pereda", "text": "Hicimos con ellos varias actividades en familia con los niños: Banana Boat y pádel surf y genial! Muy bien organizado, las explicaciones, todo! Los chicos majísimos!!! Jose es una pasada!! Enhorabuena por vuestro equipo!! Repetiremos!!!!" },
+      { "name": "artoleta", "text": "Pasamos una mañana fantástica practicando foil con la lancha, los monitores muy profesionales y siempre muy atentos a que todos aprendieramos al máximo, muy recomendable!" },
+      { "name": "Gloria González", "text": "Excelente equipo, contacté con ellos buscando en Google, envié un mensaje y me contestó Eneko, muy amable, me lo explicó todo genial y nos recomendó dónde aparcar y un trato excelente. Al llegar nos encontramos con un equipo estupendo el cual nos trató súper bien. Pasamos un rato súper divertido, recomiendo muchísimo el Big Paddle, tal como me recomendó Eneko, fue genial. Tuvimos suerte de encontrar en el mar a Eneko el cual nos grabó un súper vídeo que llevaremos en el recuerdo. Una despedida de soltera por todo lo alto gracias a ellos. Gracias chicos, con ganas de repetir." }
     ]
   },
-  "contacto": {
-    "title1": "¿NOS",
-    "title2": "VEMOS",
-    "title3": "? 🌊",
-    "subtitle": "Te esperamos en Playa Larga y en el Puerto Deportivo de Tarragona.",
-    "phone": {
-      "title": "Llámanos",
-      "text": "609 874 869",
-      "sub": "L-V 10h-14h · Finde 11h-14h / 16h-19h"
-    },
-    "location": {
-      "title": "Playa Larga",
-      "text": "Camping Las Palmeras",
-      "sub": "Cursos, alquiler y actividades"
-    },
-    "location2": {
-      "title": "Puerto Deportivo de Tarragona",
-      "text": "Moll de Costa, amarre 3",
-      "sub": "Banana · Esquí/Wake · Paseos"
-    },
-    "social": {
-      "title": "Síguenos",
-      "text": "@windsurftarragona",
-      "sub": "Instagram & Facebook"
-    },
-    "whatsapp": {
-      "title": "WhatsApp",
-      "text": "609 874 869",
-      "sub": "Respuesta rápida"
-    },
-    "mapLabel": "📍 Windsurf Tarragona",
-    "mapAddress": "Ctra. N-340, Km 1168 · Camping Las Palmeras",
-    "mapLabel2": "⚓ Puerto Deportivo de Tarragona",
-    "mapAddress2": "Moll de Costa, amarre 3",
-    "mapCta": "Cómo llegar →"
+  "faq": [
+    { "q": "¿Necesito experiencia previa?", "a": "No para la banana, el kayak, el paddle surf ni la primera clase de windsurf. Para alquilar material de windsurf por tu cuenta sí conviene que ya sepas navegar y volver a la playa." },
+    { "q": "¿Desde dónde sale cada actividad?", "a": "Windsurf, kayak, paddle surf y big paddle surf, desde Playa Larga, junto al Camping Las Palmeras. Banana boat, esquí náutico, wakeboard y paseos en barco, desde el Moll de Costa, en el puerto de Tarragona. El wing foil usa los dos puntos." },
+    { "q": "¿Cuánto cuesta una clase de windsurf?", "a": "La clase individual cuesta 90 € la hora. En grupo de tres son 50 € por persona y hora." },
+    { "q": "¿Qué pasa si no hay viento?", "a": "Escríbenos el día antes y miramos la previsión contigo. Con el mar en calma se puede hacer kayak, paddle surf, banana o big paddle surf." },
+    { "q": "¿Abrís en invierno?", "a": "El horario fijo es el de verano. El resto del año damos cursos con cita previa por WhatsApp o por teléfono." },
+    { "q": "¿Cómo se reserva?", "a": "Por WhatsApp o por teléfono, en el 609 874 869. En la web preparas el mensaje con la actividad, el día y las personas; no se paga nada online." }
+  ],
+  "planner": {
+    "what": "Actividad",
+    "when": "Día",
+    "people": "Personas",
+    "note": "Algo que debamos saber",
+    "notePh": "Nivel, edades, hora que te va mejor",
+    "less": "Quitar una persona",
+    "more": "Añadir una persona",
+    "estimate": "Precio orientativo",
+    "rates": "Tarifas",
+    "message": "Este es el mensaje que nos llegará",
+    "send": "Enviar por WhatsApp",
+    "email": "Enviar por correo",
+    "privacy": "La web no guarda estos datos: solo prepara el mensaje.",
+    "hello": "Hola, quiero reservar",
+    "dayPending": "día por decidir",
+    "one": "1 persona",
+    "many": "{n} personas",
+    "group": "Actividad para un grupo"
+  },
+  "contact": {
+    "seoTitle": "Contacto y cómo llegar: Windsurf Tarragona",
+    "seoDesc": "Reserva por WhatsApp o teléfono en el 609 874 869. Cómo llegar a la base de Playa Larga y al amarre del Moll de Costa, en Tarragona, y horario de verano.",
+    "h1": "Contacto y cómo llegar",
+    "lead": "Lo más rápido es WhatsApp. Si prefieres hablar, llama en horario de apertura.",
+    "arriveTitle": "Cómo llegar",
+    "parking": "Para Playa Larga, el aparcamiento queda a unos 10 minutos a pie de la base.",
+    "parkingLink": "Ver el aparcamiento en Google Maps"
   },
   "footer": {
-    "tagline": "Playa Larga & Puerto Deportivo de Tarragona · Costa Dorada · Desde 2004",
-    "copy": "© 2026 Windsurf Tarragona · Hecho con agua, sol y pasión por el mar 🌊☀️",
+    "since": "En Tarragona desde 2004",
+    "follow": "Redes",
+    "legal": "Aviso legal",
     "privacy": "Privacidad",
-    "legal": "Aviso Legal"
+    "cookies": "Cookies",
+    "design": "Diseño web"
   },
-  "privacy": {
-    "title": "Política de Privacidad",
-    "content": "Contenido de política de privacidad pendiente de redacción legal."
-  },
-  "gruposPage": {
-    "title": "Grupos",
-    "subtitle": "Actividades náuticas para grupos de todas las edades",
-    "cta": "Solicitar presupuesto"
-  },
-  "contactoPage": {
-    "title": "Contacto",
-    "subtitle": "Estamos en Playa Larga y en el Puerto Deportivo de Tarragona",
-    "formName": "Nombre",
-    "formEmail": "Email",
-    "formPhone": "Teléfono",
-    "formMessage": "Mensaje",
-    "formSend": "Enviar mensaje",
-    "formSuccess": "Mensaje enviado correctamente"
-  },
-  "gallery": {
-    "title1": "MOMENTOS",
-    "title2": "REALES",
-    "subtitle": "Clientes disfrutando en Playa Larga y el Puerto Deportivo de Tarragona"
-  }
+  "notFound": { "title": "Esta página se la ha llevado el viento", "text": "La dirección no existe o ha cambiado. Desde aquí puedes seguir:" }
 }

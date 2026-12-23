@@ -1,0 +1,44 @@
+import type { Metadata } from "next";
+import { ACTIVITIES, CATALOG } from "@/lib/catalog";
+import { pageMetadata } from "@/lib/metadata";
+import { loadPage } from "@/lib/params";
+import { breadcrumbSchema } from "@/lib/schema";
+import { PlannerSection } from "@/components/planner/PlannerSection";
+import { ActivityFilter } from "@/components/ui/ActivityFilter";
+import { ItemCard } from "@/components/ui/ItemCard";
+import { JsonLd } from "@/components/ui/JsonLd";
+import { PageHead } from "@/components/ui/PageHead";
+
+type Props = { params: Promise<{ locale: string }> };
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { locale, dict } = await loadPage(params);
+  return pageMetadata({ locale, path: "/actividades", title: dict.activitiesPage.seoTitle, description: dict.activitiesPage.seoDesc });
+}
+
+export default async function Activities({ params }: Props) {
+  const { locale, dict } = await loadPage(params);
+  const t = dict.activitiesPage;
+  return (
+    <>
+      <PageHead title={t.h1} lead={t.lead} />
+      <section className="marco pb-20 lg:pb-28">
+        <ActivityFilter
+          label={t.filterLabel}
+          options={[
+            { value: "ambas", label: t.filterAll },
+            { value: "playa", label: dict.places.playa.name },
+            { value: "puerto", label: dict.places.puerto.name },
+          ]}
+          cards={ACTIVITIES.map((slug) => ({
+            key: slug,
+            place: CATALOG[slug].place,
+            node: <ItemCard slug={slug} locale={locale} dict={dict} heading="h2" className="aspect-[4/5]" sizes="(min-width: 1024px) 32vw, (min-width: 640px) 50vw, 100vw" />,
+          }))}
+        />
+      </section>
+      <PlannerSection locale={locale} dict={dict} initial="banana-boat" />
+      <JsonLd data={breadcrumbSchema(locale, [{ name: dict.common.home, path: "" }, { name: dict.nav.actividades, path: "/actividades" }])} />
+    </>
+  );
+}

@@ -1,0 +1,135 @@
+{
+  "note": "Text to be completed by the owner and reviewed by a lawyer. In case of doubt, the Spanish version prevails.",
+  "updated": "Last updated: December 2026",
+  "legal": {
+    "title": "Legal notice",
+    "desc": "Owner of windsurftarragona.com, terms of use, prices, bookings and complaints.",
+    "sections": [
+      {
+        "h": "Website owner",
+        "p": [
+          "Owner: [[name or company name]]. Tax ID: [[NIF]]. Address: [[registered address]]. Company registration, if applicable: [[commercial register]].",
+          "Email: info@windsurftarragona.com. Phone: +34 609 874 869.",
+          "Permits and registration for sports activities: [[authority and number]]."
+        ]
+      },
+      {
+        "h": "Using this website",
+        "p": [
+          "This website describes the courses, rental and activities offered by Windsurf Tarragona. You may browse it freely. You may not use it for unlawful purposes or in a way that stops it working."
+        ]
+      },
+      {
+        "h": "Prices and bookings",
+        "p": [
+          "Prices are in euros. Taxes: [[confirm whether VAT is included]]. The website doesn't take payment or confirm bookings: it prepares a message that you send by WhatsApp or email, and the booking exists once the team confirms it.",
+          "Deposit, changes, cancellation and bad weather: [[booking terms]].",
+          "The 14-day right of withdrawal doesn't apply to leisure services booked for a specific date (article 103.l of the Spanish consumer protection act)."
+        ]
+      },
+      {
+        "h": "Safety and insurance",
+        "p": [
+          "Activities take place at sea and depend on the weather. The team may postpone or cancel them. Minimum age and requirements for each activity: [[requirements]]. Liability insurance: [[insurer and policy number]]."
+        ]
+      },
+      {
+        "h": "Complaints",
+        "p": [
+          "You can complain by email, by phone or in person. Official complaint forms are available, and we will answer within one month at most."
+        ]
+      },
+      {
+        "h": "Intellectual property",
+        "p": [
+          "The texts, photographs, logo and design belong to the owner or are used with permission. They may not be reproduced without authorisation."
+        ]
+      },
+      {
+        "h": "Applicable law",
+        "p": [
+          "Spanish law applies. If you are a consumer, you may go to the courts where you live."
+        ]
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Privacy policy",
+    "desc": "What personal data Windsurf Tarragona handles when you write or call, why, for how long and how to exercise your rights.",
+    "sections": [
+      {
+        "h": "Controller",
+        "p": [
+          "[[name or company name]], tax ID [[NIF]], [[registered address]]. Email: info@windsurftarragona.com."
+        ]
+      },
+      {
+        "h": "What data we handle",
+        "p": [
+          "This website has no forms that send data to a server. The booking planner prepares the message in your browser and stores nothing.",
+          "If you write or call, we handle the data you give us: name, phone, email, activity, date, number of people and anything you add to the message. Don't include health data unless it is needed for your safety during the activity."
+        ]
+      },
+      {
+        "h": "Why, and on what basis",
+        "p": [
+          "To answer your enquiry and manage the booking, because you asked us to (GDPR article 6.1.b), and to meet tax and accounting obligations (article 6.1.c)."
+        ]
+      },
+      {
+        "h": "For how long",
+        "p": [
+          "While we deal with the enquiry or booking and, after that, for the periods the law sets for handling liabilities."
+        ]
+      },
+      {
+        "h": "Who else receives it",
+        "p": [
+          "WhatsApp, if you choose that channel, under its own terms. Our email provider. Vercel, which hosts the website and logs technical data such as the IP address; it is a company based in the United States. We don't sell data or use it for advertising."
+        ]
+      },
+      {
+        "h": "Photos and videos",
+        "p": [
+          "We don't publish images in which you can be recognised without your permission. For minors, a parent or guardian must authorise it. You can ask us to take down a photo at any time."
+        ]
+      },
+      {
+        "h": "Your rights",
+        "p": [
+          "You can ask for access, rectification, erasure, restriction, portability and objection by writing to info@windsurftarragona.com. If you think we haven't handled it properly, you can complain to the Spanish Data Protection Agency (aepd.es)."
+        ]
+      }
+    ]
+  },
+  "cookies": {
+    "title": "Cookie policy",
+    "desc": "This website uses no cookies of its own and no analytics cookies. What happens when you load a Google map.",
+    "sections": [
+      {
+        "h": "Which cookies this website uses",
+        "p": [
+          "None of its own: no technical, analytics or advertising cookies. That is why you don't see a cookie banner."
+        ]
+      },
+      {
+        "h": "Google maps",
+        "p": [
+          "Maps don't load by themselves. If you press “Load the map”, your browser connects to Google, which receives your IP address and may set its own cookies. To avoid that, use the “Open in Google Maps” link or the written address."
+        ]
+      },
+      {
+        "h": "Links to other websites",
+        "p": [
+          "WhatsApp, Instagram, Facebook and Google have their own cookie policies, which apply once you leave this website."
+        ]
+      },
+      {
+        "h": "Changes",
+        "p": [
+          "If we add cookies that need your permission, we will ask before setting them, and refusing will be as easy as accepting."
+        ]
+      }
+    ]
+  }
+}
