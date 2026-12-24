@@ -1,89 +1,48 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
+import type { ReactNode } from "react";
+import { Geologica } from "next/font/google";
 import { notFound } from "next/navigation";
-import { locales, isValidLocale } from "@/lib/i18n";
+import { BRAND, brandVars } from "@/lib/brand";
 import { getDictionary } from "@/lib/dictionary";
-import { buildJsonLd } from "@/lib/schema";
-import Navbar from "@/components/layout/Navbar";
-import Footer from "@/components/layout/Footer";
-import WhatsAppButton from "@/components/ui/WhatsAppButton";
-import SetHtmlLang from "@/components/ui/SetHtmlLang";
+import { isLocale, locales } from "@/lib/i18n";
+import { businessGraph } from "@/lib/schema";
+import { SITE } from "@/lib/site";
+import { Footer } from "@/components/layout/Footer";
+import { Header } from "@/components/layout/Header";
+import { MobileBar } from "@/components/layout/MobileBar";
+import { BOOT } from "@/components/motion/boot";
+import { Motion } from "@/components/motion/Motion";
+import { slugNames } from "@/components/planner/PlannerSection";
+import { JsonLd } from "@/components/ui/JsonLd";
+import "../globals.css";
 
-export async function generateStaticParams() {
-  return locales.map((locale) => ({ locale }));
-}
+const geologica = Geologica({ subsets: ["latin"], axes: ["slnt"], variable: "--font-geologica", display: "swap" });
 
-export async function generateMetadata({
-  params,
-}: {
-  params: Promise<{ locale: string }>;
-}): Promise<Metadata> {
+export const metadata: Metadata = {
+  metadataBase: new URL(SITE.url),
+  applicationName: SITE.name,
+  formatDetection: { telephone: false },
+};
+export const viewport: Viewport = { themeColor: BRAND.negre, width: "device-width", initialScale: 1, viewportFit: "cover" };
+
+export const generateStaticParams = () => locales.map((locale) => ({ locale }));
+
+export default async function LocaleLayout({ children, params }: { children: ReactNode; params: Promise<{ locale: string }> }) {
   const { locale } = await params;
-  if (!isValidLocale(locale)) return {};
+  if (!isLocale(locale)) notFound();
   const dict = await getDictionary(locale);
-
-  const languageAlternates: Record<string, string> = {
-    "x-default": "https://windsurftarragona.com/es",
-  };
-  for (const loc of locales) {
-    languageAlternates[loc] = `https://windsurftarragona.com/${loc}`;
-  }
-
-  return {
-    title: dict.meta.title,
-    description: dict.meta.description,
-    alternates: {
-      canonical: `https://windsurftarragona.com/${locale}`,
-      languages: languageAlternates,
-    },
-    openGraph: {
-      title: dict.meta.ogTitle,
-      description: dict.meta.description,
-      url: `https://windsurftarragona.com/${locale}`,
-      siteName: "Windsurf Tarragona",
-      locale: locale === "ca" ? "ca_ES" : locale === "en" ? "en_US" : "es_ES",
-      type: "website",
-      images: [
-        {
-          url: "https://windsurftarragona.com/og-image.jpg",
-          width: 1200,
-          height: 630,
-          alt: dict.meta.ogTitle,
-        },
-      ],
-    },
-    twitter: {
-      card: "summary_large_image",
-      title: dict.meta.ogTitle,
-      description: dict.meta.description,
-      images: ["https://windsurftarragona.com/og-image.jpg"],
-    },
-  };
-}
-
-export default async function LocaleLayout({
-  children,
-  params,
-}: {
-  children: React.ReactNode;
-  params: Promise<{ locale: string }>;
-}) {
-  const { locale } = await params;
-  if (!isValidLocale(locale)) notFound();
-  const dict = await getDictionary(locale);
-
-  const jsonLd = buildJsonLd(locale, dict);
-
   return (
-    <div lang={locale}>
-      <SetHtmlLang locale={locale} />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <Navbar dict={dict.nav} locale={locale} />
-      <main>{children}</main>
-      <Footer dict={dict.footer} locale={locale} />
-      <WhatsAppButton />
-    </div>
+    <html lang={locale} className={geologica.variable} data-scroll-behavior="smooth" data-mov="todo" style={brandVars} suppressHydrationWarning>
+      <head><script dangerouslySetInnerHTML={{ __html: BOOT }} /></head>
+      <body>
+        <Motion />
+        <a href="#contenido" className="boton boton-carpa fixed left-4 top-3 -translate-y-24 focus:translate-y-0 z-[95]">{dict.common.skip}</a>
+        <Header locale={locale} nav={dict.nav} common={dict.common} names={slugNames(dict)} />
+        <main id="contenido" tabIndex={-1} className="outline-hidden">{children}</main>
+        <Footer locale={locale} dict={dict} />
+        <MobileBar book={dict.common.book} call={dict.common.call} />
+        <JsonLd data={businessGraph(locale, dict)} />
+      </body>
+    </html>
   );
 }

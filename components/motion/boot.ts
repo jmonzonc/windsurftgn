@@ -1,0 +1,2 @@
+/** Se ejecuta antes de pintar: preferencia de movimiento y telón solo en la primera llegada. */
+export const BOOT = `(function(){var h=document.documentElement,m=true;try{m=!matchMedia('(prefers-reduced-motion: reduce)').matches}catch(e){}h.dataset.mov=m?'todo':'menos';var n=performance.getEntriesByType&&performance.getEntriesByType('navigation')[0];if(m&&!(n&&n.type==='back_forward')&&!location.hash)h.dataset.telon='si'})()`;

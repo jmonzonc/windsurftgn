@@ -1,0 +1,135 @@
+{
+  "note": "Certaines informations sur le titulaire, l'assurance et les conditions de réservation ne sont pas encore publiées. Demandez-les à info@windsurftarragona.com avant de réserver. En cas de doute, la version espagnole prévaut.",
+  "updated": "Dernière mise à jour : décembre 2026",
+  "legal": {
+    "title": "Mentions légales",
+    "desc": "Titulaire de windsurftarragona.com, conditions d'utilisation, prix, réservations et réclamations.",
+    "sections": [
+      {
+        "h": "Titulaire du site",
+        "p": [
+          "Titulaire : [[nom ou raison sociale]]. Numéro fiscal : [[NIF]]. Adresse : [[siège]]. Immatriculation, s'il s'agit d'une société : [[registre du commerce]].",
+          "E-mail : info@windsurftarragona.com. Téléphone : +34 609 874 869.",
+          "Autorisations et inscription pour les activités sportives : [[organisme et numéro]]."
+        ]
+      },
+      {
+        "h": "Utilisation du site",
+        "p": [
+          "Ce site présente les cours, la location et les activités de Windsurf Tarragona. Tu peux le consulter librement. Il est interdit de l'utiliser à des fins illicites ou d'une manière qui en empêche le fonctionnement."
+        ]
+      },
+      {
+        "h": "Prix et réservations",
+        "p": [
+          "Les prix sont en euros. Taxes : [[confirmer si la TVA est comprise]]. Le site n'encaisse rien et ne confirme aucune réservation : il prépare un message que tu envoies par WhatsApp ou par e-mail, et la réservation existe quand l'équipe la confirme.",
+          "Acompte, changements, annulation et mauvais temps : [[conditions de réservation]].",
+          "Le droit de rétractation de 14 jours ne s'applique pas aux services de loisirs réservés pour une date précise (article 103.l de la loi espagnole de protection des consommateurs)."
+        ]
+      },
+      {
+        "h": "Sécurité et assurance",
+        "p": [
+          "Les activités ont lieu en mer et dépendent de la météo. L'équipe peut les reporter ou les annuler. Âge minimum et conditions de chaque activité : [[conditions]]. Assurance de responsabilité civile : [[assureur et numéro de police]]."
+        ]
+      },
+      {
+        "h": "Réclamations",
+        "p": [
+          "Tu peux faire une réclamation par e-mail, par téléphone ou sur place. Des formulaires officiels sont à ta disposition et nous répondons en un mois au maximum."
+        ]
+      },
+      {
+        "h": "Propriété intellectuelle",
+        "p": [
+          "Les textes, les photos, le logo et le design appartiennent au titulaire ou sont utilisés avec autorisation. Toute reproduction sans accord est interdite."
+        ]
+      },
+      {
+        "h": "Droit applicable",
+        "p": [
+          "Le droit espagnol s'applique. Si tu es consommateur, tu peux saisir les tribunaux de ton domicile."
+        ]
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Politique de confidentialité",
+    "desc": "Quelles données personnelles traite Windsurf Tarragona quand tu écris ou appelles, pourquoi, combien de temps et comment exercer tes droits.",
+    "sections": [
+      {
+        "h": "Responsable",
+        "p": [
+          "[[nom ou raison sociale]], numéro fiscal [[NIF]], [[siège]]. E-mail : info@windsurftarragona.com."
+        ]
+      },
+      {
+        "h": "Quelles données nous traitons",
+        "p": [
+          "Le site n'a pas de formulaire qui envoie des données à un serveur. L'outil de réservation prépare le message dans ton navigateur et n'enregistre rien.",
+          "Si tu écris ou appelles, nous traitons les données que tu nous donnes : nom, téléphone, e-mail, activité, date, nombre de personnes et ce que tu ajoutes au message. N'indique pas de données de santé, sauf si elles sont nécessaires à ta sécurité pendant l'activité."
+        ]
+      },
+      {
+        "h": "Pourquoi et sur quelle base",
+        "p": [
+          "Pour répondre à ta demande et gérer la réservation, parce que tu nous le demandes (article 6.1.b du RGPD), et pour respecter les obligations fiscales et comptables (article 6.1.c)."
+        ]
+      },
+      {
+        "h": "Combien de temps",
+        "p": [
+          "Le temps de traiter la demande ou la réservation, puis pendant les délais fixés par la loi."
+        ]
+      },
+      {
+        "h": "Qui d'autre les reçoit",
+        "p": [
+          "WhatsApp, si tu choisis ce canal, selon ses propres conditions. Notre fournisseur de messagerie. Vercel, qui héberge le site et enregistre des données techniques comme l'adresse IP ; c'est une société des États-Unis. Nous ne vendons pas de données et ne les utilisons pas pour la publicité."
+        ]
+      },
+      {
+        "h": "Photos et vidéos",
+        "p": [
+          "Nous ne publions pas d'images où l'on te reconnaît sans ton accord. Pour les mineurs, il faut l'autorisation des parents ou du tuteur. Tu peux demander le retrait d'une photo à tout moment."
+        ]
+      },
+      {
+        "h": "Tes droits",
+        "p": [
+          "Tu peux demander l'accès, la rectification, l'effacement, la limitation, la portabilité et l'opposition en écrivant à info@windsurftarragona.com. Si tu estimes que nous n'avons pas bien répondu, tu peux saisir l'autorité espagnole de protection des données (aepd.es)."
+        ]
+      }
+    ]
+  },
+  "cookies": {
+    "title": "Politique de cookies",
+    "desc": "Ce site n'utilise ni cookies propres ni cookies de mesure d'audience. Ce qui se passe quand tu charges une carte Google.",
+    "sections": [
+      {
+        "h": "Quels cookies utilise ce site",
+        "p": [
+          "Aucun cookie propre : ni technique, ni de mesure, ni publicitaire. C'est pourquoi aucun bandeau ne s'affiche."
+        ]
+      },
+      {
+        "h": "Cartes Google",
+        "p": [
+          "Les cartes ne se chargent pas toutes seules. Si tu cliques sur « Charger la carte », ton navigateur se connecte à Google, qui reçoit ton adresse IP et peut déposer ses cookies. Pour l'éviter, utilise le lien « Ouvrir dans Google Maps » ou l'adresse écrite."
+        ]
+      },
+      {
+        "h": "Liens vers d'autres sites",
+        "p": [
+          "WhatsApp, Instagram, Facebook et Google ont leurs propres politiques de cookies, qui s'appliquent quand tu quittes ce site."
+        ]
+      },
+      {
+        "h": "Changements",
+        "p": [
+          "Si nous ajoutons des cookies soumis à ton accord, nous te le demanderons avant, et refuser sera aussi simple qu'accepter."
+        ]
+      }
+    ]
+  }
+}
