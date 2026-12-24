@@ -67,7 +67,7 @@ function openings() {
   for (const el of all('[data-m="abre"]')) {
     const media = el.querySelector("[data-fondo]");
     const tl = gsap.timeline({ scrollTrigger: { trigger: el, start: "top 85%", end: "top top", scrub: 0.4 } });
-    tl.fromTo(el, { clipPath: "inset(16% 14% 16% 14% round 48px)" }, { clipPath: "inset(0% 0% 0% 0% round 0px)", ease: "none" }, 0);
+    tl.fromTo(el, { clipPath: "inset(16% 4% 16% 4% round 48px)" }, { clipPath: "inset(0% 0% 0% 0% round 0px)", ease: "none" }, 0);
     if (media) tl.fromTo(media, { scale: 1.35 }, { scale: 1, ease: "none" }, 0);
   }
 }

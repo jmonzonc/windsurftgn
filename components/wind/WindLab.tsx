@@ -3,21 +3,22 @@
 import Link from "next/link";
 import { useState, type CSSProperties } from "react";
 import type { Dictionary } from "@/lib/dictionary";
-import { windAdvice, windBand, type WindDir } from "@/lib/wind-band";
+import { windAdvice, windBand, type WindPoint } from "@/lib/wind-band";
 import { Icon } from "@/components/ui/Icon";
+import { useUpcoming } from "./useUpcoming";
 import { WindField } from "./WindField";
 
-type Live = { knots: number; dir: WindDir; deg: number } | null;
-type Props = { t: Dictionary["wind"]; title: string; more: string; href: string; live: Live };
+type Props = { t: Dictionary["wind"]; title: string; more: string; href: string; forecast: WindPoint[] };
 
 const MAX = 36;
 const BANDS = ["b0", "b1", "b2", "b3", "b4"] as const;
 type Advice = (typeof BANDS)[number] | "offshore";
 
-export function WindLab({ t, title, more, href, live }: Props) {
-  const start = live ? Math.min(MAX, live.knots) : 16;
-  const [knots, setKnots] = useState(start);
-  const [touched, setTouched] = useState(false);
+export function WindLab({ t, title, more, href, forecast }: Props) {
+  const [live] = useUpcoming(forecast, 1);
+  const [chosen, setChosen] = useState<number | null>(null);
+  const touched = chosen != null;
+  const knots = chosen ?? (live ? Math.min(MAX, live.knots) : 16);
   const real = live && !touched;
   const advice: Advice = real ? windAdvice(live.knots, live.dir) : windBand(knots);
   return (
@@ -45,11 +46,11 @@ export function WindLab({ t, title, more, href, live }: Props) {
               {live && <span aria-hidden={!real} className={`col-start-1 row-start-1 ${real ? "" : "invisible"}`}>{`${t.now} (${t.forecast}). ${t.label}`}</span>}
               <span aria-hidden={!!real} className={`col-start-1 row-start-1 ${real ? "invisible" : ""}`}>{t.label}</span>
             </label>
-            <input id="nudos" type="range" min={0} max={MAX} value={knots} onChange={(e) => { setKnots(Number(e.target.value)); setTouched(true); }} aria-valuetext={`${knots} ${t.knots}. ${t[advice]}`} className="viento mt-2 block" style={{ "--v": knots / MAX } as CSSProperties} />
+            <input id="nudos" type="range" min={0} max={MAX} value={knots} onChange={(e) => setChosen(Number(e.target.value))} aria-valuetext={`${knots} ${t.knots}. ${t[advice]}`} className="viento mt-2 block" style={{ "--v": knots / MAX } as CSSProperties} />
             <div className="mt-5 flex flex-wrap items-center gap-3">
               <Link href={href} className="boton boton-carpa">{more}</Link>
               {live && (
-                <button type="button" disabled={!touched} onClick={() => { setKnots(start); setTouched(false); }} className={`boton boton-linea transition-opacity duration-300 ${touched ? "" : "invisible opacity-0"}`}><Icon name="reset" />{t.reset}</button>
+                <button type="button" disabled={!touched} onClick={() => setChosen(null)} className={`boton boton-linea transition-opacity duration-300 ${touched ? "" : "invisible opacity-0"}`}><Icon name="reset" />{t.reset}</button>
               )}
             </div>
           </div>

@@ -1,15 +1,13 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useRef, useState, type CSSProperties } from "react";
+import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from "react";
 import { itemPath, type Slug } from "@/lib/catalog";
 import type { Locale } from "@/lib/i18n";
 import { FILM, FILM_LENGTH } from "@/lib/media";
 import { MotionToggle } from "@/components/motion/MotionToggle";
 import { Rise } from "@/components/motion/Rise";
 import { Icon } from "@/components/ui/Icon";
-import { Fresh } from "@/components/wind/Fresh";
-import { MEASURED_HOURS } from "@/lib/wind-band";
 
 type Props = {
   locale: Locale;
@@ -20,7 +18,7 @@ type Props = {
   ctaPlan: string;
   ctaActivities: string;
   names: Partial<Record<Slug, string>>;
-  wind: { time: string; text: string; label: string } | null;
+  wind: ReactNode;
   labels: { pause: string; play: string; motionOn: string; motionOff: string };
 };
 
@@ -94,7 +92,7 @@ export function HeroFilm({ locale, slogan, title, lead, alt, ctaPlan, ctaActivit
       const p = Math.min(1, Math.max(0, -r.top / Math.max(1, r.height - window.innerHeight)));
       if (p === shown) return;
       shown = p;
-      frame.current.style.clipPath = p ? `inset(${p * 9}% ${p * 7}% ${p * 9}% ${p * 7}% round ${p * 44}px)` : "";
+      frame.current.style.clipPath = p ? `inset(${p * 9}% ${p * 4}% ${p * 9}% ${p * 4}% round ${p * 44}px)` : "";
       v.style.transform = `scale(${1.02 + p * 0.22})`;
       if (shade.current) shade.current.style.opacity = String(1 - p * 0.9);
       copy.current.style.transform = `translate3d(0,${p * -16}vh,0)`;
@@ -171,12 +169,7 @@ export function HeroFilm({ locale, slogan, title, lead, alt, ctaPlan, ctaActivit
                 </li>
               ))}
             </ul>
-            {wind && <Fresh time={wind.time} hours={MEASURED_HOURS.hero}>
-              <Link href={`/${locale}/viento`} className="group hidden shrink-0 pt-3 text-right leading-tight no-underline nav:block">
-                <span className="block text-sm text-white/80">{wind.label}</span>
-                <span className="text-lg font-bold text-celeste underline decoration-transparent underline-offset-4 transition-colors group-hover:decoration-current">{wind.text}<Icon name="arrow" className="ml-1.5 inline h-4 w-4 transition-transform group-hover:translate-x-1" /></span>
-              </Link>
-            </Fresh>}
+            {wind}
             <button type="button" onClick={toggle} aria-label={paused ? labels.play : labels.pause} className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border-2 border-white/60 transition-colors hover:border-carpa hover:bg-carpa hover:text-negre">
               <Icon name={paused ? "play" : "pause"} />
             </button>

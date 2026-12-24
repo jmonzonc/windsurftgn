@@ -71,8 +71,8 @@
     }
   },
   "home": {
-    "seoTitle": "Windsurf Tarragona: escola nàutica i activitats a la Platja Llarga",
-    "seoDesc": "Cursos de windsurf, wing foil i esquí nàutic, banana boat, caiac, paddle surf i passejades en barca a la Platja Llarga i el Port Esportiu de Tarragona. Des del 2004.",
+    "seoTitle": "Windsurf Tarragona: escola nàutica a la Platja Llarga",
+    "seoDesc": "Cursos de windsurf, wing foil i esquí nàutic, banana boat, caiac, paddle surf i sortides en barca a la Platja Llarga i el port de Tarragona. Des del 2004.",
     "h1": "Escola de windsurf i activitats nàutiques a Tarragona",
     "lead": "Cursos, lloguer i sortides en grup a la Platja Llarga i el Port Esportiu. Som a l'aigua des del 2004.",
     "ctaPlan": "Organitza el teu dia",
@@ -157,12 +157,12 @@
   },
   "school": {
     "seoTitle": "Cursos de windsurf, wing foil i esquí nàutic a Tarragona",
-    "seoDesc": "Escola nàutica a la Platja Llarga, Tarragona. Classes de windsurf des de 50 € per persona i hora en grup de 3, wing foil en tres fases, esquí nàutic i wakeboard.",
+    "seoDesc": "Escola nàutica a la Platja Llarga, Tarragona. Windsurf des de 50 € per persona i hora en grup de 3, wing foil en tres fases, esquí nàutic i wakeboard.",
     "h1": "Cursos de windsurf, wing foil i esquí nàutic",
     "lead": "Classes amb monitor a la Platja Llarga i el Port Esportiu de Tarragona, per començar o per millorar el que ja fas."
   },
   "activitiesPage": {
-    "seoTitle": "Activitats aquàtiques a Tarragona: banana, caiac, paddle surf i barca",
+    "seoTitle": "Activitats aquàtiques a Tarragona: banana, caiac i SUP",
     "seoDesc": "Banana boat a 20 € per persona, caiac i paddle surf des de 25 € l'hora, big paddle surf i passejades en barca amb patró a Tarragona. Preus i reserva.",
     "h1": "Activitats aquàtiques i lloguer a Tarragona",
     "lead": "Tot el que pots fer sense curs, amb el preu i el punt de sortida.",
@@ -373,7 +373,7 @@
     "turn": "Girar"
   },
   "groups": {
-    "seoTitle": "Activitats nàutiques per a grups, escoles i empreses a Tarragona",
+    "seoTitle": "Activitats nàutiques per a grups i escoles a Tarragona",
     "seoDesc": "Sortides de fi de curs, team building, comiats i grups d'amics a Tarragona. Fins a 50 persones a l'aigua alhora i més de 100 rotant.",
     "h1": "Activitats nàutiques per a grups a Tarragona",
     "lead": "Digue'ns quants sou, quin dia i quant de temps teniu. Et tornem un pla amb horaris i pressupost.",

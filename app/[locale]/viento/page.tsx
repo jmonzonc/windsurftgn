@@ -27,7 +27,8 @@ const FROM = [225, 315, 90];
 export default async function Wind({ params }: Props) {
   const { locale, dict } = await loadPage(params);
   const t = dict.windPage;
-  const [playa, puerto, measured] = await Promise.all([getForecast("playa"), getForecast("puerto"), getMeasured(MEASURED_HOURS.page)]);
+  const [playa, puerto, measured] = await Promise.all([getForecast("playa", 48), getForecast("puerto", 48), getMeasured(MEASURED_HOURS.page)]);
+  const labels = { unavailable: t.unavailable, hour: t.hour, speed: t.speed, direction: t.direction, temp: t.temp, gusts: t.gusts };
   return (
     <>
       <PageHead title={t.h1} lead={t.lead} backdrop={<WindField knots={playa[0]?.knots ?? 14} deg={playa[0]?.deg ?? 220} />} />
@@ -35,10 +36,10 @@ export default async function Wind({ params }: Props) {
         {measured && <MeasuredWind measured={measured} locale={locale} dict={dict} />}
         {playa.length || puerto.length ? (
           <>
-            <Forecast points={playa} locale={locale} dict={dict} title={dict.places.playa.name} />
-            <Forecast points={puerto} locale={locale} dict={dict} title={dict.places.puerto.name} />
+            <Forecast forecast={playa} locale={locale} w={dict.wind} t={labels} title={dict.places.playa.name} />
+            <Forecast forecast={puerto} locale={locale} w={dict.wind} t={labels} title={dict.places.puerto.name} />
             <p className="text-[0.95rem] text-grafit lg:col-span-2">
-              <a href="https://api.met.no/" target="_blank" rel="noreferrer" className="hover:text-negre">{t.source}</a>
+              <a href="https://api.met.no/" target="_blank" rel="noreferrer" className="inline-block py-1.5 hover:text-negre">{t.source}</a>
             </p>
           </>
         ) : (

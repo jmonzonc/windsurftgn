@@ -20,6 +20,7 @@ import { JsonLd } from "@/components/ui/JsonLd";
 import { Photo } from "@/components/ui/Photo";
 import { Places } from "@/components/ui/Places";
 import { Wave } from "@/components/ui/Wave";
+import { HeroWind } from "@/components/wind/HeroWind";
 import { measuredHour } from "@/components/wind/MeasuredWind";
 import { WindLab } from "@/components/wind/WindLab";
 
@@ -35,8 +36,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function Home({ params }: Props) {
   const { locale, dict } = await loadPage(params);
   const h = dict.home;
-  const [[now], measured] = await Promise.all([getForecast("playa", 1), getMeasured(MEASURED_HOURS.hero)]);
-  const shown = measured ?? now;
+  const [forecast, measured] = await Promise.all([getForecast("playa", 36), getMeasured(MEASURED_HOURS.hero)]);
   const [quote, ...others] = [...dict.reviews.items].sort((a, b) => a.text.length - b.text.length);
 
   return (
@@ -50,11 +50,7 @@ export default async function Home({ params }: Props) {
         ctaPlan={h.ctaPlan}
         ctaActivities={h.ctaActivities}
         names={Object.fromEntries(FILM.map((f) => [f.slug, dict.items[f.slug].name]))}
-        wind={shown ? {
-          time: shown.time,
-          label: measured ? `${dict.wind.measured.replace("{time}", measuredHour(measured.time, locale))} (AEMET)` : `${dict.wind.now} (${dict.wind.forecast})`,
-          text: `${shown.knots} ${dict.wind.knots}${shown.dir ? `, ${dict.wind.dirs[shown.dir]}` : ""}`,
-        } : null}
+        wind={<HeroWind measured={measured} measuredLabel={measured ? `${dict.wind.measured.replace("{time}", measuredHour(measured.time, locale))} (AEMET)` : ""} forecast={forecast} t={dict.wind} href={`/${locale}/viento`} />}
         labels={{ pause: dict.wind.pause, play: dict.wind.play, motionOn: dict.common.motionOn, motionOff: dict.common.motionOff }}
       />
 
@@ -75,7 +71,7 @@ export default async function Home({ params }: Props) {
 
       <div className="relative z-10">
         <Wave className="text-negre" />
-        <WindLab t={dict.wind} title={h.windTitle} more={h.windLink} href={`/${locale}/viento`} live={now ? { knots: now.knots, dir: now.dir, deg: now.deg } : null} />
+        <WindLab t={dict.wind} title={h.windTitle} more={h.windLink} href={`/${locale}/viento`} forecast={forecast} />
       </div>
 
       <section aria-labelledby="t-grupos" className="bg-negre">

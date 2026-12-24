@@ -27,7 +27,8 @@ const isNumber = (n: unknown): n is number => typeof n === "number" && Number.is
 
 /** AEMET responde en dos pasos: primero una dirección temporal y luego los datos. Si algo falla lanza, para no guardar el fallo. */
 const read = unstable_cache(
-  async (): Promise<Measured> => {
+  // La franja solo distingue la entrada de caché: sin ella, tras horas sin visitas se serviría primero el dato viejo
+  async (_slot: number): Promise<Measured> => {
     const first = (await request(`${ORIGIN}/opendata/api/observacion/convencional/datos/estacion/${STATION}`, process.env.AEMET_API_KEY?.trim())) as { datos?: string };
     if (!first.datos || new URL(first.datos).origin !== ORIGIN) throw new Error("AEMET sin datos");
     const rows = await request(first.datos);
@@ -53,7 +54,7 @@ const read = unstable_cache(
 export async function getMeasured(maxHours: number): Promise<Measured | null> {
   try {
     if (!process.env.AEMET_API_KEY) throw new Error("falta AEMET_API_KEY");
-    const m = await read();
+    const m = await read(Math.floor(Date.now() / 600_000));
     const age = Date.now() - Date.parse(m.time);
     if (age < -600_000 || age > maxHours * 3600_000) throw new Error(`último viento de ${m.time}, última observación de ${m.published}`);
     return m;

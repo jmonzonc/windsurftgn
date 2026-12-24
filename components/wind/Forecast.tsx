@@ -1,12 +1,18 @@
+"use client";
+
 import type { Dictionary } from "@/lib/dictionary";
 import type { WindPoint } from "@/lib/wind-band";
 import { intlLocale, type Locale } from "@/lib/i18n";
 import { windAdvice, windBand } from "@/lib/wind-band";
+import { useUpcoming } from "./useUpcoming";
 
 const FILL = { b0: "bg-arena", b1: "bg-[color-mix(in_oklab,var(--color-carpa)_45%,white)]", b2: "bg-carpa", b3: "bg-[color-mix(in_oklab,var(--color-carpa)_66%,black)]", b4: "bg-negre" } as const;
 
-export function Forecast({ points, locale, dict, title }: { points: WindPoint[]; locale: Locale; dict: Dictionary; title: string }) {
-  const { wind: w, windPage: t } = dict;
+type Labels = Pick<Dictionary["windPage"], "unavailable" | "hour" | "speed" | "direction" | "temp" | "gusts">;
+type Props = { forecast: WindPoint[]; locale: Locale; w: Dictionary["wind"]; t: Labels; title: string };
+
+export function Forecast({ forecast, locale, w, t, title }: Props) {
+  const points = useUpcoming(forecast, 24);
   if (!points.length) return <div><h2 className="t-3">{title}</h2><p className="mt-4 max-w-[46ch] text-grafit">{t.unavailable}</p></div>;
   const hour = new Intl.DateTimeFormat(intlLocale[locale], { hour: "2-digit", minute: "2-digit", timeZone: "Europe/Madrid" });
   const top = Math.max(24, ...points.map((p) => p.gust ?? p.knots));

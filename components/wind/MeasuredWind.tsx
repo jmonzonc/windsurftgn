@@ -23,7 +23,7 @@ export function MeasuredWind({ measured, locale, dict }: { measured: Measured; l
         <div className="max-w-[56ch]">
           <p>{t.measuredNote}</p>
           <p className="mt-3 text-[0.95rem] text-grafit">
-            <a href="https://www.aemet.es/" target="_blank" rel="noreferrer" className="hover:text-negre">{t.measuredSource}</a>
+            <a href="https://www.aemet.es/" target="_blank" rel="noreferrer" className="inline-block py-1.5 hover:text-negre">{t.measuredSource}</a>
           </p>
         </div>
       </section>
