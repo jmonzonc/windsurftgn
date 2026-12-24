@@ -29,7 +29,7 @@ const isNumber = (n: unknown): n is number => typeof n === "number" && Number.is
 /** AEMET responde en dos pasos: primero una dirección temporal y luego los datos. Si algo falla lanza, para no guardar el fallo. */
 const read = unstable_cache(
   async (): Promise<Measured> => {
-    const first = (await request(`${ORIGIN}/opendata/api/observacion/convencional/datos/estacion/${STATION}`, process.env.AEMET_API_KEY)) as { datos?: string };
+    const first = (await request(`${ORIGIN}/opendata/api/observacion/convencional/datos/estacion/${STATION}`, process.env.AEMET_API_KEY?.trim())) as { datos?: string };
     if (!first.datos || new URL(first.datos).origin !== ORIGIN) throw new Error("AEMET sin datos");
     const rows = await request(first.datos);
     if (!Array.isArray(rows)) throw new Error("AEMET sin datos");
@@ -50,11 +50,12 @@ const read = unstable_cache(
 
 /** Último viento medido por AEMET. Devuelve null sin clave, si AEMET falla o si el dato es viejo: entonces queda la previsión. */
 export async function getMeasured(): Promise<Measured | null> {
-  if (!process.env.AEMET_API_KEY) return null;
   try {
+    if (!process.env.AEMET_API_KEY) throw new Error("falta AEMET_API_KEY");
     const m = await read();
     const age = Date.now() - Date.parse(m.time);
-    return age > -600_000 && age < MAX_AGE ? m : null;
+    if (age < -600_000 || age > MAX_AGE) throw new Error(`último dato de ${m.time}`);
+    return m;
   } catch (error) {
     console.error("Viento medido no disponible:", error instanceof Error ? error.message : "error desconocido");
     return null;
