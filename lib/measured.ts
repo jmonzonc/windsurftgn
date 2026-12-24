@@ -55,7 +55,8 @@ export async function getMeasured(): Promise<Measured | null> {
     const m = await read();
     const age = Date.now() - Date.parse(m.time);
     return age > -600_000 && age < MAX_AGE ? m : null;
-  } catch {
+  } catch (error) {
+    console.error("Viento medido no disponible:", error instanceof Error ? error.message : "error desconocido");
     return null;
   }
 }
