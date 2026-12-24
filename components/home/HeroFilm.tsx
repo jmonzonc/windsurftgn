@@ -9,6 +9,7 @@ import { MotionToggle } from "@/components/motion/MotionToggle";
 import { Rise } from "@/components/motion/Rise";
 import { Icon } from "@/components/ui/Icon";
 import { Fresh } from "@/components/wind/Fresh";
+import { MEASURED_HOURS } from "@/lib/wind-band";
 
 type Props = {
   locale: Locale;
@@ -170,7 +171,7 @@ export function HeroFilm({ locale, slogan, title, lead, alt, ctaPlan, ctaActivit
                 </li>
               ))}
             </ul>
-            {wind && <Fresh time={wind.time}>
+            {wind && <Fresh time={wind.time} hours={MEASURED_HOURS.hero}>
               <Link href={`/${locale}/viento`} className="group hidden shrink-0 pt-3 text-right leading-tight no-underline nav:block">
                 <span className="block text-sm text-white/80">{wind.label}</span>
                 <span className="text-lg font-bold text-celeste underline decoration-transparent underline-offset-4 transition-colors group-hover:decoration-current">{wind.text}<Icon name="arrow" className="ml-1.5 inline h-4 w-4 transition-transform group-hover:translate-x-1" /></span>

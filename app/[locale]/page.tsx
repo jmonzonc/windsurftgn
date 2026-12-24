@@ -7,6 +7,7 @@ import { loadPage } from "@/lib/params";
 import { faqSchema } from "@/lib/schema";
 import { PLACES } from "@/lib/site";
 import { getMeasured } from "@/lib/measured";
+import { MEASURED_HOURS } from "@/lib/wind-band";
 import { getForecast } from "@/lib/wind";
 import { ActivityTrack } from "@/components/home/ActivityTrack";
 import { Courses } from "@/components/home/Courses";
@@ -34,7 +35,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function Home({ params }: Props) {
   const { locale, dict } = await loadPage(params);
   const h = dict.home;
-  const [[now], measured] = await Promise.all([getForecast("playa", 1), getMeasured()]);
+  const [[now], measured] = await Promise.all([getForecast("playa", 1), getMeasured(MEASURED_HOURS.hero)]);
   const shown = measured ?? now;
   const [quote, ...others] = [...dict.reviews.items].sort((a, b) => a.text.length - b.text.length);
 

@@ -1,6 +1,7 @@
 import type { Dictionary } from "@/lib/dictionary";
 import type { Measured } from "@/lib/measured";
 import { intlLocale, type Locale } from "@/lib/i18n";
+import { MEASURED_HOURS } from "@/lib/wind-band";
 import { Fresh } from "./Fresh";
 
 export const measuredHour = (time: string, locale: Locale) =>
@@ -9,7 +10,7 @@ export const measuredHour = (time: string, locale: Locale) =>
 export function MeasuredWind({ measured, locale, dict }: { measured: Measured; locale: Locale; dict: Dictionary }) {
   const { wind: w, windPage: t } = dict;
   return (
-    <Fresh time={measured.time}>
+    <Fresh time={measured.time} hours={MEASURED_HOURS.page}>
       <section aria-labelledby="t-medido" className="grid gap-6 rounded-3xl bg-arena p-7 sm:p-10 lg:col-span-2 lg:grid-cols-[1fr_1.1fr] lg:items-end lg:gap-16">
         <div>
           <h2 id="t-medido" className="t-3">{t.measuredTitle}</h2>

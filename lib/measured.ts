@@ -10,7 +10,6 @@ const ORIGIN = "https://opendata.aemet.es";
 /** Tarragona ciudad: la estación oficial con viento más cercana, a unos 6 km de Playa Larga. */
 const STATION = "0042Y";
 const KNOTS = 1.94384;
-const MAX_AGE = 3 * 3600_000;
 
 const request = async (url: string, key?: string) => {
   const res = await fetch(url, { headers: key ? { api_key: key } : {}, cache: "no-store", signal: AbortSignal.timeout(5000) });
@@ -50,13 +49,13 @@ const read = unstable_cache(
   { revalidate: 600 }
 );
 
-/** Último viento medido por AEMET. Devuelve null sin clave, si AEMET falla o si el dato es viejo: entonces queda la previsión. */
-export async function getMeasured(): Promise<Measured | null> {
+/** Último viento medido por AEMET, con `maxHours` de antigüedad como mucho. Devuelve null sin clave, si AEMET falla o si el dato es más viejo: entonces queda la previsión. */
+export async function getMeasured(maxHours: number): Promise<Measured | null> {
   try {
     if (!process.env.AEMET_API_KEY) throw new Error("falta AEMET_API_KEY");
     const m = await read();
     const age = Date.now() - Date.parse(m.time);
-    if (age < -600_000 || age > MAX_AGE) throw new Error(`último viento de ${m.time}, última observación de ${m.published}`);
+    if (age < -600_000 || age > maxHours * 3600_000) throw new Error(`último viento de ${m.time}, última observación de ${m.published}`);
     return m;
   } catch (error) {
     console.error("Viento medido no disponible:", error instanceof Error ? error.message : "error desconocido");

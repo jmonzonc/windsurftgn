@@ -4,6 +4,7 @@ import { loadPage } from "@/lib/params";
 import { breadcrumbSchema } from "@/lib/schema";
 import { SITE } from "@/lib/site";
 import { getMeasured } from "@/lib/measured";
+import { MEASURED_HOURS } from "@/lib/wind-band";
 import { getForecast } from "@/lib/wind";
 import { WhatsAppIcon } from "@/components/ui/Icon";
 import { JsonLd } from "@/components/ui/JsonLd";
@@ -26,7 +27,7 @@ const FROM = [225, 315, 90];
 export default async function Wind({ params }: Props) {
   const { locale, dict } = await loadPage(params);
   const t = dict.windPage;
-  const [playa, puerto, measured] = await Promise.all([getForecast("playa"), getForecast("puerto"), getMeasured()]);
+  const [playa, puerto, measured] = await Promise.all([getForecast("playa"), getForecast("puerto"), getMeasured(MEASURED_HOURS.page)]);
   return (
     <>
       <PageHead title={t.h1} lead={t.lead} backdrop={<WindField knots={playa[0]?.knots ?? 14} deg={playa[0]?.deg ?? 220} />} />

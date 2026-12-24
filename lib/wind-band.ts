@@ -14,3 +14,6 @@ export const windAdvice = (knots: number, dir: WindDir) => {
   const band = windBand(knots);
   return (band === "b1" || band === "b2") && OFFSHORE.includes(dir) ? "offshore" : band;
 };
+
+/** Antigüedad máxima del viento medido. AEMET publica con varias horas de retraso: la portada pasa antes a la previsión, y la página de viento lo enseña con su hora. */
+export const MEASURED_HOURS = { hero: 3, page: 6 } as const;
