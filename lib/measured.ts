@@ -2,7 +2,7 @@ import { unstable_cache } from "next/cache";
 import type { WindDir } from "./wind-band";
 import { toDir } from "./wind-band";
 
-export type Measured = { time: string; knots: number; gust: number | null; dir: WindDir | null };
+export type Measured = { time: string; published: string; knots: number; gust: number | null; dir: WindDir | null };
 
 type Observation = { fint?: string; vv?: number; vmax?: number; dv?: number };
 
@@ -33,18 +33,20 @@ const read = unstable_cache(
     if (!first.datos || new URL(first.datos).origin !== ORIGIN) throw new Error("AEMET sin datos");
     const rows = await request(first.datos);
     if (!Array.isArray(rows)) throw new Error("AEMET sin datos");
-    let last: Measured | null = null;
+    let last: Omit<Measured, "published"> | null = null;
+    let published = "";
     for (const { fint, vv, vmax, dv } of rows as Observation[]) {
       const time = fint ? toIso(fint) : null;
+      if (time && time > published) published = time;
       if (!time || !isNumber(vv) || (last && last.time >= time)) continue;
       const knots = Math.round(vv * KNOTS);
       // En calma AEMET manda dirección 0, que no es tramontana
       last = { time, knots, gust: isNumber(vmax) ? Math.round(vmax * KNOTS) : null, dir: knots && isNumber(dv) ? toDir(dv) : null };
     }
     if (!last) throw new Error("AEMET sin viento");
-    return last;
+    return { ...last, published };
   },
-  ["aemet", STATION],
+  ["aemet", "2", STATION],
   { revalidate: 600 }
 );
 
@@ -54,7 +56,7 @@ export async function getMeasured(): Promise<Measured | null> {
     if (!process.env.AEMET_API_KEY) throw new Error("falta AEMET_API_KEY");
     const m = await read();
     const age = Date.now() - Date.parse(m.time);
-    if (age < -600_000 || age > MAX_AGE) throw new Error(`último dato de ${m.time}`);
+    if (age < -600_000 || age > MAX_AGE) throw new Error(`último viento de ${m.time}, última observación de ${m.published}`);
     return m;
   } catch (error) {
     console.error("Viento medido no disponible:", error instanceof Error ? error.message : "error desconocido");
