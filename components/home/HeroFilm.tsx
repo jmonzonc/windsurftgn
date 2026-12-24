@@ -8,6 +8,7 @@ import { FILM, FILM_LENGTH } from "@/lib/media";
 import { MotionToggle } from "@/components/motion/MotionToggle";
 import { Rise } from "@/components/motion/Rise";
 import { Icon } from "@/components/ui/Icon";
+import { Fresh } from "@/components/wind/Fresh";
 
 type Props = {
   locale: Locale;
@@ -18,7 +19,7 @@ type Props = {
   ctaPlan: string;
   ctaActivities: string;
   names: Partial<Record<Slug, string>>;
-  wind: { text: string; label: string } | null;
+  wind: { time: string; text: string; label: string } | null;
   labels: { pause: string; play: string; motionOn: string; motionOff: string };
 };
 
@@ -169,12 +170,12 @@ export function HeroFilm({ locale, slogan, title, lead, alt, ctaPlan, ctaActivit
                 </li>
               ))}
             </ul>
-            {wind && (
+            {wind && <Fresh time={wind.time}>
               <a href="#viento" className="hidden shrink-0 pt-3 text-right leading-tight no-underline nav:block">
                 <span className="block text-sm text-white/80">{wind.label}</span>
                 <span className="text-lg font-bold text-celeste">{wind.text}</span>
               </a>
-            )}
+            </Fresh>}
             <button type="button" onClick={toggle} aria-label={paused ? labels.play : labels.pause} className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border-2 border-white/60 transition-colors hover:border-carpa hover:bg-carpa hover:text-negre">
               <Icon name={paused ? "play" : "pause"} />
             </button>

@@ -6,6 +6,7 @@ import { pageMetadata } from "@/lib/metadata";
 import { loadPage } from "@/lib/params";
 import { faqSchema } from "@/lib/schema";
 import { PLACES } from "@/lib/site";
+import { getMeasured } from "@/lib/measured";
 import { getForecast } from "@/lib/wind";
 import { ActivityTrack } from "@/components/home/ActivityTrack";
 import { Courses } from "@/components/home/Courses";
@@ -18,6 +19,7 @@ import { JsonLd } from "@/components/ui/JsonLd";
 import { Photo } from "@/components/ui/Photo";
 import { Places } from "@/components/ui/Places";
 import { Wave } from "@/components/ui/Wave";
+import { measuredHour } from "@/components/wind/MeasuredWind";
 import { WindLab } from "@/components/wind/WindLab";
 
 type Props = { params: Promise<{ locale: string }> };
@@ -32,7 +34,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function Home({ params }: Props) {
   const { locale, dict } = await loadPage(params);
   const h = dict.home;
-  const [now] = await getForecast("playa", 1);
+  const [[now], measured] = await Promise.all([getForecast("playa", 1), getMeasured()]);
+  const shown = measured ?? now;
   const [quote, ...others] = [...dict.reviews.items].sort((a, b) => a.text.length - b.text.length);
 
   return (
@@ -46,7 +49,11 @@ export default async function Home({ params }: Props) {
         ctaPlan={h.ctaPlan}
         ctaActivities={h.ctaActivities}
         names={Object.fromEntries(FILM.map((f) => [f.slug, dict.items[f.slug].name]))}
-        wind={now ? { label: dict.wind.now, text: `${now.knots} ${dict.wind.knots}, ${dict.wind.dirs[now.dir]}` } : null}
+        wind={shown ? {
+          time: shown.time,
+          label: measured ? `${dict.wind.measured.replace("{time}", measuredHour(measured.time, locale))} (AEMET)` : `${dict.wind.now} (${dict.wind.forecast})`,
+          text: `${shown.knots} ${dict.wind.knots}${shown.dir ? `, ${dict.wind.dirs[shown.dir]}` : ""}`,
+        } : null}
         labels={{ pause: dict.wind.pause, play: dict.wind.play, motionOn: dict.common.motionOn, motionOff: dict.common.motionOff }}
       />
 

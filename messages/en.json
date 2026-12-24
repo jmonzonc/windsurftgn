@@ -97,10 +97,11 @@
   "wind": {
     "label": "Try changing the wind",
     "now": "Now at Playa Larga",
+    "measured": "Tarragona city, measured at {time}",
     "forecast": "forecast",
     "knots": "knots",
     "from": "from the",
-    "reset": "Back to the real wind",
+    "reset": "Back to the forecast",
     "pause": "Pause the video",
     "play": "Resume the video",
     "dirs": {
@@ -131,6 +132,9 @@
     "speed": "Wind",
     "direction": "Direction",
     "source": "Data from MET Norway, CC BY 4.0 licence. Updated every 30 minutes.",
+    "measuredTitle": "Measured wind",
+    "measuredNote": "Measured by the AEMET station in the city, about 6 km from Playa Larga and 55 m above sea level. The wind at the beach can be different, so compare it with the forecast for each spot.",
+    "measuredSource": "Source: AEMET. Provisional data.",
     "unavailable": "We can't read the forecast right now. Message us on WhatsApp and we'll tell you what the sea is doing.",
     "guideTitle": "The winds on this coast",
     "guide": [

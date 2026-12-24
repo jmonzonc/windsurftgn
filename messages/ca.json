@@ -97,10 +97,11 @@
   "wind": {
     "label": "Prova de canviar el vent",
     "now": "Ara a la Platja Llarga",
+    "measured": "Tarragona ciutat, mesurat a les {time}",
     "forecast": "previsió",
     "knots": "nusos",
     "from": "de",
-    "reset": "Tornar al vent real",
+    "reset": "Tornar a la previsió",
     "pause": "Aturar el vídeo",
     "play": "Reprendre el vídeo",
     "dirs": {
@@ -131,6 +132,9 @@
     "speed": "Vent",
     "direction": "Direcció",
     "source": "Dades de MET Norway, llicència CC BY 4.0. Actualitzades cada 30 minuts.",
+    "measuredTitle": "Vent mesurat",
+    "measuredNote": "El mesura l'estació d'AEMET a la ciutat, a uns 6 km de la Platja Llarga i a 55 m d'altitud. A la platja pot bufar diferent: compara'l amb la previsió de cada punt.",
+    "measuredSource": "Font: AEMET. Dades provisionals.",
     "unavailable": "Ara mateix no podem llegir la previsió. Escriu-nos per WhatsApp i et diem com està el mar.",
     "guideTitle": "Els vents d'aquesta costa",
     "guide": [

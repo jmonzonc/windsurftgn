@@ -97,10 +97,11 @@
   "wind": {
     "label": "Prueba a cambiar el viento",
     "now": "Ahora en Playa Larga",
+    "measured": "Tarragona ciudad, medido a las {time}",
     "forecast": "previsión",
     "knots": "nudos",
     "from": "de",
-    "reset": "Volver al viento real",
+    "reset": "Volver a la previsión",
     "pause": "Pausar el vídeo",
     "play": "Reanudar el vídeo",
     "dirs": {
@@ -131,6 +132,9 @@
     "speed": "Viento",
     "direction": "Dirección",
     "source": "Datos de MET Norway, licencia CC BY 4.0. Actualizados cada 30 minutos.",
+    "measuredTitle": "Viento medido",
+    "measuredNote": "Lo mide la estación de AEMET en la ciudad, a unos 6 km de Playa Larga y a 55 m de altitud. En la playa puede soplar distinto: compáralo con la previsión de cada punto.",
+    "measuredSource": "Fuente: AEMET. Datos provisionales.",
     "unavailable": "Ahora mismo no podemos leer la previsión. Escríbenos por WhatsApp y te decimos cómo está el mar.",
     "guideTitle": "Los vientos de esta costa",
     "guide": [

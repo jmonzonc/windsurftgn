@@ -3,12 +3,14 @@ import { pageMetadata } from "@/lib/metadata";
 import { loadPage } from "@/lib/params";
 import { breadcrumbSchema } from "@/lib/schema";
 import { SITE } from "@/lib/site";
+import { getMeasured } from "@/lib/measured";
 import { getForecast } from "@/lib/wind";
 import { WhatsAppIcon } from "@/components/ui/Icon";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { PageHead } from "@/components/ui/PageHead";
 import { WindField } from "@/components/wind/WindField";
 import { Forecast } from "@/components/wind/Forecast";
+import { MeasuredWind } from "@/components/wind/MeasuredWind";
 
 export const revalidate = 1800;
 
@@ -24,11 +26,12 @@ const FROM = [225, 315, 90];
 export default async function Wind({ params }: Props) {
   const { locale, dict } = await loadPage(params);
   const t = dict.windPage;
-  const [playa, puerto] = await Promise.all([getForecast("playa"), getForecast("puerto")]);
+  const [playa, puerto, measured] = await Promise.all([getForecast("playa"), getForecast("puerto"), getMeasured()]);
   return (
     <>
       <PageHead title={t.h1} lead={t.lead} backdrop={<WindField knots={playa[0]?.knots ?? 14} deg={playa[0]?.deg ?? 220} />} />
       <div className="marco grid gap-14 py-16 lg:grid-cols-2 lg:gap-16 lg:py-28">
+        {measured && <MeasuredWind measured={measured} locale={locale} dict={dict} />}
         {playa.length || puerto.length ? (
           <>
             <Forecast points={playa} locale={locale} dict={dict} title={dict.places.playa.name} />
