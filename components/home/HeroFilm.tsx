@@ -171,10 +171,10 @@ export function HeroFilm({ locale, slogan, title, lead, alt, ctaPlan, ctaActivit
               ))}
             </ul>
             {wind && <Fresh time={wind.time}>
-              <a href="#viento" className="hidden shrink-0 pt-3 text-right leading-tight no-underline nav:block">
+              <Link href={`/${locale}/viento`} className="group hidden shrink-0 pt-3 text-right leading-tight no-underline nav:block">
                 <span className="block text-sm text-white/80">{wind.label}</span>
-                <span className="text-lg font-bold text-celeste">{wind.text}</span>
-              </a>
+                <span className="text-lg font-bold text-celeste underline decoration-transparent underline-offset-4 transition-colors group-hover:decoration-current">{wind.text}<Icon name="arrow" className="ml-1.5 inline h-4 w-4 transition-transform group-hover:translate-x-1" /></span>
+              </Link>
             </Fresh>}
             <button type="button" onClick={toggle} aria-label={paused ? labels.play : labels.pause} className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border-2 border-white/60 transition-colors hover:border-carpa hover:bg-carpa hover:text-negre">
               <Icon name={paused ? "play" : "pause"} />

@@ -28,13 +28,13 @@ export function WindLab({ t, title, more, href, live }: Props) {
         <h2 id="t-viento" data-m="titulo" className="t-2 max-w-[13ch]">{live ? title : t.label}</h2>
         {/* Nada de este bloque cambia de tamaño con el valor: si el deslizador se mueve, el dedo lo pierde */}
         <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,min(600px,52%))] lg:items-end lg:gap-16">
-          <p className="flex items-end gap-5">
-            <output htmlFor="nudos" aria-live="off" className="inclina shrink-0 text-[clamp(7rem,25vw,14rem)] lg:text-[calc(var(--u)*21)] font-black leading-[0.72] tracking-[-0.07em] tabular-nums text-carpa">{knots}</output>
+          <Link href={href} className="group flex w-fit items-end gap-5 no-underline">
+            <output htmlFor="nudos" aria-live="off" className="inclina shrink-0 text-[clamp(7rem,25vw,14rem)] lg:text-[calc(var(--u)*21)] font-black leading-[0.72] tracking-[-0.07em] tabular-nums text-carpa transition-colors duration-300 group-hover:text-white">{knots}</output>
             <span className="pb-1 text-xl font-semibold leading-tight lg:text-[calc(var(--u)*1.9)]">
               {t.knots}
               {live && <span aria-hidden={!real} className={`block text-celeste transition-opacity duration-300 ${real ? "" : "opacity-0"}`}>{t.from} {t.dirs[live.dir]}</span>}
             </span>
-          </p>
+          </Link>
           <div className="min-w-0">
             <div className="grid items-end">
               {[...new Set<Advice>([advice, ...BANDS])].map((b) => (
