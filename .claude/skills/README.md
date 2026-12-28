@@ -20,7 +20,7 @@ Añadidas el 28-12-2026, tras leer scripts, hooks y licencias.
 
 | Skill | Origen (commit) | Licencia | Notas |
 |---|---|---|---|
-| `seo` y 25 `seo-*`, más 16 agentes en `.claude/agents` | github.com/AgriciDaniel/claude-seo 3.0.1 (`63e1a59`) | MIT; `seo-flow`, CC BY 4.0 | Fuera: `seo-shopify`, `seo-ecommerce`, `seo-posthog` y `seo-image-gen` (servicios que no se usan). Sin sus hooks, que interceptarían cada lectura y escritura. Quitado el pie publicitario que `/seo` añadía a los informes. Rutas adaptadas al repositorio; el entorno Python va en `~/.local/share/claude-seo`. |
+| `seo` y 25 `seo-*`, más 17 agentes en `.claude/agents` | github.com/AgriciDaniel/claude-seo 3.0.1 (`63e1a59`) | MIT; `seo-flow`, CC BY 4.0 | Fuera: `seo-shopify`, `seo-ecommerce`, `seo-posthog` y `seo-image-gen` (servicios que no se usan). Sin sus hooks, que interceptarían cada lectura y escritura. Quitado el pie publicitario que `/seo` añadía a los informes. Rutas adaptadas al repositorio; el entorno Python va en `~/.local/share/claude-seo`. |
 | `geo-optimizer` | github.com/Auriti-Labs/geo-optimizer-skill 4.34.1 (`a8074e4`) | MIT | Quitada la publicidad de su servicio de pago. La orden `geo` sale de PyPI. |
 | 28 `blender-*` | github.com/EL4CTEO/blender-skills 2.1.3 (`d26a132`) | MIT (`blender-core/LICENSE`) | Quitados los metadatos de Codex. |
 | `mcp-blender-nube` | propia | — | Blender 5.3.1 (`bpy`) y MCP for Blender 2.7.0 (GPL-3.0, se instala de PyPI, no se copia aquí) con Poly Haven. |
