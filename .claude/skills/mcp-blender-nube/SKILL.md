@@ -9,7 +9,7 @@ Norma del proyecto: todo lo 3D se hace con MCP for Blender, las skills `blender-
 
 ## En un hilo en la nube
 
-No hay instalador de Blender (`download.blender.org` está bloqueado). Se usa `bpy` 5.3.1, el módulo oficial de Blender en PyPI.
+Se usa `bpy` 5.3.1, el módulo oficial de Blender en PyPI, en vez del programa completo.
 
 ```bash
 S="${CLAUDE_SKILL_DIR}/scripts"
