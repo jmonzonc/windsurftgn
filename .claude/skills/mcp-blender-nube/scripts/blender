@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# Hace de ejecutable `blender -b` sobre el módulo bpy oficial de PyPI.
+set -euo pipefail
+aqui="$(cd "$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")" && pwd)"
+py="${BLENDER_NUBE_HOME:-$HOME/.blender-nube}/venv/bin/python"
+[ -x "$py" ] || { echo "Falta el entorno: ejecuta $aqui/preparar.sh" >&2; exit 2; }
+exec "$py" "$aqui/blender_cli.py" "$aqui/blender" "$@"
