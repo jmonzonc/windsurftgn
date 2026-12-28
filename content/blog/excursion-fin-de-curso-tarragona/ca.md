@@ -71,4 +71,4 @@ Fins a 50 a l'aigua al mateix temps i més de 100 si es rota entre aigua i sorra
 Aviseu-nos abans. Segons el cas proposem activitats a la riba o a la sorra, perquè ningú es quedi fora.
 
 ### Què passa si fa vent o mal temps?
-La decisió d'entrar a l'aigua la pren l'equip a la platja. Per això demanem una data alternativa en reservar.
+La decisió d'entrar a l'aigua la pren l'equip a la platja. Per això convé acordar una data alternativa en reservar.

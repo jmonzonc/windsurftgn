@@ -27,7 +27,7 @@ export default async function Blog({ params }: Props) {
         </div>
       </header>
       <div className="marco grid gap-x-6 gap-y-14 pb-24 pt-12 sm:grid-cols-2 lg:grid-cols-3 lg:gap-y-20 lg:pb-32 lg:pt-16">
-        {articles.map((a) => <PostCard key={a.slug} article={a} locale={locale} dict={dict} heading="h2" />)}
+        {articles.map((a, i) => <PostCard key={a.slug} article={a} locale={locale} dict={dict} heading="h2" priority={i === 0} />)}
       </div>
       <JsonLd data={blogSchema(articles, locale, dict)} />
       <JsonLd data={breadcrumbSchema(locale, [{ name: dict.common.home, path: "" }, { name: dict.nav.blog, path: "/blog" }])} />

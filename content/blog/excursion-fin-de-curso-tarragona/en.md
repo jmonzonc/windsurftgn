@@ -71,4 +71,4 @@ Up to 50 on the water at the same time, and more than 100 if they rotate between
 Tell us beforehand. Depending on the case we suggest activities at the water's edge or on the sand, so nobody is left out.
 
 ### What happens if it's windy or the weather is bad?
-The team on the beach decides whether anyone goes in the water. That is why we ask for an alternative date when you book.
+The team on the beach decides whether anyone goes in the water. That is why it helps to agree an alternative date when you book.

@@ -71,4 +71,4 @@ Hasta 50 en el agua al mismo tiempo y más de 100 si se rota entre agua y arena.
 Avisadnos antes. Según el caso proponemos actividades en la orilla o en la arena, para que nadie se quede fuera.
 
 ### ¿Qué pasa si hace viento o mal tiempo?
-La decisión de entrar al agua la toma el equipo en la playa. Por eso pedimos una fecha alternativa al reservar.
+La decisión de entrar al agua la toma el equipo en la playa. Por eso conviene acordar una fecha alternativa al reservar.

@@ -71,4 +71,4 @@ Bis zu 50 gleichzeitig auf dem Wasser und über 100, wenn zwischen Wasser und St
 Sagt uns vorher Bescheid. Je nach Fall schlagen wir Aktivitäten am Ufer oder im Sand vor, damit niemand außen vor bleibt.
 
 ### Was passiert bei Wind oder schlechtem Wetter?
-Ob es ins Wasser geht, entscheidet das Team am Strand. Deshalb fragen wir bei der Buchung nach einem Ausweichtermin.
+Ob es ins Wasser geht, entscheidet das Team am Strand. Deshalb lohnt es sich, bei der Buchung einen Ausweichtermin zu vereinbaren.

@@ -71,4 +71,4 @@ Jusqu'à 50 sur l'eau en même temps et plus de 100 en alternant eau et sable.
 Prévenez-nous avant. Selon le cas, nous proposons des activités au bord de l'eau ou sur le sable, pour que personne ne reste à l'écart.
 
 ### Que se passe-t-il en cas de vent ou de mauvais temps ?
-C'est l'équipe sur la plage qui décide si l'on va à l'eau. C'est pourquoi nous demandons une date de repli à la réservation.
+C'est l'équipe sur la plage qui décide si l'on va à l'eau. Mieux vaut donc convenir d'une date de repli à la réservation.
