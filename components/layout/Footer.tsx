@@ -47,6 +47,7 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
               {COURSES.map((s) => <li key={s}><Link href={p + itemPath(s)} className={link}>{dict.items[s].name}</Link></li>)}
               <li><Link href={`${p}/grupos`} className={link}>{dict.nav.grupos}</Link></li>
               <li><Link href={`${p}/viento`} className={link}>{dict.nav.viento}</Link></li>
+              <li><Link href={`${p}/blog`} className={link}>{dict.nav.blog}</Link></li>
               <li><Link href={`${p}/contacto`} className={link}>{dict.nav.contacto}</Link></li>
             </ul>
           </nav>

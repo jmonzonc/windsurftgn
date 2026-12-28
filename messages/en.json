@@ -28,6 +28,7 @@
     "actividades": "Activities",
     "grupos": "Groups",
     "viento": "Wind",
+    "blog": "Blog",
     "contacto": "Contact"
   },
   "units": {
@@ -493,5 +494,20 @@
   "notFound": {
     "title": "The wind has carried this page off",
     "text": "The address doesn't exist or has changed. You can carry on from here:"
+  },
+  "blog": {
+    "seoTitle": "Windsurfing and water sports blog, Tarragona",
+    "seoDesc": "Guides from the school: learning to windsurf, the wind at Playa Larga, kayak routes, activity prices and school trips in Tarragona, Spain.",
+    "h1": "Guides to getting on the water in Tarragona",
+    "lead": "What people ask us most about lessons, wind, routes and groups, with prices and sources.",
+    "summary": "Short answer",
+    "toc": "In this guide",
+    "faq": "Common questions",
+    "sources": "Sources",
+    "ask": "Ask on WhatsApp",
+    "related": "Try it yourself",
+    "more": "More guides",
+    "home": "Guides from the school",
+    "all": "See all guides"
   }
 }

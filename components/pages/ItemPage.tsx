@@ -3,8 +3,10 @@ import { ViewTransition } from "react";
 import type { Dictionary } from "@/lib/dictionary";
 import type { Locale } from "@/lib/i18n";
 import { ACTIVITIES, CATALOG, COURSES, itemPath, type Slug } from "@/lib/catalog";
+import { postsFor } from "@/lib/posts";
 import { breadcrumbSchema, itemSchema } from "@/lib/schema";
 import { SITE } from "@/lib/site";
+import { PostRow } from "@/components/blog/PostRow";
 import { Ribbon } from "@/components/motion/Ribbon";
 import { Rise } from "@/components/motion/Rise";
 import { PlannerSection } from "@/components/planner/PlannerSection";
@@ -131,6 +133,8 @@ export function ItemPage({ slug, locale, dict }: { slug: Slug; locale: Locale; d
         <h2 data-m="titulo" className="t-1 mb-8 lg:mb-[calc(var(--u)*4)]">{f.where}</h2>
         <Places dict={dict} keys={item.place === "ambas" ? ["playa", "puerto"] : [item.place]} />
       </section>
+
+      <PostRow slugs={postsFor(slug)} title={dict.blog.more} locale={locale} dict={dict} />
 
       <section className="marco pb-20 lg:pb-28">
         <h2 data-m="titulo" className="t-1 mb-8 lg:mb-[calc(var(--u)*4)]">{dict.common.others}</h2>

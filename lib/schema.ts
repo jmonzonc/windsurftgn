@@ -1,6 +1,8 @@
 import type { Dictionary } from "./dictionary";
 import type { Locale } from "./i18n";
+import type { Article } from "./blog";
 import { ALL_SLUGS, CATALOG, itemPath, type Slug } from "./catalog";
+import { postPath, POSTS } from "./posts";
 import { OPENING_HOURS, PLACES, SITE, type PlaceKey, type PlaceRef } from "./site";
 
 const BUSINESS_ID = `${SITE.url}/#business`;
@@ -108,6 +110,58 @@ export function itemSchema(slug: Slug, locale: Locale, dict: Dictionary) {
       hasCourseInstance: { "@type": "CourseInstance", courseMode: "Onsite", location: placeRefs(item.place) },
     };
   return { ...base, "@type": "Service", serviceType: t.name, areaServed: { "@type": "City", name: "Tarragona" }, availableChannel: { "@type": "ServiceChannel", serviceLocation: placeRefs(item.place), servicePhone: SITE.phoneIntl } };
+}
+
+const articleNode = (a: Article, locale: Locale) => {
+  const url = `${SITE.url}/${locale}${postPath(a.slug)}`;
+  const { published, updated, photo } = POSTS[a.slug];
+  return {
+    "@type": "BlogPosting",
+    "@id": `${url}#articulo`,
+    headline: a.title,
+    description: a.description,
+    url,
+    image: `${SITE.url}${photo.src}`,
+    datePublished: published,
+    dateModified: updated,
+    inLanguage: locale,
+    author: { "@id": BUSINESS_ID },
+    publisher: { "@id": BUSINESS_ID },
+  };
+};
+
+export const blogSchema = (articles: Article[], locale: Locale, dict: Dictionary) => ({
+  "@context": "https://schema.org",
+  "@type": "Blog",
+  "@id": `${SITE.url}/${locale}/blog#blog`,
+  name: dict.blog.h1,
+  description: dict.blog.seoDesc,
+  url: `${SITE.url}/${locale}/blog`,
+  inLanguage: locale,
+  publisher: { "@id": BUSINESS_ID },
+  blogPost: articles.map((a) => articleNode(a, locale)),
+});
+
+export function articleSchema(a: Article, locale: Locale, dict: Dictionary) {
+  const post = POSTS[a.slug];
+  const node = articleNode(a, locale);
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        ...node,
+        mainEntityOfPage: node.url,
+        abstract: a.summary,
+        wordCount: a.words,
+        isPartOf: { "@id": `${SITE.url}/${locale}/blog#blog` },
+        about: post.items.map((s) => ({ "@type": "Thing", name: dict.items[s].name, url: `${SITE.url}/${locale}${itemPath(s)}` })),
+        ...(post.sources.length ? { citation: post.sources.map((s) => ({ "@type": "CreativeWork", name: s.name, url: s.url })) } : {}),
+      },
+      ...(a.faq.length
+        ? [{ "@type": "FAQPage", "@id": `${node.url}#preguntas`, inLanguage: locale, mainEntity: a.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }]
+        : []),
+    ],
+  };
 }
 
 export const breadcrumbSchema = (locale: Locale, crumbs: { name: string; path: string }[]) => ({

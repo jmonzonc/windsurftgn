@@ -28,6 +28,7 @@
     "actividades": "Actividades",
     "grupos": "Grupos",
     "viento": "Viento",
+    "blog": "Blog",
     "contacto": "Contacto"
   },
   "units": {
@@ -493,5 +494,20 @@
   "notFound": {
     "title": "Esta página se la ha llevado el viento",
     "text": "La dirección no existe o ha cambiado. Desde aquí puedes seguir:"
+  },
+  "blog": {
+    "seoTitle": "Blog de windsurf y deportes acuáticos en Tarragona",
+    "seoDesc": "Guías de la escuela: cómo aprender windsurf, qué viento hace en Playa Larga, rutas en kayak, precios de actividades y salidas de colegio en Tarragona.",
+    "h1": "Guías para meterse en el agua en Tarragona",
+    "lead": "Lo que más nos preguntáis sobre cursos, viento, rutas y grupos, con precios y fuentes.",
+    "summary": "Respuesta corta",
+    "toc": "En esta guía",
+    "faq": "Preguntas frecuentes",
+    "sources": "Fuentes",
+    "ask": "Preguntar por WhatsApp",
+    "related": "Para probarlo",
+    "more": "Más guías",
+    "home": "Guías de la escuela",
+    "all": "Ver todas las guías"
   }
 }

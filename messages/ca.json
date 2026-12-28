@@ -28,6 +28,7 @@
     "actividades": "Activitats",
     "grupos": "Grups",
     "viento": "Vent",
+    "blog": "Blog",
     "contacto": "Contacte"
   },
   "units": {
@@ -493,5 +494,20 @@
   "notFound": {
     "title": "Aquesta pàgina se l'ha endut el vent",
     "text": "L'adreça no existeix o ha canviat. Des d'aquí pots continuar:"
+  },
+  "blog": {
+    "seoTitle": "Blog de windsurf i esports aquàtics a Tarragona",
+    "seoDesc": "Guies de l'escola: com aprendre windsurf, quin vent fa a la Platja Llarga, rutes en caiac, preus d'activitats i sortides escolars a Tarragona.",
+    "h1": "Guies per ficar-se a l'aigua a Tarragona",
+    "lead": "El que més ens pregunteu sobre cursos, vent, rutes i grups, amb preus i fonts.",
+    "summary": "Resposta curta",
+    "toc": "En aquesta guia",
+    "faq": "Preguntes freqüents",
+    "sources": "Fonts",
+    "ask": "Preguntar per WhatsApp",
+    "related": "Per provar-ho",
+    "more": "Més guies",
+    "home": "Guies de l'escola",
+    "all": "Veure totes les guies"
   }
 }
