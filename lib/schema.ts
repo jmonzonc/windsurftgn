@@ -1,7 +1,7 @@
 import type { Dictionary } from "./dictionary";
 import type { Locale } from "./i18n";
 import type { Article } from "./blog";
-import { ALL_SLUGS, CATALOG, itemPath, type Slug } from "./catalog";
+import { ALL_SLUGS, CATALOG, itemPath, rateLabel, type Slug } from "./catalog";
 import { postPath, POSTS } from "./posts";
 import { OPENING_HOURS, PLACES, SITE, type PlaceKey, type PlaceRef } from "./site";
 
@@ -24,7 +24,7 @@ const hours = OPENING_HOURS.map((h) => ({ "@type": "OpeningHoursSpecification", 
 const offers = (slug: Slug, dict: Dictionary, locale: Locale) =>
   CATALOG[slug].rates.map((r) => ({
     "@type": "Offer",
-    name: `${dict.items[slug].name}, ${dict.units[r.unit]}`,
+    name: `${dict.items[slug].name}, ${rateLabel(r, dict.units)}`,
     price: r.amount,
     priceCurrency: "EUR",
     url: `${SITE.url}/${locale}${itemPath(slug)}`,

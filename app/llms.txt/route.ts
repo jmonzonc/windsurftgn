@@ -1,4 +1,4 @@
-import { ALL_SLUGS, CATALOG, formatPrice, itemPath } from "@/lib/catalog";
+import { ALL_SLUGS, CATALOG, formatPrice, itemPath, rateLabel } from "@/lib/catalog";
 import { getArticle } from "@/lib/blog";
 import { getDictionary } from "@/lib/dictionary";
 import { localeNames, locales } from "@/lib/i18n";
@@ -24,7 +24,7 @@ export async function GET() {
     "## Courses, activities and prices",
     "",
     ...ALL_SLUGS.map((s) => {
-      const rates = CATALOG[s].rates.map((r) => `${formatPrice(r.amount, "en")} ${d.units[r.unit]}`).join("; ") || d.common.onRequest;
+      const rates = CATALOG[s].rates.map((r) => `${formatPrice(r.amount, "en")} ${rateLabel(r, d.units)}`).join("; ") || d.common.onRequest;
       return `- [${d.items[s].h1}](${SITE.url}/en${itemPath(s)}): ${d.items[s].short} ${rates}. ${d.places[CATALOG[s].place].name}.`;
     }),
     "",

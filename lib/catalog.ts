@@ -9,7 +9,7 @@ export type ActivitySlug = (typeof ACTIVITIES)[number];
 export type Slug = CourseSlug | ActivitySlug;
 export const ALL_SLUGS: Slug[] = [...COURSES, ...ACTIVITIES];
 
-export type Rate = { amount: number; unit: keyof Dictionary["units"] };
+export type Rate = { amount: number; unit: Exclude<keyof Dictionary["units"], "perKayak">; per?: "perKayak" };
 export type Photo = { src: string; w: number; h: number; focus?: string; /** Nombre en images/fondo e images/recorte si la foto está separada en capas. */ depth?: string; /** Acercamiento sobre el deportista cuando sale pequeño. */ zoom?: number };
 
 type Item = {
@@ -57,7 +57,7 @@ export const CATALOG: Record<Slug, Item> = {
   kayak: {
     kind: "actividades",
     place: "playa",
-    rates: [{ amount: 25, unit: "h" }, { amount: 70, unit: "half" }, { amount: 100, unit: "day" }],
+    rates: [{ amount: 25, unit: "h", per: "perKayak" }, { amount: 70, unit: "half", per: "perKayak" }, { amount: 100, unit: "day", per: "perKayak" }],
     max: 4,
     photo: { ...deep("actividad-kayak", 1400, 933, "45% 58%"), zoom: 1.45 },
     extra: [img("banana-kayak-agua", 1400, 1050, "50% 66%")],
@@ -120,3 +120,5 @@ export function estimate(slug: Slug, people: number): number | null {
       return null;
   }
 }
+
+export const rateLabel = (r: Rate, units: Dictionary["units"]) => (r.per ? `${units[r.unit]}, ${units[r.per]}` : units[r.unit]);

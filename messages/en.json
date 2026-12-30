@@ -39,6 +39,7 @@
     "soloH": "private lesson, 1 hour",
     "pack3H": "per person per hour, group of 3",
     "pull12": "12-minute run",
+    "perKayak": "per kayak",
     "micro": "water-start mini course"
   },
   "facts": {
@@ -234,7 +235,6 @@
       ],
       "tips": [
         "Leave your phone and glasses ashore.",
-        "Coming with children? Ask us about the minimum age first.",
         "In July and August, book a few days ahead."
       ],
       "alt": "Group in helmets and life jackets on a yellow banana boat towed by the motorboat"
@@ -457,7 +457,7 @@
     "when": "Day",
     "people": "People",
     "note": "Anything we should know",
-    "notePh": "Level, ages, best time for you",
+    "notePh": "Level, best time for you",
     "less": "Remove one person",
     "more": "Add one person",
     "estimate": "Estimated price",
