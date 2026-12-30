@@ -4,11 +4,13 @@ import { ACTIVITIES, COURSES } from "@/lib/catalog";
 import { FILM } from "@/lib/media";
 import { pageMetadata } from "@/lib/metadata";
 import { loadPage } from "@/lib/params";
+import { POST_SLUGS } from "@/lib/posts";
 import { faqSchema } from "@/lib/schema";
 import { PLACES } from "@/lib/site";
 import { getMeasured } from "@/lib/measured";
 import { MEASURED_HOURS } from "@/lib/wind-band";
 import { getForecast } from "@/lib/wind";
+import { PostRow } from "@/components/blog/PostRow";
 import { ActivityTrack } from "@/components/home/ActivityTrack";
 import { Courses } from "@/components/home/Courses";
 import { HeroFilm } from "@/components/home/HeroFilm";
@@ -120,7 +122,9 @@ export default async function Home({ params }: Props) {
 
       <PlannerSection locale={locale} dict={dict} />
 
-      <section aria-labelledby="t-faq" className="marco grid gap-10 py-24 lg:grid-cols-[1fr_1.7fr] lg:gap-16 lg:py-40">
+      <PostRow slugs={POST_SLUGS} title={dict.blog.home} locale={locale} dict={dict} />
+
+      <section aria-labelledby="t-faq" className="marco grid gap-10 pb-24 lg:grid-cols-[1fr_1.7fr] lg:gap-16 lg:pb-40">
         <h2 id="t-faq" data-m="titulo" className="t-2 self-start lg:sticky lg:top-28">{h.faqTitle}</h2>
         <Faq items={dict.faq} />
       </section>

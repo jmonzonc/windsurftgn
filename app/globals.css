@@ -279,6 +279,14 @@ html[data-mov="todo"] .asoma { animation: asoma 900ms var(--racha); }
 .hondo .capa-r { translate: calc(var(--dx) * 7px) calc(var(--dy) * 5px); }
 @media (hover: hover) { .hondo:hover .capa-r { scale: calc(1.19 * var(--z, 1)); } .hondo:hover .capa-f { scale: calc(1.1 * var(--z, 1)); } }
 
+/* Tabla más ancha que la pantalla: sombra en el borde mientras queden columnas por ver */
+.tabla { background:
+  linear-gradient(to left, var(--color-arena) 40%, transparent) right / 56px 100% no-repeat local,
+  linear-gradient(to right, var(--color-arena) 40%, transparent) left / 56px 100% no-repeat local,
+  linear-gradient(to left, rgb(0 0 0 / 0.34), transparent) right / 26px 100% no-repeat scroll,
+  linear-gradient(to right, rgb(0 0 0 / 0.34), transparent) left / 26px 100% no-repeat scroll,
+  var(--color-arena); }
+
 /* Barra de progreso de lectura */
 .lectura { position: fixed; inset: 0 0 auto; z-index: 70; height: 4px; background: var(--color-carpa); transform-origin: 0 0; transform: scaleX(0); }
 

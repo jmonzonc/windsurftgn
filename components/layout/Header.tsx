@@ -101,7 +101,7 @@ export function Header({ locale, nav, common, names }: Props) {
   const filled = solid || panel;
   const roll = (text: string) => <span className="rueda"><span>{text}</span><span aria-hidden="true">{text}</span></span>;
 
-  const links = ["escuela", "actividades", "grupos", "viento", "contacto"] as const;
+  const links = ["escuela", "actividades", "grupos", "viento", "blog", "contacto"] as const;
 
   return (
     <header className={`sobre-oscuro fixed inset-x-0 top-0 z-50 text-white transition-transform duration-700 ease-racha focus-within:translate-y-0 ${away && !panel && !menu ? "-translate-y-full" : ""}`} onPointerLeave={mouse(hide)}>

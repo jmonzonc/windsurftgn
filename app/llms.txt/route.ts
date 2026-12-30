@@ -1,6 +1,8 @@
 import { ALL_SLUGS, CATALOG, formatPrice, itemPath } from "@/lib/catalog";
+import { getArticle } from "@/lib/blog";
 import { getDictionary } from "@/lib/dictionary";
 import { localeNames, locales } from "@/lib/i18n";
+import { POST_SLUGS, postPath } from "@/lib/posts";
 import { PLACES, SITE } from "@/lib/site";
 
 export const dynamic = "force-static";
@@ -8,6 +10,7 @@ export const dynamic = "force-static";
 /** Resumen en texto plano para asistentes de IA, generado del mismo catálogo que pinta la web. */
 export async function GET() {
   const d = await getDictionary("en");
+  const articles = await Promise.all(POST_SLUGS.map((s) => getArticle(s, "en")));
   const lines = [
     `# ${SITE.name}`,
     "",
@@ -24,6 +27,10 @@ export async function GET() {
       const rates = CATALOG[s].rates.map((r) => `${formatPrice(r.amount, "en")} ${d.units[r.unit]}`).join("; ") || d.common.onRequest;
       return `- [${d.items[s].h1}](${SITE.url}/en${itemPath(s)}): ${d.items[s].short} ${rates}. ${d.places[CATALOG[s].place].name}.`;
     }),
+    "",
+    "## Guides",
+    "",
+    ...articles.map((a) => `- [${a.title}](${SITE.url}/en${postPath(a.slug)}): ${a.summary}`),
     "",
     "## Questions",
     "",

@@ -28,6 +28,7 @@
     "actividades": "Activités",
     "grupos": "Groupes",
     "viento": "Vent",
+    "blog": "Blog",
     "contacto": "Contact"
   },
   "units": {
@@ -493,5 +494,20 @@
   "notFound": {
     "title": "Le vent a emporté cette page",
     "text": "L'adresse n'existe pas ou a changé. Tu peux continuer d'ici :"
+  },
+  "blog": {
+    "seoTitle": "Blog planche à voile et sports nautiques, Tarragone",
+    "seoDesc": "Les guides de l'école : apprendre la planche à voile, le vent à Playa Larga, balades en kayak, prix des activités et sorties scolaires à Tarragone.",
+    "h1": "Guides pour se mettre à l'eau à Tarragone",
+    "lead": "Ce qu'il faut savoir sur les cours, le vent, les parcours et les groupes, avec prix et sources.",
+    "summary": "En bref",
+    "toc": "Dans ce guide",
+    "faq": "Questions fréquentes",
+    "sources": "Sources",
+    "ask": "Demander sur WhatsApp",
+    "related": "Pour essayer",
+    "more": "Autres guides",
+    "home": "Les guides de l'école",
+    "all": "Voir tous les guides"
   }
 }
