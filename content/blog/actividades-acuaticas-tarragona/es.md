@@ -2,7 +2,7 @@
 title: Actividades acuáticas en Tarragona: precios, plazas y cuál elegir
 seoTitle: Actividades acuáticas en Tarragona: precios y plazas
 description: Comparativa de banana, kayak, paddle surf, big paddle, paseo en barco, esquí náutico y windsurf en Tarragona: precio, plazas y punto de salida.
-summary: Sin experiencia puedes hacer banana ({{banana-boat.person12}} por persona, 12 minutos), kayak o paddle surf ({{kayak.h}} la hora), big paddle surf ({{big-paddle-surf.h}} la tabla para hasta {{big-paddle-surf.max}}) o un paseo en lancha con patrón ({{paseos-barco.h}} la hora, hasta {{paseos-barco.max}} personas). Lo de motor sale del puerto; lo demás, de Playa Larga.
+summary: Sin experiencia puedes hacer banana ({{banana-boat.person12}} por persona, 12 minutos), kayak o paddle surf ({{kayak.h}} la hora, por kayak o por tabla), big paddle surf ({{big-paddle-surf.h}} la tabla para hasta {{big-paddle-surf.max}}) o un paseo en lancha con patrón ({{paseos-barco.h}} la hora, hasta {{paseos-barco.max}} personas). Lo de motor sale del puerto; lo demás, de Playa Larga.
 alt: Grupo remando de rodillas sobre una tabla gigante de paddle surf
 ---
 Lo primero que conviene mirar es el punto de salida. Trabajamos desde dos sitios de Tarragona, y pasar de uno a otro lleva un rato en coche.
@@ -12,7 +12,7 @@ Lo primero que conviene mirar es el punto de salida. Trabajamos desde dos sitios
 | Actividad | Precio | Plazas | Sale de |
 |---|---|---|---|
 | [Banana boat](/actividades/banana-boat) | {{banana-boat.person12}} por persona, 12 min | Hasta {{banana-boat.max}} | Puerto |
-| [Kayak](/actividades/kayak) | {{kayak.h}} la hora, {{kayak.half}} medio día | Hasta {{kayak.max}} | Playa Larga |
+| [Kayak](/actividades/kayak) | {{kayak.h}} la hora, {{kayak.half}} medio día, por kayak | Hasta {{kayak.max}} | Playa Larga |
 | [Paddle surf o surf](/actividades/alquiler-surf) | {{alquiler-surf.h}} la hora, {{alquiler-surf.half}} medio día | Por tabla | Playa Larga |
 | [Big paddle surf](/actividades/big-paddle-surf) | {{big-paddle-surf.h}} la hora, por tabla | Hasta {{big-paddle-surf.max}} | Playa Larga |
 | [Paseo en barco](/actividades/paseos-barco) | {{paseos-barco.h}} la hora, por lancha | Hasta {{paseos-barco.max}} | Puerto |
@@ -21,7 +21,7 @@ Lo primero que conviene mirar es el punto de salida. Trabajamos desde dos sitios
 
 ## Cuál elegir según con quién vengas
 
-**En familia.** El kayak de hasta {{kayak.max}} plazas permite ir todos juntos y a vuestro ritmo. Si los niños quieren velocidad, la banana; pregúntanos antes la edad mínima.
+**En familia.** El kayak de hasta {{kayak.max}} plazas permite ir todos juntos y a vuestro ritmo. Si queréis velocidad, la banana.
 
 **En pareja.** Dos tablas de paddle surf a primera hora, con el mar más plano. Si preferís no remar, la lancha con patrón.
 

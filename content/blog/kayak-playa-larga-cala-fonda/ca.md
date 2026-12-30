@@ -2,7 +2,7 @@
 title: Caiac a Tarragona: la costa de la Platja Llarga a Cala Fonda
 seoTitle: Caiac a Tarragona: de la Platja Llarga a Cala Fonda
 description: Què es veu remant des de la Platja Llarga cap a Cala Fonda, la Roca Plana i la Punta de la Móra, quan sortir segons el vent i quant costa el caiac.
-summary: Des de la Platja Llarga, remant cap al nord-est, la costa passa de sorra a penya-segat baix i pineda: el Bosc de la Marquesa, Cala Fonda (Waikiki), la Roca Plana i la Punta de la Móra. Surt al matí, abans que pugi la brisa. El caiac costa {{kayak.h}} l'hora i {{kayak.half}} mig dia, amb models de fins a {{kayak.max}} places.
+summary: Des de la Platja Llarga, remant cap al nord-est, la costa passa de sorra a penya-segat baix i pineda: el Bosc de la Marquesa, Cala Fonda (Waikiki), la Roca Plana i la Punta de la Móra. Surt al matí, abans que pugi la brisa. Cada caiac costa {{kayak.h}} l'hora i {{kayak.half}} mig dia, amb models de fins a {{kayak.max}} places.
 alt: Dues persones remant en un caiac groc a prop de la costa
 ---
 Per terra, a Cala Fonda només s'hi arriba a peu. Des de l'aigua veus el que el camí amaga: la roca, les cales i el bosc que baixa fins a la vora.
@@ -27,7 +27,7 @@ Amb vent de terra (mestral, ponent o tramuntana) no t'has d'allunyar, encara que
 
 ## Quant de temps reservar
 
-| Lloguer | Preu | Per a què dona |
+| Lloguer | Preu per caiac | Per a què dona |
 |---|---|---|
 | 1 hora | {{kayak.h}} | Remar davant de la Platja Llarga i provar-ho |
 | Mig dia | {{kayak.half}} | Anar cap a les cales amb calma i parar |
@@ -51,7 +51,7 @@ Armilla posada, aigua, gorra, crema solar, calçat que es pugui mullar i el mòb
 Per provar el caiac davant de la Platja Llarga, no. Per anar cap a les cales convé saber girar i remar una estona seguida, i sortir amb el mar pla.
 
 ### S'hi pot anar amb criatures?
-Hi ha caiacs de fins a 4 places. Digues-nos les edats quan reservis i et proposem el model i la distància.
+Hi ha caiacs de fins a 4 places. Digues-nos quants sou quan reservis i et proposem el model i la distància.
 
 ### Es pot arribar a Cala Fonda en cotxe?
 No. A peu s'hi arriba des de la Platja Llarga o des de la urbanització de la Móra, pel Bosc de la Marquesa.

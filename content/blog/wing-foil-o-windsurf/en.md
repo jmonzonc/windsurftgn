@@ -12,7 +12,7 @@ In windsurfing the sail is attached to the board by the mast. In wing foiling yo
 | | Windsurf | Wing foil |
 |---|---|---|
 | Beginner course | [8 hours minimum](https://www.rya.org.uk/training/courses/start-windsurfing-wsc) | [Up to 4 hours](https://www.rya.org.uk/course-finder/learn-to-wingsurf/) with the wing and no foil, plus [8 to 10 hours](https://www.rya.org.uk/training/courses/wingfoiling-first-flight-wgfoil) for first flights |
-| Wind to enjoy it | [From about 8 knots](https://www.surf-store.com/posts/wing-foiling-vs-windsurfing-2026) | [From about 12 knots](https://www.surf-store.com/posts/wing-foiling-vs-windsurfing-2026) to fly |
+| Wind to enjoy it | A gentle breeze is enough | [More than windsurfing](https://www.surf-store.com/posts/wing-foiling-vs-windsurfing-2026), to fly |
 | Gear | Board, mast, sail and boom | Inflatable wing, board and foil |
 | If the wind drops | You sail back slowly | The wing stops holding itself up and you paddle |
 | Price here | {{windsurf.soloH}} an hour, or {{windsurf.pack3H}} per person in a group of 3 | Depends on the stage |

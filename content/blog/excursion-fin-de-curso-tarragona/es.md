@@ -56,7 +56,7 @@ Son medias de diez años de [SeaTemperature.info](https://seatemperature.info/sp
 Mandadnos esto por WhatsApp o desde la página de [grupos](/grupos):
 
 - Número de alumnos y de profesores.
-- Curso o edades.
+- Curso.
 - Fecha y una alternativa por si hace mal tiempo.
 - Hora de llegada y de salida.
 - Cuántos no saben nadar o necesitan apoyo.

@@ -2,7 +2,7 @@
 title: Kayak en Tarragona: la costa de Playa Larga a Cala Fonda
 seoTitle: Kayak en Tarragona: de Playa Larga a Cala Fonda
 description: Qué se ve remando desde Playa Larga hacia Cala Fonda, Roca Plana y la Punta de la Móra, cuándo salir según el viento y cuánto cuesta el kayak.
-summary: Desde Playa Larga, remando hacia el noreste, la costa pasa de arena a acantilado bajo y pinar: el Bosc de la Marquesa, Cala Fonda (Waikiki), la Roca Plana y la Punta de la Móra. Sal por la mañana, antes de que suba la brisa. El kayak cuesta {{kayak.h}} la hora y {{kayak.half}} medio día, con modelos de hasta {{kayak.max}} plazas.
+summary: Desde Playa Larga, remando hacia el noreste, la costa pasa de arena a acantilado bajo y pinar: el Bosc de la Marquesa, Cala Fonda (Waikiki), la Roca Plana y la Punta de la Móra. Sal por la mañana, antes de que suba la brisa. Cada kayak cuesta {{kayak.h}} la hora y {{kayak.half}} medio día, con modelos de hasta {{kayak.max}} plazas.
 alt: Dos personas remando en un kayak amarillo cerca de la costa
 ---
 Por tierra, a Cala Fonda solo se llega andando. Desde el agua ves lo que el sendero tapa: la roca, las calas y el bosque que baja hasta el borde.
@@ -27,7 +27,7 @@ Con viento de tierra (mistral, poniente o tramontana) no hay que alejarse, aunqu
 
 ## Cuánto tiempo reservar
 
-| Alquiler | Precio | Para qué da |
+| Alquiler | Precio por kayak | Para qué da |
 |---|---|---|
 | 1 hora | {{kayak.h}} | Remar delante de Playa Larga y probar |
 | Medio día | {{kayak.half}} | Ir hacia las calas con calma y parar |
@@ -51,7 +51,7 @@ Chaleco puesto, agua, gorra, crema solar, calzado que se pueda mojar y el móvil
 Para probar el kayak delante de Playa Larga, no. Para ir hacia las calas conviene saber girar y remar un rato seguido, y salir con el mar plano.
 
 ### ¿Se puede ir con niños?
-Hay kayaks de hasta 4 plazas. Dinos las edades cuando reserves y te proponemos el modelo y la distancia.
+Hay kayaks de hasta 4 plazas. Dinos cuántos sois cuando reserves y te proponemos el modelo y la distancia.
 
 ### ¿Se puede llegar a Cala Fonda en coche?
 No. A pie se llega desde Playa Larga o desde la urbanización de la Móra, por el Bosc de la Marquesa.

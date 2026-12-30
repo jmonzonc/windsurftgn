@@ -19,18 +19,18 @@ In Tarragona kann man das ganze Jahr surfen, aber der Wind im Juni und der im De
 
 | Monat | Wind | Wasser (Mittel) | Geeignet für |
 |---|---|---|---|
-| Januar | Nordwest | 14,1 °C | Erfahrene mit dickem Neopren |
-| Februar | Nordwest | 13,4 °C | Erfahrene mit dickem Neopren |
+| Januar | Nordwest | 14,1 °C | Erfahrene |
+| Februar | Nordwest | 13,4 °C | Erfahrene |
 | März | Südwest | 13,7 °C | alle, die schon surfen |
 | April | Südwest | 15 °C | alle, die schon surfen |
-| Mai | Südwest | 17,9 °C | den Einstieg, mit Neopren |
+| Mai | Südwest | 17,9 °C | den Einstieg |
 | Juni | Südwest | 22,1 °C | den Einstieg |
 | Juli | Südwest | 25,4 °C | den Einstieg |
 | August | Südwest | 26,4 °C | den Einstieg |
 | September | Südwest, wechselnd | 25 °C | Einstieg und Fortschritt |
 | Oktober | Nordwest | 22,2 °C | Fortschritt |
 | November | Nordwest | 18,4 °C | alle, die schon surfen |
-| Dezember | Nordwest | 15,6 °C | Erfahrene mit dickem Neopren |
+| Dezember | Nordwest | 15,6 °C | Erfahrene |
 
 Die Windangaben stammen aus der genannten Studie, die nach Jahreszeiten gliedert, die Wassertemperatur ist das Zehnjahresmittel von [SeaTemperature.info](https://seatemperature.info/spain/tarragona-water-temperature.html). Die letzte Spalte ist unsere eigene Einschätzung.
 
@@ -40,16 +40,9 @@ Die Seebrise, hier Marinada genannt, [beginnt meist zwischen 9 und 11 Uhr, nimmt
 
 Für die Buchung heißt das: Früh am Tag ist das Meer flacher, gut für Kajak und SUP. Gegen Mittag reicht die Brise für die erste Windsurfstunde, und am Nachmittag weht es meist stärker.
 
-## Wie viele Knoten du brauchst
+## Die Richtung zählt so viel wie die Stärke
 
-| Wind | Was passt |
-|---|---|
-| unter 6 Knoten | Kajak, SUP und Bananenboot |
-| 6 bis 12 Knoten | erste Windsurfstunde |
-| 12 bis 21 Knoten | Windsurfen und Wingfoilen |
-| über 21 Knoten | nur, wenn du sicher gleitest |
-
-Das sind Richtwerte. Die Richtung zählt so viel wie die Stärke: Bei ablandigem Wind (Nord, Nordwest oder West) sieht das Meer vom Ufer aus flach aus, und der Rückweg wird deutlich schwerer. Frag uns, bevor du rausgehst.
+Bei ablandigem Wind (Nord, Nordwest oder West) sieht das Meer vom Ufer aus flach aus, und der Rückweg wird deutlich schwerer. Frag uns, bevor du rausgehst.
 
 Auf der [Windseite](/viento) steht die Vorhersage nach Stunden für die Playa Larga und den Hafen. Wie der erste Tag abläuft, liest du im Ratgeber [Windsurfen lernen](/blog/aprender-windsurf).
 

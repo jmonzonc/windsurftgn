@@ -2,7 +2,7 @@
 title: Kayak à Tarragone : la côte de Playa Larga à Cala Fonda
 seoTitle: Kayak à Tarragone : de Playa Larga à Cala Fonda
 description: Ce qu'on voit en pagayant de Playa Larga vers Cala Fonda, Roca Plana et Punta de la Móra, quand partir selon le vent et le prix du kayak.
-summary: Depuis Playa Larga, vers le nord-est, la côte passe du sable à de petites falaises et à la pinède : Bosc de la Marquesa, Cala Fonda (Waikiki), Roca Plana et Punta de la Móra. Pars le matin, avant que la brise monte. Le kayak coûte {{kayak.h}} de l'heure et {{kayak.half}} la demi-journée, avec des modèles jusqu'à {{kayak.max}} places.
+summary: Depuis Playa Larga, vers le nord-est, la côte passe du sable à de petites falaises et à la pinède : Bosc de la Marquesa, Cala Fonda (Waikiki), Roca Plana et Punta de la Móra. Pars le matin, avant que la brise monte. Chaque kayak coûte {{kayak.h}} de l'heure et {{kayak.half}} la demi-journée, avec des modèles jusqu'à {{kayak.max}} places.
 alt: Deux personnes pagayant dans un kayak jaune près de la côte
 ---
 Par la terre, on ne rejoint Cala Fonda qu'à pied. Depuis l'eau, tu vois ce que le sentier cache : la roche, les criques et la forêt qui descend jusqu'au bord.
@@ -27,7 +27,7 @@ Par vent de terre (mestral, ponant ou tramontane), il ne faut pas s'éloigner, m
 
 ## Combien de temps réserver
 
-| Location | Prix | Ce que ça permet |
+| Location | Prix par kayak | Ce que ça permet |
 |---|---|---|
 | 1 heure | {{kayak.h}} | Pagayer devant Playa Larga et essayer |
 | Demi-journée | {{kayak.half}} | Aller vers les criques tranquillement, avec des pauses |
@@ -51,7 +51,7 @@ Gilet enfilé, eau, casquette, crème solaire, chaussures qui peuvent se mouille
 Pour essayer le kayak devant Playa Larga, non. Pour aller vers les criques, il vaut mieux savoir tourner et pagayer un moment sans s'arrêter, et partir par mer plate.
 
 ### Peut-on y aller avec des enfants ?
-Il existe des kayaks jusqu'à 4 places. Donne-nous les âges au moment de réserver et nous te proposerons un modèle et une distance.
+Il existe des kayaks jusqu'à 4 places. Dis-nous combien vous êtes au moment de réserver et nous te proposerons un modèle et une distance.
 
 ### Peut-on aller à Cala Fonda en voiture ?
 Non. On y va à pied par le Bosc de la Marquesa, depuis Playa Larga ou depuis le lotissement de la Móra.

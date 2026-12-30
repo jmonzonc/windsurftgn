@@ -2,7 +2,7 @@
 title: Wassersport in Tarragona: Preise, Plätze und was zu wem passt
 seoTitle: Wassersport in Tarragona: Preise und Plätze
 description: Bananenboot, Kajak, SUP, Big SUP, Bootsfahrt, Wasserski und Windsurfen in Tarragona im Vergleich: Preis, Plätze und Startpunkt.
-summary: Ohne Vorkenntnisse gehen Bananenboot ({{banana-boat.person12}} pro Person, 12 Minuten), Kajak oder SUP ({{kayak.h}} pro Stunde), Big SUP ({{big-paddle-surf.h}} pro Board für bis zu {{big-paddle-surf.max}} Personen) und eine Bootsfahrt mit Skipper ({{paseos-barco.h}} pro Stunde, bis zu {{paseos-barco.max}} Personen). Alles mit Motor startet im Hafen, der Rest an der Playa Larga.
+summary: Ohne Vorkenntnisse gehen Bananenboot ({{banana-boat.person12}} pro Person, 12 Minuten), Kajak oder SUP ({{kayak.h}} pro Stunde, je Kajak oder Board), Big SUP ({{big-paddle-surf.h}} pro Board für bis zu {{big-paddle-surf.max}} Personen) und eine Bootsfahrt mit Skipper ({{paseos-barco.h}} pro Stunde, bis zu {{paseos-barco.max}} Personen). Alles mit Motor startet im Hafen, der Rest an der Playa Larga.
 alt: Gruppe paddelt kniend auf einem riesigen SUP-Board
 ---
 Schau zuerst auf den Startpunkt. Wir arbeiten an zwei Orten in Tarragona, und mit dem Auto dauert der Weg vom einen zum anderen eine Weile.
@@ -12,7 +12,7 @@ Schau zuerst auf den Startpunkt. Wir arbeiten an zwei Orten in Tarragona, und mi
 | Aktivität | Preis | Plätze | Start |
 |---|---|---|---|
 | [Bananenboot](/actividades/banana-boat) | {{banana-boat.person12}} pro Person, 12 Min. | bis {{banana-boat.max}} | Hafen |
-| [Kajak](/actividades/kayak) | {{kayak.h}} pro Stunde, {{kayak.half}} halber Tag | bis {{kayak.max}} | Playa Larga |
+| [Kajak](/actividades/kayak) | {{kayak.h}} pro Stunde, {{kayak.half}} halber Tag, je Kajak | bis {{kayak.max}} | Playa Larga |
 | [SUP oder Surfboard](/actividades/alquiler-surf) | {{alquiler-surf.h}} pro Stunde, {{alquiler-surf.half}} halber Tag | pro Board | Playa Larga |
 | [Big SUP](/actividades/big-paddle-surf) | {{big-paddle-surf.h}} pro Stunde und Board | bis {{big-paddle-surf.max}} | Playa Larga |
 | [Bootsfahrt](/actividades/paseos-barco) | {{paseos-barco.h}} pro Stunde und Boot | bis {{paseos-barco.max}} | Hafen |
@@ -21,7 +21,7 @@ Schau zuerst auf den Startpunkt. Wir arbeiten an zwei Orten in Tarragona, und mi
 
 ## Was zu wem passt
 
-**Familien.** Im Kajak für bis zu {{kayak.max}} Personen bleiben alle zusammen und ihr bestimmt das Tempo. Wollen die Kinder Geschwindigkeit, dann das Bananenboot; frag uns vorher nach dem Mindestalter.
+**Familien.** Im Kajak für bis zu {{kayak.max}} Personen bleiben alle zusammen und ihr bestimmt das Tempo. Wollt ihr Geschwindigkeit, dann das Bananenboot.
 
 **Paare.** Zwei SUP-Boards früh am Tag, wenn das Meer flacher ist. Wer nicht paddeln möchte, nimmt das Boot mit Skipper.
 

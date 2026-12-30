@@ -56,7 +56,7 @@ These are ten-year averages from [SeaTemperature.info](https://seatemperature.in
 Send us this on WhatsApp or through the [groups page](/grupos):
 
 - Number of pupils and teachers.
-- School year or ages.
+- School year.
 - Date, plus an alternative in case of bad weather.
 - Arrival and departure times.
 - How many can't swim or need support.

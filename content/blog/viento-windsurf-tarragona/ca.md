@@ -19,18 +19,18 @@ L'estudi climàtic d'[Albert Cardona sobre Torredembarra](https://raco.cat/index
 
 | Mes | Vent dominant | Aigua (mitjana) | Va bé per a |
 |---|---|---|---|
-| Gener | Nord-oest | 14,1 °C | Experiència i neoprè gruixut |
-| Febrer | Nord-oest | 13,4 °C | Experiència i neoprè gruixut |
+| Gener | Nord-oest | 14,1 °C | Qui té experiència |
+| Febrer | Nord-oest | 13,4 °C | Qui té experiència |
 | Març | Sud-oest | 13,7 °C | Qui ja navega |
 | Abril | Sud-oest | 15 °C | Qui ja navega |
-| Maig | Sud-oest | 17,9 °C | Començar, amb neoprè |
+| Maig | Sud-oest | 17,9 °C | Començar |
 | Juny | Sud-oest | 22,1 °C | Començar |
 | Juliol | Sud-oest | 25,4 °C | Començar |
 | Agost | Sud-oest | 26,4 °C | Començar |
 | Setembre | Sud-oest, canviant | 25 °C | Començar i millorar |
 | Octubre | Nord-oest | 22,2 °C | Millorar |
 | Novembre | Nord-oest | 18,4 °C | Qui ja navega |
-| Desembre | Nord-oest | 15,6 °C | Experiència i neoprè gruixut |
+| Desembre | Nord-oest | 15,6 °C | Qui té experiència |
 
 El vent surt de l'estudi citat, que agrupa per estacions; l'aigua, de la mitjana de deu anys de [SeaTemperature.info](https://seatemperature.info/spain/tarragona-water-temperature.html). L'última columna és criteri nostre.
 
@@ -40,16 +40,9 @@ La marinada [sol arrencar entre les 9 i les 11 del matí, guanya força amb les 
 
 Per reservar, això es tradueix així: a primera hora el mar és més pla i va bé per al caiac o el paddle surf; cap al migdia hi ha brisa per a una primera classe de windsurf, i a la tarda sol haver-hi més vent.
 
-## Quants nusos calen
+## La direcció compta tant com la força
 
-| Vent | Què fer |
-|---|---|
-| Menys de 6 nusos | Caiac, paddle surf i banana |
-| De 6 a 12 nusos | Primera classe de windsurf |
-| De 12 a 21 nusos | Windsurf i wing foil |
-| Més de 21 nusos | Només si ja planeges amb soltesa |
-
-Són valors orientatius. La direcció compta tant com la força: amb vent de terra (nord, nord-oest o oest) el mar sembla pla des de la riba i tornar costa molt més. Pregunta'ns abans de sortir.
+Amb vent de terra (nord, nord-oest o oest) el mar sembla pla des de la riba i tornar costa molt més. Pregunta'ns abans de sortir.
 
 La [pàgina de vent](/viento) té la previsió per hores de la Platja Llarga i del port. Si vols saber què es fa el primer dia, és a la guia per [aprendre windsurf](/blog/aprender-windsurf).
 

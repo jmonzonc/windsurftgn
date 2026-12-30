@@ -19,18 +19,18 @@ El estudio climático de [Albert Cardona sobre Torredembarra](https://raco.cat/i
 
 | Mes | Viento dominante | Agua (media) | Va bien para |
 |---|---|---|---|
-| Enero | Noroeste | 14,1 °C | Experiencia y neopreno grueso |
-| Febrero | Noroeste | 13,4 °C | Experiencia y neopreno grueso |
+| Enero | Noroeste | 14,1 °C | Quien tiene experiencia |
+| Febrero | Noroeste | 13,4 °C | Quien tiene experiencia |
 | Marzo | Suroeste | 13,7 °C | Quien ya navega |
 | Abril | Suroeste | 15 °C | Quien ya navega |
-| Mayo | Suroeste | 17,9 °C | Empezar, con neopreno |
+| Mayo | Suroeste | 17,9 °C | Empezar |
 | Junio | Suroeste | 22,1 °C | Empezar |
 | Julio | Suroeste | 25,4 °C | Empezar |
 | Agosto | Suroeste | 26,4 °C | Empezar |
 | Septiembre | Suroeste, cambiando | 25 °C | Empezar y mejorar |
 | Octubre | Noroeste | 22,2 °C | Mejorar |
 | Noviembre | Noroeste | 18,4 °C | Quien ya navega |
-| Diciembre | Noroeste | 15,6 °C | Experiencia y neopreno grueso |
+| Diciembre | Noroeste | 15,6 °C | Quien tiene experiencia |
 
 El viento sale del estudio citado, que agrupa por estaciones; el agua, de la media de diez años de [SeaTemperature.info](https://seatemperature.info/spain/tarragona-water-temperature.html). La última columna es criterio nuestro.
 
@@ -40,16 +40,9 @@ La brisa de mar, o marinada, [suele arrancar entre las 9 y las 11 de la mañana,
 
 Para reservar, eso se traduce así: a primera hora el mar está más plano y va bien para el kayak o el paddle surf; hacia el mediodía hay brisa para una primera clase de windsurf, y por la tarde suele haber más viento.
 
-## Cuántos nudos hacen falta
+## La dirección cuenta tanto como la fuerza
 
-| Viento | Qué hacer |
-|---|---|
-| Menos de 6 nudos | Kayak, paddle surf y banana |
-| De 6 a 12 nudos | Primera clase de windsurf |
-| De 12 a 21 nudos | Windsurf y wing foil |
-| Más de 21 nudos | Solo si ya planeas con soltura |
-
-Son valores orientativos. La dirección cuenta tanto como la fuerza: con viento de tierra (norte, noroeste u oeste) el mar parece plano desde la orilla y volver cuesta mucho más. Pregúntanos antes de salir.
+Con viento de tierra (norte, noroeste u oeste) el mar parece plano desde la orilla y volver cuesta mucho más. Pregúntanos antes de salir.
 
 La [página de viento](/viento) tiene la previsión por horas de Playa Larga y del puerto. Si quieres saber qué se hace el primer día, está en la guía para [aprender windsurf](/blog/aprender-windsurf).
 

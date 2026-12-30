@@ -29,14 +29,14 @@ const SEA = { name: "SeaTemperature.info, Tarragona", url: "https://seatemperatu
 export const POSTS: Record<PostSlug, Post> = {
   "aprender-windsurf": {
     published: "2026-12-28",
-    updated: "2026-12-28",
+    updated: "2026-12-30",
     photo: CATALOG.windsurf.photo,
     items: ["windsurf", "alquiler-windsurf", "wing-foil"],
     sources: [RYA, VDWS],
   },
   "viento-windsurf-tarragona": {
     published: "2026-12-28",
-    updated: "2026-12-28",
+    updated: "2026-12-30",
     photo: { src: "/images/windsurf-salto.jpg", w: 1400, h: 933, focus: "50% 40%" },
     items: ["windsurf", "alquiler-windsurf", "alquiler-surf"],
     sources: [
@@ -47,14 +47,14 @@ export const POSTS: Record<PostSlug, Post> = {
   },
   "actividades-acuaticas-tarragona": {
     published: "2026-12-28",
-    updated: "2026-12-28",
+    updated: "2026-12-30",
     photo: CATALOG["big-paddle-surf"].photo,
     items: ["banana-boat", "alquiler-surf", "big-paddle-surf"],
     sources: [],
   },
   "kayak-playa-larga-cala-fonda": {
     published: "2026-12-28",
-    updated: "2026-12-28",
+    updated: "2026-12-30",
     photo: CATALOG.kayak.photo,
     items: ["kayak", "alquiler-surf", "big-paddle-surf"],
     sources: [
@@ -67,7 +67,7 @@ export const POSTS: Record<PostSlug, Post> = {
   },
   "wing-foil-o-windsurf": {
     published: "2026-12-28",
-    updated: "2026-12-28",
+    updated: "2026-12-30",
     photo: CATALOG["wing-foil"].photo,
     items: ["wing-foil", "windsurf", "alquiler-windsurf"],
     sources: [
@@ -80,7 +80,7 @@ export const POSTS: Record<PostSlug, Post> = {
   },
   "excursion-fin-de-curso-tarragona": {
     published: "2026-12-28",
-    updated: "2026-12-28",
+    updated: "2026-12-30",
     photo: { src: "/images/grupo-playa.jpg", w: 1400, h: 1050, focus: "50% 80%" },
     items: ["big-paddle-surf", "banana-boat", "kayak"],
     planner: "grupo",

@@ -56,7 +56,7 @@ Das sind Zehnjahresmittel von [SeaTemperature.info](https://seatemperature.info/
 Schickt uns das per WhatsApp oder über die Seite für [Gruppen](/grupos):
 
 - Zahl der Schüler und Lehrkräfte.
-- Klassenstufe oder Alter.
+- Klassenstufe.
 - Datum und ein Ausweichtermin für schlechtes Wetter.
 - Ankunfts- und Abfahrtszeit.
 - Wie viele nicht schwimmen können oder Unterstützung brauchen.

@@ -14,7 +14,7 @@ Zwei große Ausbildungsverbände nennen die Dauer ihres Anfängerkurses:
 | Verband | Dauer | Ziel am Ende |
 |---|---|---|
 | [RYA](https://www.rya.org.uk/training/courses/start-windsurfing-wsc), Großbritannien | mindestens 8 Stunden | zu einem selbst gewählten Punkt surfen |
-| [VDWS](https://www.vdws.de/en/courses/windsurfing), Deutschland | 12 bis 14 Stunden | das Material bei 1 bis 4 Beaufort beherrschen, wenden und halsen |
+| [VDWS](https://www.vdws.de/en/courses/windsurfing), Deutschland | 12 bis 14 Stunden | das Material beherrschen, wenden und halsen |
 
 Diese Stunden verteilen sich auf mehrere Tage. In einer einzelnen Stunde lernst du die Handgriffe und stehst auf dem Board. Um allein hinauszufahren, brauchst du einige mehr.
 
@@ -37,15 +37,13 @@ Mit Freunden oder Familie bekommst du in der Dreiergruppe mehr Stunden fürs gle
 
 ## Welchen Tag buchen?
 
-Für den Anfang passt eine leichte Brise von etwa 6 bis 12 Knoten, die vom Meer zum Strand weht. Bei weniger Wind zieht das Segel nicht, bei mehr wird es anstrengend. Wir schauen uns die Vorhersage mit dir an und verschieben die Stunde, wenn nötig. Der Ratgeber zum [Wind in Tarragona](/blog/viento-windsurf-tarragona) geht die Monate durch, auf der [Windseite](/viento) steht die Vorhersage nach Stunden.
+Für den Anfang passt eine leichte Brise, die vom Meer zum Strand weht. Bei weniger Wind zieht das Segel nicht, bei mehr wird es anstrengend. Wir schauen uns die Vorhersage mit dir an und verschieben die Stunde, wenn nötig. Der Ratgeber zum [Wind in Tarragona](/blog/viento-windsurf-tarragona) geht die Monate durch, auf der [Windseite](/viento) steht die Vorhersage nach Stunden.
 
 ## Was du mitbringst
 
 - Badesachen, Handtuch und Sonnencreme.
 - Trinkwasser: Man schwitzt mehr, als man denkt.
 - Ein Band, falls du eine Brille trägst.
-
-Frag uns nach einem Neoprenanzug, wenn du im Frühling oder Herbst kommst.
 
 <!-- faq -->
 ### Ist Windsurfen schwer zu lernen?

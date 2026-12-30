@@ -2,7 +2,7 @@
 title: Activitats aquàtiques a Tarragona: preus, places i quina triar
 seoTitle: Activitats aquàtiques a Tarragona: preus i places
 description: Comparativa de banana, caiac, paddle surf, big paddle, passejada en barca, esquí nàutic i windsurf a Tarragona: preu, places i punt de sortida.
-summary: Sense experiència pots fer banana ({{banana-boat.person12}} per persona, 12 minuts), caiac o paddle surf ({{kayak.h}} l'hora), big paddle surf ({{big-paddle-surf.h}} la taula per a fins a {{big-paddle-surf.max}}) o una passejada en llanxa amb patró ({{paseos-barco.h}} l'hora, fins a {{paseos-barco.max}} persones). El que va amb motor surt del port; la resta, de la Platja Llarga.
+summary: Sense experiència pots fer banana ({{banana-boat.person12}} per persona, 12 minuts), caiac o paddle surf ({{kayak.h}} l'hora, per caiac o per taula), big paddle surf ({{big-paddle-surf.h}} la taula per a fins a {{big-paddle-surf.max}}) o una passejada en llanxa amb patró ({{paseos-barco.h}} l'hora, fins a {{paseos-barco.max}} persones). El que va amb motor surt del port; la resta, de la Platja Llarga.
 alt: Grup remant de genolls sobre una taula gegant de paddle surf
 ---
 El primer que convé mirar és el punt de sortida. Treballem des de dos llocs de Tarragona, i passar de l'un a l'altre porta una estona en cotxe.
@@ -12,7 +12,7 @@ El primer que convé mirar és el punt de sortida. Treballem des de dos llocs de
 | Activitat | Preu | Places | Surt de |
 |---|---|---|---|
 | [Banana boat](/actividades/banana-boat) | {{banana-boat.person12}} per persona, 12 min | Fins a {{banana-boat.max}} | Port |
-| [Caiac](/actividades/kayak) | {{kayak.h}} l'hora, {{kayak.half}} mig dia | Fins a {{kayak.max}} | Platja Llarga |
+| [Caiac](/actividades/kayak) | {{kayak.h}} l'hora, {{kayak.half}} mig dia, per caiac | Fins a {{kayak.max}} | Platja Llarga |
 | [Paddle surf o surf](/actividades/alquiler-surf) | {{alquiler-surf.h}} l'hora, {{alquiler-surf.half}} mig dia | Per taula | Platja Llarga |
 | [Big paddle surf](/actividades/big-paddle-surf) | {{big-paddle-surf.h}} l'hora, per taula | Fins a {{big-paddle-surf.max}} | Platja Llarga |
 | [Passejada en barca](/actividades/paseos-barco) | {{paseos-barco.h}} l'hora, per llanxa | Fins a {{paseos-barco.max}} | Port |
@@ -21,7 +21,7 @@ El primer que convé mirar és el punt de sortida. Treballem des de dos llocs de
 
 ## Quina triar segons amb qui vinguis
 
-**En família.** El caiac de fins a {{kayak.max}} places permet anar tots junts i al vostre ritme. Si la canalla vol velocitat, la banana; pregunta'ns abans l'edat mínima.
+**En família.** El caiac de fins a {{kayak.max}} places permet anar tots junts i al vostre ritme. Si voleu velocitat, la banana.
 
 **En parella.** Dues taules de paddle surf a primera hora, amb el mar més pla. Si preferiu no remar, la llanxa amb patró.
 

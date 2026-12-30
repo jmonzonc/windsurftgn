@@ -14,7 +14,7 @@ Deux organismes de référence publient la durée de leur cours d'initiation :
 | Organisme | Durée | Objectif à la fin |
 |---|---|---|
 | [RYA](https://www.rya.org.uk/training/courses/start-windsurfing-wsc), Royaume-Uni | 8 heures minimum | Naviguer jusqu'au point choisi |
-| [VDWS](https://www.vdws.de/en/courses/windsurfing), Allemagne | De 12 à 14 heures | Maîtriser le matériel de 1 à 4 Beaufort, virer et empanner |
+| [VDWS](https://www.vdws.de/en/courses/windsurfing), Allemagne | De 12 à 14 heures | Maîtriser le matériel, virer et empanner |
 
 Ces heures se répartissent sur plusieurs jours. En un seul cours, tu apprends les gestes et tu essaies la planche ; pour sortir seul, il en faut quelques-uns de plus.
 
@@ -37,15 +37,13 @@ Entre amis ou en famille, le groupe de trois donne plus d'heures pour le même b
 
 ## Quel jour réserver
 
-Pour débuter, il faut une brise légère, d'environ 6 à 12 nœuds, qui souffle de la mer vers la plage. Avec moins de vent, la voile ne tire pas ; avec plus, on se fatigue. Nous regardons la prévision avec toi et nous déplaçons le cours si besoin. Le guide sur le [vent à Tarragone](/blog/viento-windsurf-tarragona) détaille les mois, et la [page vent](/viento) donne la prévision heure par heure.
+Pour débuter, il faut une brise légère qui souffle de la mer vers la plage. Avec moins de vent, la voile ne tire pas ; avec plus, on se fatigue. Nous regardons la prévision avec toi et nous déplaçons le cours si besoin. Le guide sur le [vent à Tarragone](/blog/viento-windsurf-tarragona) détaille les mois, et la [page vent](/viento) donne la prévision heure par heure.
 
 ## Quoi apporter
 
 - Maillot, serviette et crème solaire.
 - De l'eau à boire : on transpire plus qu'on ne croit.
 - Un cordon si tu portes des lunettes.
-
-Demande-nous pour la combinaison si tu viens au printemps ou en automne.
 
 <!-- faq -->
 ### Est-ce difficile d'apprendre le windsurf ?

@@ -14,7 +14,7 @@ Two of the main training bodies publish the length of their beginner course:
 | Body | Length | Goal by the end |
 |---|---|---|
 | [RYA](https://www.rya.org.uk/training/courses/start-windsurfing-wsc), United Kingdom | 8 hours minimum | Windsurf to the point you choose |
-| [VDWS](https://www.vdws.de/en/courses/windsurfing), Germany | 12 to 14 hours | Control the gear in Beaufort 1 to 4, tack and gybe |
+| [VDWS](https://www.vdws.de/en/courses/windsurfing), Germany | 12 to 14 hours | Control the gear, tack and gybe |
 
 Those hours are spread over several days. One lesson teaches you the movements and gets you on the board; going out on your own takes a few more.
 
@@ -37,15 +37,13 @@ If you are coming with friends or family, the group of three buys you more hours
 
 ## Which day to book
 
-A gentle breeze of about 6 to 12 knots blowing from the sea towards the beach suits beginners. With less wind the sail doesn't pull; with more it tires you out. We check the forecast with you and move the lesson if needed. Our guide to the [wind in Tarragona](/blog/viento-windsurf-tarragona) goes month by month, and the [wind page](/viento) has the hourly forecast.
+A gentle breeze blowing from the sea towards the beach suits beginners. With less wind the sail doesn't pull; with more it tires you out. We check the forecast with you and move the lesson if needed. Our guide to the [wind in Tarragona](/blog/viento-windsurf-tarragona) goes month by month, and the [wind page](/viento) has the hourly forecast.
 
 ## What to bring
 
 - Swimwear, a towel and sun cream.
 - Drinking water: you sweat more than you'd expect.
 - A strap if you wear glasses.
-
-Ask us about a wetsuit if you are coming in spring or autumn.
 
 <!-- faq -->
 ### Is windsurfing hard to learn?

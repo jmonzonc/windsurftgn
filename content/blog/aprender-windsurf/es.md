@@ -14,7 +14,7 @@ Dos escuelas de referencia publican la duración de su curso de iniciación:
 | Organismo | Duración | Qué se busca al acabar |
 |---|---|---|
 | [RYA](https://www.rya.org.uk/training/courses/start-windsurfing-wsc), Reino Unido | 8 horas como mínimo | Navegar hasta el punto que eliges |
-| [VDWS](https://www.vdws.de/en/courses/windsurfing), Alemania | De 12 a 14 horas | Controlar el equipo con viento de 1 a 4 Beaufort, virar y trasluchar |
+| [VDWS](https://www.vdws.de/en/courses/windsurfing), Alemania | De 12 a 14 horas | Controlar el equipo, virar y trasluchar |
 
 Son horas de curso repartidas en varios días. En una sola clase aprendes los gestos y pruebas la tabla; para salir por tu cuenta hacen falta varias.
 
@@ -37,15 +37,13 @@ Si vienes con amigos o en familia, el grupo de tres te da más horas por el mism
 
 ## Qué día reservar
 
-Para empezar va bien una brisa suave, de unos 6 a 12 nudos, que sople del mar hacia la playa. Con menos viento la vela no tira; con más, cansa. Nosotros miramos la previsión contigo y movemos la clase si hace falta. Tienes el detalle por meses en la guía sobre el [viento en Tarragona](/blog/viento-windsurf-tarragona) y la previsión por horas en la [página de viento](/viento).
+Para empezar va bien una brisa suave que sople del mar hacia la playa. Con menos viento la vela no tira; con más, cansa. Nosotros miramos la previsión contigo y movemos la clase si hace falta. Tienes el detalle por meses en la guía sobre el [viento en Tarragona](/blog/viento-windsurf-tarragona) y la previsión por horas en la [página de viento](/viento).
 
 ## Qué traer
 
 - Bañador, toalla y crema solar.
 - Agua para beber: se suda más de lo que parece.
 - Una cinta si llevas gafas.
-
-Pregúntanos por el neopreno si vienes en primavera u otoño.
 
 <!-- faq -->
 ### ¿Es difícil aprender windsurf?

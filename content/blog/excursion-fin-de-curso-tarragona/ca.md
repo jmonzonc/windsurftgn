@@ -56,7 +56,7 @@ Són mitjanes de deu anys de [SeaTemperature.info](https://seatemperature.info/s
 Envieu-nos això per WhatsApp o des de la pàgina de [grups](/grupos):
 
 - Nombre d'alumnes i de professors.
-- Curs o edats.
+- Curs.
 - Data i una alternativa per si fa mal temps.
 - Hora d'arribada i de sortida.
 - Quants no saben nedar o necessiten suport.

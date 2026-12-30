@@ -12,7 +12,7 @@ En el windsurf la vela va unida a la taula pel pal. En el wing foil l'ala va sol
 | | Windsurf | Wing foil |
 |---|---|---|
 | Curs d'iniciació | [8 hores com a mínim](https://www.rya.org.uk/training/courses/start-windsurfing-wsc) | [Fins a 4 hores](https://www.rya.org.uk/course-finder/learn-to-wingsurf/) d'ala sense foil, més [de 8 a 10 hores](https://www.rya.org.uk/training/courses/wingfoiling-first-flight-wgfoil) per als primers vols |
-| Vent per gaudir-ne | [Des d'uns 8 nusos](https://www.surf-store.com/posts/wing-foiling-vs-windsurfing-2026) | [Des d'uns 12 nusos](https://www.surf-store.com/posts/wing-foiling-vs-windsurfing-2026) per volar |
+| Vent per gaudir-ne | En té prou amb una brisa suau | [Més que el windsurf](https://www.surf-store.com/posts/wing-foiling-vs-windsurfing-2026), per volar |
 | Equip | Taula, pal, vela i botavara | Ala inflable, taula i foil |
 | Si cau el vent | Tornes a poc a poc | L'ala deixa d'aguantar-se i toca remar |
 | Preu aquí | {{windsurf.soloH}} l'hora, o {{windsurf.pack3H}} per persona en grup de 3 | Segons la fase |

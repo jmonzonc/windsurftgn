@@ -12,7 +12,7 @@ alt: Человек летит над водой на доске с фойлом
 | | Виндсёрфинг | Винг-фойл |
 |---|---|---|
 | Начальный курс | [не меньше 8 часов](https://www.rya.org.uk/training/courses/start-windsurfing-wsc) | [до 4 часов](https://www.rya.org.uk/course-finder/learn-to-wingsurf/) с крылом без фойла и ещё [8–10 часов](https://www.rya.org.uk/training/courses/wingfoiling-first-flight-wgfoil) до первых полётов |
-| Нужный ветер | [примерно от 8 узлов](https://www.surf-store.com/posts/wing-foiling-vs-windsurfing-2026) | [примерно от 12 узлов](https://www.surf-store.com/posts/wing-foiling-vs-windsurfing-2026), чтобы лететь |
+| Нужный ветер | достаточно лёгкого бриза | [сильнее, чем для виндсёрфинга](https://www.surf-store.com/posts/wing-foiling-vs-windsurfing-2026), чтобы лететь |
 | Снаряжение | Доска, мачта, парус и гик | Надувное крыло, доска и фойл |
 | Если ветер стих | Медленно возвращаетесь | Крыло больше не держится, приходится грести |
 | Цена у нас | {{windsurf.soloH}} в час или {{windsurf.pack3H}} с человека в группе из 3 | Зависит от этапа |
