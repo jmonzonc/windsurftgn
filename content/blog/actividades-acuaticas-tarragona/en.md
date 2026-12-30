@@ -2,7 +2,7 @@
 title: Water sports in Tarragona: prices, group sizes and which to choose
 seoTitle: Water sports in Tarragona with prices
 description: Banana boat, kayak, paddleboard, big SUP, boat trip, water ski and windsurf in Tarragona compared by price, group size and departure point.
-summary: With no experience you can ride the banana boat ({{banana-boat.person12}} per person, 12 minutes), rent a kayak or paddleboard ({{kayak.h}} an hour), share a big SUP ({{big-paddle-surf.h}} per board for up to {{big-paddle-surf.max}}) or take a boat trip with a skipper ({{paseos-barco.h}} an hour, up to {{paseos-barco.max}} people). Motorised activities leave from the marina, the rest from Playa Larga.
+summary: With no experience you can ride the banana boat ({{banana-boat.person12}} per person, 12 minutes), rent a kayak or paddleboard ({{kayak.h}} an hour per kayak or board), share a big SUP ({{big-paddle-surf.h}} per board for up to {{big-paddle-surf.max}}) or take a boat trip with a skipper ({{paseos-barco.h}} an hour, up to {{paseos-barco.max}} people). Motorised activities leave from the marina, the rest from Playa Larga.
 alt: Group kneeling and paddling on a giant stand-up paddleboard
 ---
 Check the departure point first. We work from two places in Tarragona, and getting from one to the other takes a while by car.
@@ -12,7 +12,7 @@ Check the departure point first. We work from two places in Tarragona, and getti
 | Activity | Price | Places | Leaves from |
 |---|---|---|---|
 | [Banana boat](/actividades/banana-boat) | {{banana-boat.person12}} per person, 12 min | Up to {{banana-boat.max}} | Marina |
-| [Kayak](/actividades/kayak) | {{kayak.h}} an hour, {{kayak.half}} half day | Up to {{kayak.max}} | Playa Larga |
+| [Kayak](/actividades/kayak) | {{kayak.h}} an hour, {{kayak.half}} half day, per kayak | Up to {{kayak.max}} | Playa Larga |
 | [Paddleboard or surfboard](/actividades/alquiler-surf) | {{alquiler-surf.h}} an hour, {{alquiler-surf.half}} half day | Per board | Playa Larga |
 | [Big SUP](/actividades/big-paddle-surf) | {{big-paddle-surf.h}} an hour, per board | Up to {{big-paddle-surf.max}} | Playa Larga |
 | [Boat trip](/actividades/paseos-barco) | {{paseos-barco.h}} an hour, per boat | Up to {{paseos-barco.max}} | Marina |
@@ -21,7 +21,7 @@ Check the departure point first. We work from two places in Tarragona, and getti
 
 ## Which one to choose
 
-**Families.** A kayak for up to {{kayak.max}} keeps everyone together and at your own pace. If the children want speed, go for the banana boat, and ask us about the minimum age first.
+**Families.** A kayak for up to {{kayak.max}} keeps everyone together and at your own pace. If you want speed, go for the banana boat.
 
 **Couples.** Two paddleboards early in the day, when the sea is flatter. If you'd rather not paddle, the boat with a skipper.
 

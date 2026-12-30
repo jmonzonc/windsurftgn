@@ -56,7 +56,7 @@ Ce sont des moyennes sur dix ans de [SeaTemperature.info](https://seatemperature
 Envoyez-nous ces éléments par WhatsApp ou depuis la page [groupes](/grupos) :
 
 - Nombre d'élèves et d'enseignants.
-- Classe ou âges.
+- Classe.
 - Date et solution de repli en cas de mauvais temps.
 - Heures d'arrivée et de départ.
 - Combien ne savent pas nager ou ont besoin d'aide.

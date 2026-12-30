@@ -2,7 +2,7 @@
 title: Kajak in Tarragona: die Küste von der Playa Larga zur Cala Fonda
 seoTitle: Kajak in Tarragona: Playa Larga bis Cala Fonda
 description: Was du auf dem Weg von der Playa Larga zu Cala Fonda, Roca Plana und Punta de la Móra siehst, wann du bei welchem Wind startest und was es kostet.
-summary: Von der Playa Larga nach Nordosten geht der Sand in niedrige Klippen und Kiefernwald über: Bosc de la Marquesa, Cala Fonda (Waikiki), Roca Plana und Punta de la Móra. Starte am Morgen, bevor die Brise zulegt. Das Kajak kostet {{kayak.h}} pro Stunde und {{kayak.half}} für den halben Tag, es gibt Modelle für bis zu {{kayak.max}} Personen.
+summary: Von der Playa Larga nach Nordosten geht der Sand in niedrige Klippen und Kiefernwald über: Bosc de la Marquesa, Cala Fonda (Waikiki), Roca Plana und Punta de la Móra. Starte am Morgen, bevor die Brise zulegt. Ein Kajak kostet {{kayak.h}} pro Stunde und {{kayak.half}} für den halben Tag, es gibt Modelle für bis zu {{kayak.max}} Personen.
 alt: Zwei Personen paddeln in einem gelben Kajak nahe der Küste
 ---
 An Land kommt man nur zu Fuß zur Cala Fonda. Vom Wasser aus siehst du, was der Weg verdeckt: den Fels, die Buchten und den Wald, der bis an die Kante reicht.
@@ -27,7 +27,7 @@ Bei ablandigem Wind (Mestral, Ponent oder Tramuntana) bleib nah am Ufer, auch we
 
 ## Wie lange du buchst
 
-| Dauer | Preis | Wofür es reicht |
+| Dauer | Preis je Kajak | Wofür es reicht |
 |---|---|---|
 | 1 Stunde | {{kayak.h}} | vor der Playa Larga paddeln und ausprobieren |
 | Halber Tag | {{kayak.half}} | in Ruhe zu den Buchten fahren, mit Pausen |
@@ -51,7 +51,7 @@ Angelegte Schwimmweste, Wasser, Kappe, Sonnencreme, Schuhe, die nass werden dür
 Um das Kajak vor der Playa Larga auszuprobieren, nicht. Für die Buchten solltest du wenden und eine Weile am Stück paddeln können und bei flachem Meer starten.
 
 ### Geht das mit Kindern?
-Es gibt Kajaks für bis zu 4 Personen. Nenn uns bei der Buchung das Alter der Kinder, dann schlagen wir Modell und Strecke vor.
+Es gibt Kajaks für bis zu 4 Personen. Sag uns bei der Buchung, wie viele ihr seid, dann schlagen wir Modell und Strecke vor.
 
 ### Kommt man mit dem Auto zur Cala Fonda?
 Nein. Zu Fuß geht es durch den Bosc de la Marquesa, von der Playa Larga oder von der Siedlung La Móra aus.

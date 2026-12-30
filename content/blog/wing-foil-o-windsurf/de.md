@@ -12,7 +12,7 @@ Beim Windsurfen ist das Segel über den Mast mit dem Board verbunden. Beim Wingf
 | | Windsurfen | Wingfoilen |
 |---|---|---|
 | Anfängerkurs | [mindestens 8 Stunden](https://www.rya.org.uk/training/courses/start-windsurfing-wsc) | [bis zu 4 Stunden](https://www.rya.org.uk/course-finder/learn-to-wingsurf/) mit Wing ohne Foil, dazu [8 bis 10 Stunden](https://www.rya.org.uk/training/courses/wingfoiling-first-flight-wgfoil) für die ersten Flüge |
-| Wind, damit es Spaß macht | [ab etwa 8 Knoten](https://www.surf-store.com/posts/wing-foiling-vs-windsurfing-2026) | [ab etwa 12 Knoten](https://www.surf-store.com/posts/wing-foiling-vs-windsurfing-2026) zum Fliegen |
+| Wind, damit es Spaß macht | eine leichte Brise genügt | [mehr als beim Windsurfen](https://www.surf-store.com/posts/wing-foiling-vs-windsurfing-2026), zum Fliegen |
 | Material | Board, Mast, Segel und Gabelbaum | aufblasbarer Wing, Board und Foil |
 | Wenn der Wind einschläft | Du fährst langsam zurück | Der Wing trägt sich nicht mehr, du musst paddeln |
 | Preis bei uns | {{windsurf.soloH}} pro Stunde oder {{windsurf.pack3H}} pro Person zu dritt | je nach Phase |

@@ -2,7 +2,7 @@
 title: Activités nautiques à Tarragone : prix, places et laquelle choisir
 seoTitle: Activités nautiques à Tarragone : prix et places
 description: Bouée banane, kayak, paddle, paddle géant, bateau, ski nautique et windsurf à Tarragone : prix, nombre de places et point de départ comparés.
-summary: Sans expérience, tu peux faire de la bouée banane ({{banana-boat.person12}} par personne, 12 minutes), du kayak ou du paddle ({{kayak.h}} de l'heure), du paddle géant ({{big-paddle-surf.h}} la planche, jusqu'à {{big-paddle-surf.max}} personnes) ou une balade en bateau avec skipper ({{paseos-barco.h}} de l'heure, jusqu'à {{paseos-barco.max}} personnes). Ce qui est à moteur part du port, le reste de Playa Larga.
+summary: Sans expérience, tu peux faire de la bouée banane ({{banana-boat.person12}} par personne, 12 minutes), du kayak ou du paddle ({{kayak.h}} de l'heure, par kayak ou par planche), du paddle géant ({{big-paddle-surf.h}} la planche, jusqu'à {{big-paddle-surf.max}} personnes) ou une balade en bateau avec skipper ({{paseos-barco.h}} de l'heure, jusqu'à {{paseos-barco.max}} personnes). Ce qui est à moteur part du port, le reste de Playa Larga.
 alt: Groupe pagayant à genoux sur une planche de paddle géante
 ---
 Regarde d'abord le point de départ. Nous travaillons depuis deux endroits de Tarragone, et il faut un moment en voiture pour aller de l'un à l'autre.
@@ -12,7 +12,7 @@ Regarde d'abord le point de départ. Nous travaillons depuis deux endroits de Ta
 | Activité | Prix | Places | Départ |
 |---|---|---|---|
 | [Bouée banane](/actividades/banana-boat) | {{banana-boat.person12}} par personne, 12 min | Jusqu'à {{banana-boat.max}} | Port |
-| [Kayak](/actividades/kayak) | {{kayak.h}} de l'heure, {{kayak.half}} la demi-journée | Jusqu'à {{kayak.max}} | Playa Larga |
+| [Kayak](/actividades/kayak) | {{kayak.h}} de l'heure, {{kayak.half}} la demi-journée, par kayak | Jusqu'à {{kayak.max}} | Playa Larga |
 | [Paddle ou surf](/actividades/alquiler-surf) | {{alquiler-surf.h}} de l'heure, {{alquiler-surf.half}} la demi-journée | Par planche | Playa Larga |
 | [Paddle géant](/actividades/big-paddle-surf) | {{big-paddle-surf.h}} de l'heure, par planche | Jusqu'à {{big-paddle-surf.max}} | Playa Larga |
 | [Balade en bateau](/actividades/paseos-barco) | {{paseos-barco.h}} de l'heure, par bateau | Jusqu'à {{paseos-barco.max}} | Port |
@@ -21,7 +21,7 @@ Regarde d'abord le point de départ. Nous travaillons depuis deux endroits de Ta
 
 ## Laquelle choisir
 
-**En famille.** Le kayak jusqu'à {{kayak.max}} places permet de rester ensemble et d'aller à votre rythme. Si les enfants veulent de la vitesse, la bouée banane ; demande-nous d'abord l'âge minimum.
+**En famille.** Le kayak jusqu'à {{kayak.max}} places permet de rester ensemble et d'aller à votre rythme. Si vous voulez de la vitesse, la bouée banane.
 
 **En couple.** Deux paddles tôt le matin, quand la mer est plus plate. Si vous préférez ne pas pagayer, le bateau avec skipper.
 

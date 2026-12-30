@@ -2,7 +2,7 @@
 title: Kayaking in Tarragona: the coast from Playa Larga to Cala Fonda
 seoTitle: Kayaking in Tarragona: Playa Larga to Cala Fonda
 description: What you see paddling from Playa Larga towards Cala Fonda, Roca Plana and Punta de la Móra, when to set off for the wind, and kayak prices.
-summary: Heading north-east from Playa Larga, the coast turns from sand to low cliffs and pine forest: Bosc de la Marquesa, Cala Fonda (Waikiki), Roca Plana and Punta de la Móra. Go in the morning, before the breeze builds. A kayak costs {{kayak.h}} an hour or {{kayak.half}} for half a day, with models for up to {{kayak.max}} people.
+summary: Heading north-east from Playa Larga, the coast turns from sand to low cliffs and pine forest: Bosc de la Marquesa, Cala Fonda (Waikiki), Roca Plana and Punta de la Móra. Go in the morning, before the breeze builds. Each kayak costs {{kayak.h}} an hour or {{kayak.half}} for half a day, with models for up to {{kayak.max}} people.
 alt: Two people paddling a yellow kayak close to the coast
 ---
 By land you can only reach Cala Fonda on foot. From the water you see what the path hides: the rock, the coves and the forest running down to the edge.
@@ -27,7 +27,7 @@ With an offshore wind (mestral, ponent or tramuntana) stay close in, even if the
 
 ## How long to book
 
-| Rental | Price | What it's enough for |
+| Rental | Price per kayak | What it's enough for |
 |---|---|---|
 | 1 hour | {{kayak.h}} | Paddling off Playa Larga to try it out |
 | Half day | {{kayak.half}} | Heading for the coves at an easy pace, with stops |
@@ -51,7 +51,7 @@ Life jacket on, water, a cap, sun cream, shoes that can get wet and your phone i
 Not to try a kayak off Playa Larga. To head for the coves you should be able to turn and paddle for a while without stopping, and go when the sea is flat.
 
 ### Can we take children?
-There are kayaks for up to 4 people. Tell us their ages when you book and we'll suggest a model and a distance.
+There are kayaks for up to 4 people. Tell us how many of you there are when you book and we'll suggest a model and a distance.
 
 ### Can you drive to Cala Fonda?
 No. You walk there through Bosc de la Marquesa, from Playa Larga or from the La Móra residential area.

@@ -19,18 +19,18 @@ You can sail in Tarragona all year, but the wind in June and the wind in Decembe
 
 | Month | Prevailing wind | Water (average) | Good for |
 |---|---|---|---|
-| January | North-west | 14.1 °C | Experience and a thick wetsuit |
-| February | North-west | 13.4 °C | Experience and a thick wetsuit |
+| January | North-west | 14.1 °C | Experienced riders |
+| February | North-west | 13.4 °C | Experienced riders |
 | March | South-west | 13.7 °C | Those who already sail |
 | April | South-west | 15 °C | Those who already sail |
-| May | South-west | 17.9 °C | Starting out, in a wetsuit |
+| May | South-west | 17.9 °C | Starting out |
 | June | South-west | 22.1 °C | Starting out |
 | July | South-west | 25.4 °C | Starting out |
 | August | South-west | 26.4 °C | Starting out |
 | September | South-west, shifting | 25 °C | Starting out and improving |
 | October | North-west | 22.2 °C | Improving |
 | November | North-west | 18.4 °C | Those who already sail |
-| December | North-west | 15.6 °C | Experience and a thick wetsuit |
+| December | North-west | 15.6 °C | Experienced riders |
 
 Wind comes from the study above, which groups by season; water is the ten-year average from [SeaTemperature.info](https://seatemperature.info/spain/tarragona-water-temperature.html). The last column is our own judgement.
 
@@ -40,16 +40,9 @@ The sea breeze, or marinada, [usually starts between 9 and 11 am, builds through
 
 For booking, that means the sea is flatter first thing, which suits kayaking and paddleboarding. Around midday there is a breeze for a first windsurf lesson, and the afternoon is usually windier.
 
-## How many knots you need
+## Direction matters as much as strength
 
-| Wind | What to do |
-|---|---|
-| Under 6 knots | Kayak, paddleboard and banana boat |
-| 6 to 12 knots | First windsurf lesson |
-| 12 to 21 knots | Windsurf and wing foil |
-| Over 21 knots | Only if you plane comfortably |
-
-Treat these as a guide. Direction matters as much as strength: with an offshore wind (north, north-west or west) the sea looks flat from the shore and getting back is much harder. Ask us before going out.
+With an offshore wind (north, north-west or west) the sea looks flat from the shore and getting back is much harder. Ask us before going out.
 
 The [wind page](/viento) has the hourly forecast for Playa Larga and the marina. For what happens on day one, read our guide to [learning to windsurf](/blog/aprender-windsurf).
 

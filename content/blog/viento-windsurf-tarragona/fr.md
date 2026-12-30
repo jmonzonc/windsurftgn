@@ -19,18 +19,18 @@ L'[étude climatique d'Albert Cardona sur Torredembarra](https://raco.cat/index.
 
 | Mois | Vent dominant | Eau (moyenne) | Idéal pour |
 |---|---|---|---|
-| Janvier | Nord-ouest | 14,1 °C | Expérience et combinaison épaisse |
-| Février | Nord-ouest | 13,4 °C | Expérience et combinaison épaisse |
+| Janvier | Nord-ouest | 14,1 °C | Ceux qui ont de l'expérience |
+| Février | Nord-ouest | 13,4 °C | Ceux qui ont de l'expérience |
 | Mars | Sud-ouest | 13,7 °C | Ceux qui naviguent déjà |
 | Avril | Sud-ouest | 15 °C | Ceux qui naviguent déjà |
-| Mai | Sud-ouest | 17,9 °C | Débuter, en combinaison |
+| Mai | Sud-ouest | 17,9 °C | Débuter |
 | Juin | Sud-ouest | 22,1 °C | Débuter |
 | Juillet | Sud-ouest | 25,4 °C | Débuter |
 | Août | Sud-ouest | 26,4 °C | Débuter |
 | Septembre | Sud-ouest, variable | 25 °C | Débuter et progresser |
 | Octobre | Nord-ouest | 22,2 °C | Progresser |
 | Novembre | Nord-ouest | 18,4 °C | Ceux qui naviguent déjà |
-| Décembre | Nord-ouest | 15,6 °C | Expérience et combinaison épaisse |
+| Décembre | Nord-ouest | 15,6 °C | Ceux qui ont de l'expérience |
 
 Le vent vient de l'étude citée, qui raisonne par saison ; l'eau, de la moyenne sur dix ans de [SeaTemperature.info](https://seatemperature.info/spain/tarragona-water-temperature.html). La dernière colonne est notre avis.
 
@@ -40,16 +40,9 @@ La brise de mer, ou marinada, [se lève en général entre 9 h et 11 h, forcit a
 
 Pour réserver, cela donne ceci : tôt le matin, la mer est plus plate, parfaite pour le kayak ou le paddle ; vers midi, la brise suffit pour un premier cours de windsurf ; l'après-midi, il y a en général plus de vent.
 
-## Combien de nœuds il faut
+## La direction compte autant que la force
 
-| Vent | Que faire |
-|---|---|
-| Moins de 6 nœuds | Kayak, paddle et bouée banane |
-| De 6 à 12 nœuds | Premier cours de windsurf |
-| De 12 à 21 nœuds | Windsurf et wing foil |
-| Plus de 21 nœuds | Seulement si tu planes avec aisance |
-
-Ce sont des repères. La direction compte autant que la force : par vent de terre (nord, nord-ouest ou ouest), la mer paraît plate depuis le bord et le retour est bien plus dur. Demande-nous avant de sortir.
+Par vent de terre (nord, nord-ouest ou ouest), la mer paraît plate depuis le bord et le retour est bien plus dur. Demande-nous avant de sortir.
 
 La [page vent](/viento) donne la prévision heure par heure pour Playa Larga et le port. Pour savoir ce qu'on fait le premier jour, lis le guide pour [apprendre le windsurf](/blog/aprender-windsurf).
 

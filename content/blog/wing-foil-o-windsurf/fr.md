@@ -12,7 +12,7 @@ En windsurf, la voile est reliée à la planche par le mât. En wing foil, tu ti
 | | Windsurf | Wing foil |
 |---|---|---|
 | Cours d'initiation | [8 heures minimum](https://www.rya.org.uk/training/courses/start-windsurfing-wsc) | [Jusqu'à 4 heures](https://www.rya.org.uk/course-finder/learn-to-wingsurf/) d'aile sans foil, plus [8 à 10 heures](https://www.rya.org.uk/training/courses/wingfoiling-first-flight-wgfoil) pour les premiers vols |
-| Vent pour en profiter | [À partir de 8 nœuds environ](https://www.surf-store.com/posts/wing-foiling-vs-windsurfing-2026) | [À partir de 12 nœuds environ](https://www.surf-store.com/posts/wing-foiling-vs-windsurfing-2026) pour voler |
+| Vent pour en profiter | Une brise légère suffit | [Plus que le windsurf](https://www.surf-store.com/posts/wing-foiling-vs-windsurfing-2026), pour voler |
 | Matériel | Planche, mât, voile et wishbone | Aile gonflable, planche et foil |
 | Si le vent tombe | Tu rentres lentement | L'aile ne se porte plus et il faut ramer |
 | Prix ici | {{windsurf.soloH}} de l'heure, ou {{windsurf.pack3H}} par personne à trois | Selon l'étape |
