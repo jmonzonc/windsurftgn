@@ -1,0 +1,135 @@
+{
+  "note": "Falta per publicar part de la informació del titular, de l'assegurança i de les condicions de reserva. Demana-la a info@windsurftarragona.com abans de reservar.",
+  "updated": "Darrera actualització: desembre de 2026",
+  "legal": {
+    "title": "Avís legal",
+    "desc": "Dades del titular de windsurftarragona.com, condicions d'ús, preus, reserves i reclamacions.",
+    "sections": [
+      {
+        "h": "Titular del web",
+        "p": [
+          "Titular: [[nom o raó social]]. NIF: [[NIF]]. Domicili: [[domicili fiscal]]. Dades registrals, si és una societat: [[registre mercantil]].",
+          "Correu: info@windsurftarragona.com. Telèfon: 609 874 869.",
+          "Autoritzacions i inscripció en registres d'activitats fisicoesportives: [[organisme i número]]."
+        ]
+      },
+      {
+        "h": "Ús del web",
+        "p": [
+          "Aquest web informa sobre els cursos, el lloguer i les activitats de Windsurf Tarragona. El pots consultar lliurement. No és permès fer-lo servir per a finalitats il·lícites ni de manera que n'impedeixi el funcionament."
+        ]
+      },
+      {
+        "h": "Preus i reserves",
+        "p": [
+          "Els preus són en euros. Impostos: [[confirmar si l'IVA està inclòs]]. El web no cobra ni confirma reserves: prepara un missatge que envies per WhatsApp o per correu, i la reserva existeix quan l'equip la confirma.",
+          "Paga i senyal, canvis, cancel·lació i mal temps: [[condicions de reserva]].",
+          "El dret de desistiment de 14 dies no s'aplica a serveis de lleure contractats per a una data concreta (article 103.l del text refós de la Llei general per a la defensa dels consumidors i usuaris)."
+        ]
+      },
+      {
+        "h": "Seguretat i assegurança",
+        "p": [
+          "Les activitats es fan al mar i depenen de l'estat del temps. L'equip les pot ajornar o suspendre. Edat mínima i requisits de cada activitat: [[requisits]]. Assegurança de responsabilitat civil: [[asseguradora i número de pòlissa]]."
+        ]
+      },
+      {
+        "h": "Reclamacions",
+        "p": [
+          "Pots reclamar per correu, per telèfon o en persona. Tens a la teva disposició fulls oficials de reclamació, i respondrem en un mes com a màxim."
+        ]
+      },
+      {
+        "h": "Propietat intel·lectual",
+        "p": [
+          "Els textos, les fotografies, el logotip i el disseny pertanyen al titular o es fan servir amb permís. No es poden reproduir sense autorització."
+        ]
+      },
+      {
+        "h": "Llei aplicable",
+        "p": [
+          "S'aplica la legislació espanyola. Si ets consumidor, pots acudir als tribunals del teu domicili."
+        ]
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Política de privacitat",
+    "desc": "Quines dades personals tracta Windsurf Tarragona quan escrius o truques, per a què, durant quant de temps i com exercir els teus drets.",
+    "sections": [
+      {
+        "h": "Responsable",
+        "p": [
+          "[[nom o raó social]], NIF [[NIF]], [[domicili fiscal]]. Correu: info@windsurftarragona.com."
+        ]
+      },
+      {
+        "h": "Quines dades tractem",
+        "p": [
+          "El web no té formularis que enviïn dades a un servidor. El planificador de reserves prepara el missatge al teu navegador i no desa res.",
+          "Si ens escrius o truques, tractem les dades que ens dones: nom, telèfon, correu, activitat, data, nombre de persones i el que afegeixis al missatge. No hi incloguis dades de salut tret que siguin necessàries per a la teva seguretat en l'activitat."
+        ]
+      },
+      {
+        "h": "Per a què i amb quina base",
+        "p": [
+          "Per respondre la teva consulta i gestionar la reserva, perquè ho demanes tu (article 6.1.b del RGPD), i per complir obligacions fiscals i comptables (article 6.1.c)."
+        ]
+      },
+      {
+        "h": "Quant de temps",
+        "p": [
+          "Mentre duri la gestió de la consulta o de la reserva i, després, durant els terminis que marca la llei per atendre responsabilitats."
+        ]
+      },
+      {
+        "h": "Qui més les rep",
+        "p": [
+          "WhatsApp, si tries aquest canal, amb les seves pròpies condicions. El nostre proveïdor de correu. Vercel, que allotja el web i registra dades tècniques com l'adreça IP; és una empresa dels Estats Units. No venem dades ni les fem servir per a publicitat."
+        ]
+      },
+      {
+        "h": "Fotos i vídeos",
+        "p": [
+          "No publiquem imatges en què se't reconegui sense el teu permís. Per a menors cal l'autorització dels pares o tutors. Pots demanar la retirada d'una foto en qualsevol moment."
+        ]
+      },
+      {
+        "h": "Els teus drets",
+        "p": [
+          "Pots demanar accés, rectificació, supressió, limitació, portabilitat i oposició escrivint a info@windsurftarragona.com. Si creus que no ho hem resolt bé, pots reclamar davant l'Agència Espanyola de Protecció de Dades (aepd.es)."
+        ]
+      }
+    ]
+  },
+  "cookies": {
+    "title": "Política de galetes",
+    "desc": "Aquest web no fa servir galetes pròpies ni d'analítica. Què passa quan es carrega un mapa de Google.",
+    "sections": [
+      {
+        "h": "Quines galetes fa servir aquest web",
+        "p": [
+          "Cap de pròpia, ni tècnica, ni d'analítica, ni de publicitat. Per això no veus cap avís de galetes en entrar."
+        ]
+      },
+      {
+        "h": "Mapes de Google",
+        "p": [
+          "Els mapes no es carreguen sols. Si prems «Carregar el mapa», el teu navegador es connecta amb Google, que rep la teva adreça IP i pot instal·lar les seves galetes. Si ho vols evitar, fes servir l'enllaç «Obrir a Google Maps» o l'adreça escrita."
+        ]
+      },
+      {
+        "h": "Enllaços a altres webs",
+        "p": [
+          "WhatsApp, Instagram, Facebook i Google tenen les seves pròpies polítiques de galetes, que s'apliquen quan surts d'aquest web."
+        ]
+      },
+      {
+        "h": "Canvis",
+        "p": [
+          "Si afegim galetes que necessitin el teu permís, te'l demanarem abans d'instal·lar-les i podràs rebutjar-les amb la mateixa facilitat que acceptar-les."
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "note": "Falta por publicar parte de la información del titular, del seguro y de las condiciones de reserva. Pídela en info@windsurftarragona.com antes de reservar.",
+  "updated": "Última actualización: diciembre de 2026",
+  "legal": {
+    "title": "Aviso legal",
+    "desc": "Datos del titular de windsurftarragona.com, condiciones de uso, precios, reservas y reclamaciones.",
+    "sections": [
+      {
+        "h": "Titular de la web",
+        "p": [
+          "Titular: [[nombre o razón social]]. NIF: [[NIF]]. Domicilio: [[domicilio fiscal]]. Datos registrales, si es una sociedad: [[registro mercantil]].",
+          "Correo: info@windsurftarragona.com. Teléfono: 609 874 869.",
+          "Autorizaciones e inscripción en registros de actividades físico-deportivas: [[organismo y número]]."
+        ]
+      },
+      {
+        "h": "Uso de la web",
+        "p": [
+          "Esta web informa sobre los cursos, el alquiler y las actividades de Windsurf Tarragona. Puedes consultarla libremente. No está permitido usarla para fines ilícitos ni de forma que impida su funcionamiento."
+        ]
+      },
+      {
+        "h": "Precios y reservas",
+        "p": [
+          "Los precios están en euros. Impuestos: [[confirmar si el IVA está incluido]]. La web no cobra ni confirma reservas: prepara un mensaje que envías por WhatsApp o por correo, y la reserva existe cuando el equipo la confirma.",
+          "Señal, cambios, cancelación y mal tiempo: [[condiciones de reserva]].",
+          "El derecho de desistimiento de 14 días no se aplica a servicios de ocio contratados para una fecha concreta (artículo 103.l del texto refundido de la Ley General para la Defensa de los Consumidores y Usuarios)."
+        ]
+      },
+      {
+        "h": "Seguridad y seguro",
+        "p": [
+          "Las actividades se hacen en el mar y dependen del estado del tiempo. El equipo puede aplazarlas o suspenderlas. Edad mínima y requisitos de cada actividad: [[requisitos]]. Seguro de responsabilidad civil: [[aseguradora y número de póliza]]."
+        ]
+      },
+      {
+        "h": "Reclamaciones",
+        "p": [
+          "Puedes reclamar por correo, por teléfono o en persona. Hay hojas oficiales de reclamación a tu disposición, y responderemos en un mes como máximo."
+        ]
+      },
+      {
+        "h": "Propiedad intelectual",
+        "p": [
+          "Los textos, las fotografías, el logotipo y el diseño pertenecen al titular o se usan con permiso. No pueden reproducirse sin autorización."
+        ]
+      },
+      {
+        "h": "Ley aplicable",
+        "p": [
+          "Se aplica la legislación española. Si eres consumidor, puedes acudir a los tribunales de tu domicilio."
+        ]
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Política de privacidad",
+    "desc": "Qué datos personales trata Windsurf Tarragona cuando escribes o llamas, para qué, durante cuánto tiempo y cómo ejercer tus derechos.",
+    "sections": [
+      {
+        "h": "Responsable",
+        "p": [
+          "[[nombre o razón social]], NIF [[NIF]], [[domicilio fiscal]]. Correo: info@windsurftarragona.com."
+        ]
+      },
+      {
+        "h": "Qué datos tratamos",
+        "p": [
+          "La web no tiene formularios que envíen datos a un servidor. El planificador de reservas prepara el mensaje en tu navegador y no guarda nada.",
+          "Si nos escribes o llamas, tratamos los datos que nos das: nombre, teléfono, correo, actividad, fecha, número de personas y lo que añadas en el mensaje. No incluyas datos de salud salvo que sean necesarios para tu seguridad en la actividad."
+        ]
+      },
+      {
+        "h": "Para qué y con qué base",
+        "p": [
+          "Para responder a tu consulta y gestionar la reserva, porque lo pides tú (artículo 6.1.b del RGPD), y para cumplir obligaciones fiscales y contables (artículo 6.1.c)."
+        ]
+      },
+      {
+        "h": "Cuánto tiempo",
+        "p": [
+          "Mientras dure la gestión de la consulta o de la reserva y, después, durante los plazos que marca la ley para atender responsabilidades."
+        ]
+      },
+      {
+        "h": "Quién más los recibe",
+        "p": [
+          "WhatsApp, si eliges ese canal, con sus propias condiciones. Nuestro proveedor de correo. Vercel, que aloja la web y registra datos técnicos como la dirección IP; es una empresa de Estados Unidos. No vendemos datos ni los usamos para publicidad."
+        ]
+      },
+      {
+        "h": "Fotos y vídeos",
+        "p": [
+          "No publicamos imágenes en las que se te reconozca sin tu permiso. Para menores hace falta la autorización de sus padres o tutores. Puedes pedir la retirada de una foto en cualquier momento."
+        ]
+      },
+      {
+        "h": "Tus derechos",
+        "p": [
+          "Puedes pedir acceso, rectificación, supresión, limitación, portabilidad y oposición escribiendo a info@windsurftarragona.com. Si crees que no lo hemos resuelto bien, puedes reclamar ante la Agencia Española de Protección de Datos (aepd.es)."
+        ]
+      }
+    ]
+  },
+  "cookies": {
+    "title": "Política de cookies",
+    "desc": "Esta web no usa cookies propias ni de analítica. Qué ocurre al cargar un mapa de Google.",
+    "sections": [
+      {
+        "h": "Qué cookies usa esta web",
+        "p": [
+          "Ninguna propia, ni técnica, ni de analítica, ni de publicidad. Por eso no ves un aviso de cookies al entrar."
+        ]
+      },
+      {
+        "h": "Mapas de Google",
+        "p": [
+          "Los mapas no se cargan solos. Si pulsas «Cargar el mapa», tu navegador se conecta con Google, que recibe tu dirección IP y puede instalar sus cookies. Si prefieres evitarlo, usa el enlace «Abrir en Google Maps» o la dirección escrita."
+        ]
+      },
+      {
+        "h": "Enlaces a otras webs",
+        "p": [
+          "WhatsApp, Instagram, Facebook y Google tienen sus propias políticas de cookies, que se aplican cuando sales de esta web."
+        ]
+      },
+      {
+        "h": "Cambios",
+        "p": [
+          "Si añadimos cookies que necesiten tu permiso, lo pediremos antes de instalarlas y podrás rechazarlas con la misma facilidad que aceptarlas."
+        ]
+      }
+    ]
+  }
+}
