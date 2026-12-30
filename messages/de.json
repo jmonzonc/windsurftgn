@@ -39,6 +39,7 @@
     "soloH": "Einzelstunde, 1 Stunde",
     "pack3H": "pro Person und Stunde, Dreiergruppe",
     "pull12": "Fahrt von 12 Min.",
+    "perKayak": "pro Kajak",
     "micro": "Minikurs Wasserstart"
   },
   "facts": {
@@ -234,7 +235,6 @@
       ],
       "tips": [
         "Lass Handy und Brille an Land.",
-        "Mit Kindern? Frag vorher nach dem Mindestalter.",
         "Im Juli und August ein paar Tage im Voraus buchen."
       ],
       "alt": "Gruppe mit Helm und Schwimmweste auf einem gelben Bananenboot hinter dem Motorboot"
@@ -457,7 +457,7 @@
     "when": "Tag",
     "people": "Personen",
     "note": "Was wir wissen sollten",
-    "notePh": "Niveau, Alter, passende Uhrzeit",
+    "notePh": "Niveau, passende Uhrzeit",
     "less": "Eine Person weniger",
     "more": "Eine Person mehr",
     "estimate": "Ungefährer Preis",

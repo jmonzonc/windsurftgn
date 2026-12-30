@@ -39,6 +39,7 @@
     "soloH": "cours particulier, 1 heure",
     "pack3H": "par personne et par heure, groupe de 3",
     "pull12": "tour de 12 min",
+    "perKayak": "par kayak",
     "micro": "mini-cours de sortie de l'eau"
   },
   "facts": {
@@ -234,7 +235,6 @@
       ],
       "tips": [
         "Laisse ton téléphone et tes lunettes à terre.",
-        "Tu viens avec des enfants ? Demande-nous d'abord l'âge minimum.",
         "En juillet et en août, réserve quelques jours à l'avance."
       ],
       "alt": "Groupe avec casques et gilets sur une bouée banane jaune tirée par le bateau"
@@ -457,7 +457,7 @@
     "when": "Jour",
     "people": "Personnes",
     "note": "Ce que nous devons savoir",
-    "notePh": "Niveau, âges, heure qui t'arrange",
+    "notePh": "Niveau, heure qui t'arrange",
     "less": "Retirer une personne",
     "more": "Ajouter une personne",
     "estimate": "Prix indicatif",

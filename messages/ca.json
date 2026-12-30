@@ -39,6 +39,7 @@
     "soloH": "classe individual, 1 hora",
     "pack3H": "per persona i hora, grup de 3",
     "pull12": "estirada de 12 min",
+    "perKayak": "per caiac",
     "micro": "microcurs de sortida de l'aigua"
   },
   "facts": {
@@ -234,7 +235,6 @@
       ],
       "tips": [
         "Deixa el mòbil i les ulleres a terra.",
-        "Si vens amb nens, pregunta'ns abans l'edat mínima.",
         "Al juliol i a l'agost, reserva amb uns dies de marge."
       ],
       "alt": "Grup amb casc i armilla sobre una banana groga remolcada per la llanxa"
@@ -457,7 +457,7 @@
     "when": "Dia",
     "people": "Persones",
     "note": "Alguna cosa que hàgim de saber",
-    "notePh": "Nivell, edats, hora que et va millor",
+    "notePh": "Nivell, hora que et va millor",
     "less": "Treure una persona",
     "more": "Afegir una persona",
     "estimate": "Preu orientatiu",

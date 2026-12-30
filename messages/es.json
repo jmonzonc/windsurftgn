@@ -39,6 +39,7 @@
     "soloH": "clase individual, 1 hora",
     "pack3H": "por persona y hora, grupo de 3",
     "pull12": "estirada de 12 min",
+    "perKayak": "por kayak",
     "micro": "microcurso de salida del agua"
   },
   "facts": {
@@ -234,7 +235,6 @@
       ],
       "tips": [
         "Deja el móvil y las gafas en tierra.",
-        "Si vienes con niños, pregúntanos antes la edad mínima.",
         "En julio y agosto, reserva con unos días de margen."
       ],
       "alt": "Grupo con casco y chaleco sobre una banana amarilla remolcada por la lancha"
@@ -457,7 +457,7 @@
     "when": "Día",
     "people": "Personas",
     "note": "Algo que debamos saber",
-    "notePh": "Nivel, edades, hora que te va mejor",
+    "notePh": "Nivel, hora que te va mejor",
     "less": "Quitar una persona",
     "more": "Añadir una persona",
     "estimate": "Precio orientativo",

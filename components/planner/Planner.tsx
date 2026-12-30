@@ -3,7 +3,7 @@
 import Image from "next/image";
 import { useEffect, useId, useState } from "react";
 import type { Dictionary } from "@/lib/dictionary";
-import { ACTIVITIES, ALL_SLUGS, CATALOG, COURSES, estimate, formatPrice, type Slug } from "@/lib/catalog";
+import { ACTIVITIES, ALL_SLUGS, CATALOG, COURSES, estimate, formatPrice, rateLabel, type Slug } from "@/lib/catalog";
 import { intlLocale, type Locale } from "@/lib/i18n";
 import { SITE } from "@/lib/site";
 import { Icon, WhatsAppIcon } from "@/components/ui/Icon";
@@ -133,7 +133,7 @@ export function Planner({ locale, t, units, onRequest, names, es, initial = "win
               <p className="text-[clamp(2.6rem,calc(var(--u)*4.4),4rem)] font-black leading-none tabular-nums tracking-tight text-carpa">{formatPrice(total, locale)}</p>
             ) : rates.length ? (
               <ul className="text-right leading-snug">
-                {rates.map((r) => <li key={r.unit}><strong className="tabular-nums text-carpa">{formatPrice(r.amount, locale)}</strong> {units[r.unit]}</li>)}
+                {rates.map((r) => <li key={r.unit}><strong className="tabular-nums text-carpa">{formatPrice(r.amount, locale)}</strong> {rateLabel(r, units)}</li>)}
               </ul>
             ) : (
               <p className="text-xl font-bold text-carpa">{onRequest}</p>
